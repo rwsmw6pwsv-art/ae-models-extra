@@ -5,8 +5,20 @@ Ticket #715 (epic #705 First Crown). Michael, Dec 10, 2026, 3:30 PM CT: "Approve
 ## Published version
 
 - Repo: `rwsmw6pwsv-art/ae-models-extra`
-- Tag: **PENDING** · Commit: **PENDING**
+- Tag: **v15** (annotated tag object `f42a2c69e761232134dd7eab762f5d4ce3ec6292`) · Commit: `983ef8c25f216a1759f4aa4d9b45f39c392e8d62` · **v16 supersedes the 42 gate_banner files, see below**
+- The copy of this HANDOFF inside the v15 commit still says PENDING, because a commit cannot contain its own SHA. This staging copy is the one with the tag and SHA filled in.
 - Wire from the tag, not from the staging paths below.
+
+## v16 update (Dec 10, 2026): gate_banner shortened
+
+- Engineer reported (PR #876, wired from v15) that `gate_banner` covers most of the `gate_large` door until the first ram hit. Michael OK'd the fix Dec 10, 2026, 5:29 PM CT (via COO): "Shorten the gate banner so the door shows".
+- **New tag v16** (additive; v15 and every earlier tag are unchanged). Tag / commit SHA: see the staging copy of this file or `git rev-parse v16 v16^{}` (a commit cannot contain its own SHA).
+- Changed: only `models/intro/A3-city-dressing/gate_banner/gate_banner_<set>_lod{0,1,2}.glb` (14 sets x 3 LODs = 42 files, **same paths**, replace the v15 files). Every other GLB in the tag is byte-identical to v15.
+- Banner box 1.04 x 1.195 x 0.101 -> **1.04 x 0.715 x 0.101** (cloth length 1.0 -> 0.52). Width, bands, colours, pennant notch, beam, tassels and the **mount point (beam centre, origin) are unchanged**, so no placement change: with the PR #876 layout (beam centre at 0.86 x gate height) the lowest point of the banner is at 0.537 native units above the gate base (was 0.057).
+- Door visibility on the live `gate_large` opening (x +-0.275, y 0..0.732): 7.8% -> 73.3% of the opening height visible below the pennant tip (23.5% -> 89.2% below the hem corners; 17.2% -> 80.6% of the opening area).
+- `gate_banner_furled` is unchanged (its roll hangs 0.13 below the beam, above the lintel). The unfurl (furled -> banner) now ends at the shorter cloth; scale the banner in Y from the roll as before.
+- New hashes: `FROZEN.md` / `MANIFEST.json` (this folder). Tris unchanged: 260 / 92 / 48.
+- If the PR #876 fixture `introArtV15.json` stores sizes or hashes for `gate_banner`, update them from `MANIFEST.json` (gate_banner native size 1.04 x 0.715 x 0.101).
 
 ## Files and naming
 

@@ -1,4 +1,11 @@
-# A3 Tribal city dressing — FROZEN (rev 3)
+# A3 Tribal city dressing — FROZEN (rev 3 + v16 gate_banner fix)
+
+- **v16 fix (Thu Dec 10, 2026, CT):** `gate_banner` shortened in all 14 sets x 3 LODs (42 files). Michael's OK, Dec 10, 2026 5:29 PM CT (via COO): "Shorten the gate banner so the door shows". The other 276 files are byte-identical to rev 3 / v15.
+  - Cloth length 1.0 -> 0.52 (hanging-banner box 1.04 x 1.195 x 0.101 -> 1.04 x 0.715 x 0.101). Width, bands, colours, pennant notch, beam, tassels and the mount point (beam centre) are unchanged. `gate_banner_furled` is unchanged (its roll sits above the lintel).
+  - Door visibility (live gate_large opening x +-0.275, y 0..0.732; banner wired as in PR #876, beam centre y = 0.86 x 1.415 = 1.217): visible opening height below the banner **7.8% -> 73.3%** (below the pennant tip; 23.5% -> 89.2% below the hem corners; 17.2% -> 80.6% of the opening area).
+  - Changed files (42): `out/gate_banner/gate_banner_<set>_lod{0,1,2}.glb`; new hashes in the table below. Rev 3 copies: `work/v16/rev3_backup/`. Review sheet: `review/a3_dressing_sheet.jpg` (rev 3 sheet kept as `review/a3_dressing_sheet_rev3.jpg`).
+
+---
 
 - **Frozen:** Thu Dec 10, 2026 (CT), after the two approved fixes.
 - **Michael's approval (Dec 10, 2026, 3:30 PM CT, relayed by COO):** "Approve A3 city dressing with the cone-topper and bright-bone fixes".
@@ -269,48 +276,48 @@ Review sheet: `review/a3_dressing_sheet.jpg`. Self-review: `review/critic_rev3.j
 | `out/emblem_post/emblem_post_neutral_lod0.glb` | 67,724 | `7df484fecc7bc08a097f0e18b172fb47967675e5ada7c941826a86361e5f7fd0` | 378 |
 | `out/emblem_post/emblem_post_neutral_lod1.glb` | 24,672 | `7eb744fd31c5401599b30b047bc6aa69f4517582b9be1f3215f21bf034055736` | 274 |
 | `out/emblem_post/emblem_post_neutral_lod2.glb` | 11,692 | `825bda0046fed1a6fde2321d19c0d8e6dbb0b5adc0585e4182018632e7491583` | 162 |
-| `out/gate_banner/gate_banner_asgard_lod0.glb` | 69,100 | `2cbf5b5d43d3e7a8a53e9fe35ce6f388a9c51cf483e43e8c06c6ed0f20254114` | 260 |
-| `out/gate_banner/gate_banner_asgard_lod1.glb` | 22,264 | `a1868fa5e98ac2064430249ad9d2d28cc91bec2cbd13ad5421e885b73e6449d2` | 92 |
-| `out/gate_banner/gate_banner_asgard_lod2.glb` | 9,656 | `241c4cec546705ccc8e3cd4072d145dc60c10cbac26361d471f44c9f3fff65c7` | 48 |
-| `out/gate_banner/gate_banner_eldorado_lod0.glb` | 69,144 | `78ec655045be7c54c2773aea646a68187e3c99019815ed71bb16fea05a8d05d5` | 260 |
-| `out/gate_banner/gate_banner_eldorado_lod1.glb` | 22,332 | `56fb81e82000f1cea73ae0cd0dd9ef5b2f9fdc41bde49df74143dabcd10a51d7` | 92 |
-| `out/gate_banner/gate_banner_eldorado_lod2.glb` | 9,660 | `ff00cc06a7a16115f9757e62a82df4f6ea321922e6a5f8983adc05b9290e3bb5` | 48 |
-| `out/gate_banner/gate_banner_mayan_lod0.glb` | 68,840 | `971416fdfad7426db7b7610cb6d07913335eb6ed3e7db1d081e72acb7b368d90` | 260 |
-| `out/gate_banner/gate_banner_mayan_lod1.glb` | 22,300 | `045e66cc1510388ebc16c852d6c342cde8ba019670f819b726063b9018d5eb6c` | 92 |
-| `out/gate_banner/gate_banner_mayan_lod2.glb` | 9,652 | `58f9cda2c127b7cc1af91fa2a77b1d4ebf38f3ef2e0cc6c4aae3b9c434326dd4` | 48 |
-| `out/gate_banner/gate_banner_tartaria_lod0.glb` | 68,984 | `6a8bbe2743231a4891f672aaa3b90317612e2cde0852e5f400de523a83d8bf70` | 260 |
-| `out/gate_banner/gate_banner_tartaria_lod1.glb` | 22,276 | `278ced44d5739a394626c5dfd8b2c9ee72e5c46e68bf15162b4c8da6890c4861` | 92 |
-| `out/gate_banner/gate_banner_tartaria_lod2.glb` | 9,676 | `388709f42f841a776083dc4e9904e4db3712fa281bcafd85fddb7ddc98d33fdf` | 48 |
-| `out/gate_banner/gate_banner_siberia_lod0.glb` | 68,700 | `d030dbf0c132ab7db90a101774d71b693154d4fa5ccb2c17205a2cedd0fa5797` | 260 |
-| `out/gate_banner/gate_banner_siberia_lod1.glb` | 22,256 | `fc569643b910ec62dd8129741fafaf146df8f5f750933ccd7f6daba5a0628f96` | 92 |
-| `out/gate_banner/gate_banner_siberia_lod2.glb` | 9,672 | `47e4818451c00c09e891c734620a6793e1a224984e97e532f5d4de0ac21b8534` | 48 |
-| `out/gate_banner/gate_banner_lumuria_lod0.glb` | 68,948 | `a083b4da708a96246342811e3732e5308fba74e09bfd7f8c3930ff30ba1a6fcc` | 260 |
-| `out/gate_banner/gate_banner_lumuria_lod1.glb` | 22,296 | `63deecebb62a460c06a131b71d0ad99c2e3d8dfeaf29482100356541cf28985e` | 92 |
-| `out/gate_banner/gate_banner_lumuria_lod2.glb` | 9,552 | `f15231106126d8baf62148cb057c0fe95e1610641b69db62ae75a5b9d6b782ff` | 48 |
-| `out/gate_banner/gate_banner_egypt_lod0.glb` | 68,968 | `e9304d4394d768111457c222a2609c3f7267949c91fc6829e0e76e73bbe95414` | 260 |
-| `out/gate_banner/gate_banner_egypt_lod1.glb` | 22,332 | `9bdee9d56c1b4ef66bdf4c8fe39fcad7a957fb78281fada24409fecbd9f1c101` | 92 |
-| `out/gate_banner/gate_banner_egypt_lod2.glb` | 9,644 | `b4229dfaf8e9c621a6e042361a8386464a56c2d3b13944bc41be970ec0a9777f` | 48 |
-| `out/gate_banner/gate_banner_sumer_lod0.glb` | 68,792 | `72a1e60f9c1f08f4bf0dc315497825c6948d215c88f664ff2126b496744954a3` | 260 |
-| `out/gate_banner/gate_banner_sumer_lod1.glb` | 22,236 | `ee8405dd697b455ef817c9db0e436813e505fdff9e16eec9703d6a4710773576` | 92 |
-| `out/gate_banner/gate_banner_sumer_lod2.glb` | 9,620 | `9d8e332a24ccd07a85b1a9ce65d363dc1452485a38042c096caaf2f11fe1b967` | 48 |
-| `out/gate_banner/gate_banner_cape_lod0.glb` | 68,944 | `817ec565cf5e42d8af6a93f3ea910aaba2fe13b7aafae8c97f5c604f5751fc85` | 260 |
-| `out/gate_banner/gate_banner_cape_lod1.glb` | 22,412 | `8ac444aea00c0e77818167fa313f204307bdb549280b6eed04e7e8aeeb34cd8c` | 92 |
-| `out/gate_banner/gate_banner_cape_lod2.glb` | 9,708 | `389016227f77f256402064c1aca70d4c7eb31c5b13086adbe7872611acf49303` | 48 |
-| `out/gate_banner/gate_banner_sahul_lod0.glb` | 68,784 | `adc1d15b676092256bad115bb9f3a020b48879a518343d54a8960cb98595d1b0` | 260 |
-| `out/gate_banner/gate_banner_sahul_lod1.glb` | 22,276 | `edc1ed83c039f66c013dbb41a80cd928f1d93670d240ed1cbdbf177f8e87e07c` | 92 |
-| `out/gate_banner/gate_banner_sahul_lod2.glb` | 9,636 | `da6dc2bc443da3bf18e2e41c314945903893ae21bd1eaabfa0396e3c26abfc05` | 48 |
-| `out/gate_banner/gate_banner_thule_lod0.glb` | 68,768 | `574e9e5e6fb63e23307663610cb69bcad55eeaf0a65d0ce7ddb371356e95c35e` | 260 |
-| `out/gate_banner/gate_banner_thule_lod1.glb` | 22,324 | `c50428cb1c5a043f5491e176e5d32228241f4a89f1651558dff30a47172caf04` | 92 |
-| `out/gate_banner/gate_banner_thule_lod2.glb` | 9,668 | `360e69aefd5f8ce79653ae6401ec03c46b8361405f1e1a5f0fcaf7ca3e7f06f4` | 48 |
-| `out/gate_banner/gate_banner_alaska_lod0.glb` | 69,004 | `b1d903a9da7c8964fcbe2dc04f99eb5faaa8321ff4ae888e7a553ec0b979c387` | 260 |
-| `out/gate_banner/gate_banner_alaska_lod1.glb` | 22,400 | `39756e55b5929dde33d3baef4bd6568b61902be628d7f5ee2eeba3522f921d5b` | 92 |
-| `out/gate_banner/gate_banner_alaska_lod2.glb` | 9,664 | `f7894917b685b2583fe03ec9a69dca25b2038d8793fffdca272ce45c8065a028` | 48 |
-| `out/gate_banner/gate_banner_atlantis_lod0.glb` | 69,080 | `41a5515b5c3f30c5679b9edbdf15a40c38de4754c9970e435f1eff9de40a4f8b` | 260 |
-| `out/gate_banner/gate_banner_atlantis_lod1.glb` | 22,188 | `39f4c3392e8e54ebfc8a531d8e5dc66f016f6d5c97e93ffa1bc6acb68a1ed522` | 92 |
-| `out/gate_banner/gate_banner_atlantis_lod2.glb` | 9,660 | `d8aa962cd3492f371f3069c14af446ab0a118259d8ebe5ac8c2f71dfc1f32340` | 48 |
-| `out/gate_banner/gate_banner_neutral_lod0.glb` | 68,804 | `0ba6f437b9fd46b47f26ed63ed90bccdf379f9e2040fa6312987495843477cd5` | 260 |
-| `out/gate_banner/gate_banner_neutral_lod1.glb` | 22,304 | `bd3c35ac01ff097c7ece79d6e7fd406ec559266fb1b347c50f1dfaf414b3ba40` | 92 |
-| `out/gate_banner/gate_banner_neutral_lod2.glb` | 9,672 | `1f13c86bfe8af0bf63cf9c6587dc7af69a72704e00d7a360f57c5c9e3d353a4d` | 48 |
+| `out/gate_banner/gate_banner_asgard_lod0.glb` | 69,136 | `17aefe8b09053991090a125d89b6be26e9a1b5678622c70dd2569fe6ed412daa` | 260 |
+| `out/gate_banner/gate_banner_asgard_lod1.glb` | 22,288 | `9f4e76807193caf6d484b4a532309157593afc6bc0bd6c50a0ac4eacf06ff765` | 92 |
+| `out/gate_banner/gate_banner_asgard_lod2.glb` | 9,656 | `47d060c159d37be96451ecb5fb8d098afda828444cb2d5eae6464f726c86d136` | 48 |
+| `out/gate_banner/gate_banner_eldorado_lod0.glb` | 69,180 | `77997f026a8612df888ef87d6bfbbca8f756afe97653c5670d09e54aae70128f` | 260 |
+| `out/gate_banner/gate_banner_eldorado_lod1.glb` | 22,356 | `4e5e7c524fe79e7ccfb5357dacebf92510c42c441bbf54d19e011cd8ad12f27f` | 92 |
+| `out/gate_banner/gate_banner_eldorado_lod2.glb` | 9,660 | `9acc0e3a1cfe9babbd9db0da1733ac64447a0005f05316fe414766672b18fb91` | 48 |
+| `out/gate_banner/gate_banner_mayan_lod0.glb` | 68,876 | `f35dc796468c73e2b75de57bcc441125fa3a2fae6dd5fb92ef1a896fcc482798` | 260 |
+| `out/gate_banner/gate_banner_mayan_lod1.glb` | 22,328 | `1cb00d9888da9280dae3a0d420c44952c8831215d2d6d5a4010306965e398f45` | 92 |
+| `out/gate_banner/gate_banner_mayan_lod2.glb` | 9,656 | `37709062966084d3b07d9041bf8146bdad1d4f76f6ab51943ac98df332327349` | 48 |
+| `out/gate_banner/gate_banner_tartaria_lod0.glb` | 69,020 | `dc3203bd9e2f985a043f1dd9f43bc38b045a64e50b27ea4fecad93b9da3d8301` | 260 |
+| `out/gate_banner/gate_banner_tartaria_lod1.glb` | 22,300 | `7fa5b3730e548bea891773c3eb3be70eb472663924209a20c5f5ddf7529069dc` | 92 |
+| `out/gate_banner/gate_banner_tartaria_lod2.glb` | 9,676 | `fc590458f007eb8650a61f76d3e2297609b1dddb297ecd1fea6de37c700b1a56` | 48 |
+| `out/gate_banner/gate_banner_siberia_lod0.glb` | 68,736 | `36aa8cebc13b0a1fae1eb7fd3482c3b08b3424a77929a64ea778bdab85455776` | 260 |
+| `out/gate_banner/gate_banner_siberia_lod1.glb` | 22,284 | `e6227c877bc35e321e18b15ba75c7d86f42570b36a6cb365841e76c2d598feb8` | 92 |
+| `out/gate_banner/gate_banner_siberia_lod2.glb` | 9,676 | `89026a452b4c3c24eb2e850b8db12e9c423a65b4c7a479ad93f592386bbb91e6` | 48 |
+| `out/gate_banner/gate_banner_lumuria_lod0.glb` | 68,984 | `68689b54e4e1718b6168df3299e79f8c4359ee594b310c16c26cbe6c04c60073` | 260 |
+| `out/gate_banner/gate_banner_lumuria_lod1.glb` | 22,324 | `5384462e825de0e5054938ee9a98f0409d0ef072e2a2c07236a8ab2ebbd1d0c4` | 92 |
+| `out/gate_banner/gate_banner_lumuria_lod2.glb` | 9,556 | `0afad70b5a4cd8a0f0e4aa39b72097c69f1bc09f4e002c224246657ae1205f25` | 48 |
+| `out/gate_banner/gate_banner_egypt_lod0.glb` | 69,004 | `63ff21b897f19c3bb266e624adb2e4ef7ac5473ca1e2e3f23596551d2a5d16fa` | 260 |
+| `out/gate_banner/gate_banner_egypt_lod1.glb` | 22,360 | `4d97046e16d1c4f5e64ed8448a9b9336c60403dd9d4c985a2e17638d50210647` | 92 |
+| `out/gate_banner/gate_banner_egypt_lod2.glb` | 9,648 | `ff4a59144c13cef0099cecb928ce0f4cda1d00b1f1e731eee70bd48c41dbb66b` | 48 |
+| `out/gate_banner/gate_banner_sumer_lod0.glb` | 68,828 | `f0f310533b14c3882ce95b24b50e00aa3f4737671e92348d0872843d1d5c0ac4` | 260 |
+| `out/gate_banner/gate_banner_sumer_lod1.glb` | 22,264 | `e8ef00140ccc767f1eda3ee2f449dd545f883432abb9d78387ccb619cc881035` | 92 |
+| `out/gate_banner/gate_banner_sumer_lod2.glb` | 9,624 | `832676ac0dc6ae006347ab534e93a9e222de89a90353a8c6ab5330597d56bcbc` | 48 |
+| `out/gate_banner/gate_banner_cape_lod0.glb` | 68,980 | `acb043a4c73929b87fbd1fe97672aef1433662df2e8b919e7fecfe8318dbc9c0` | 260 |
+| `out/gate_banner/gate_banner_cape_lod1.glb` | 22,436 | `1e3dff845ddba8306ba90c9a7c864ef57396554c41d32526701493adcb31e1ad` | 92 |
+| `out/gate_banner/gate_banner_cape_lod2.glb` | 9,708 | `1b9f257ec64834220be9891f5f2cf24a929c37f90548d4ccaae6db8b55e9155d` | 48 |
+| `out/gate_banner/gate_banner_sahul_lod0.glb` | 68,820 | `85a61d4cc01c3756f1d06f5ecb1512e05154fe7270354a14406f23abce024868` | 260 |
+| `out/gate_banner/gate_banner_sahul_lod1.glb` | 22,304 | `b09f84652c04e6f5c3c306502c4e21e2aba419448b9808070ab924355ecf3e17` | 92 |
+| `out/gate_banner/gate_banner_sahul_lod2.glb` | 9,640 | `ff9b89e4e94cf97a01d5ca23bc7c9c6dfe9779c8b021b355132c43e205fb0b28` | 48 |
+| `out/gate_banner/gate_banner_thule_lod0.glb` | 68,804 | `af1749a3950479256a696e99804208d5154a6841d01237960062bfd26e291ca1` | 260 |
+| `out/gate_banner/gate_banner_thule_lod1.glb` | 22,352 | `b0e8515816a5cd6cac303b1a083c32eeba8d7b7cb4a19fdb2ee39190b75a61ee` | 92 |
+| `out/gate_banner/gate_banner_thule_lod2.glb` | 9,672 | `1c9d5089107a53c0a4f23498523156ade68a814681ba81d9d195830632754955` | 48 |
+| `out/gate_banner/gate_banner_alaska_lod0.glb` | 69,040 | `2ec0c28ab4776cb3f98cccd68d167cae8cc3253fb33887070ba26113429c8bf4` | 260 |
+| `out/gate_banner/gate_banner_alaska_lod1.glb` | 22,424 | `ee8a5a1b24846888502b8418c76e63941c2ac8a388dea8340bae85147da40e07` | 92 |
+| `out/gate_banner/gate_banner_alaska_lod2.glb` | 9,664 | `5c06181c823d5a995a30cc21c544e25a2b62d98cb73e2a3ef8d9c20495ea58df` | 48 |
+| `out/gate_banner/gate_banner_atlantis_lod0.glb` | 69,116 | `66f8559450a5a8061416116166970e546963c8d4b93cd7a1ee6d5aea3243bb1b` | 260 |
+| `out/gate_banner/gate_banner_atlantis_lod1.glb` | 22,212 | `661dda54a47883d4c85deed06cd5778b3823497f9c39827d9c8b7937955462cf` | 92 |
+| `out/gate_banner/gate_banner_atlantis_lod2.glb` | 9,660 | `23309087c68893168b04da77402da36aaa276b0933667d02247fd159d3f87e22` | 48 |
+| `out/gate_banner/gate_banner_neutral_lod0.glb` | 68,840 | `465905d4b9c0b6636bf1790aa652525ba1bf45ce215c571b011a787944c3d5a4` | 260 |
+| `out/gate_banner/gate_banner_neutral_lod1.glb` | 22,332 | `873136ec2c446b44e1909a7b2077181030362b792a70aaaced344cfba19b5543` | 92 |
+| `out/gate_banner/gate_banner_neutral_lod2.glb` | 9,676 | `23bda81e9506199d6efd7c518cbec6d3867e56f5424f286887ba6e2dab076a02` | 48 |
 | `out/gate_banner_furled/gate_banner_furled_lod0.glb` | 64,012 | `3b67c8649d0dead496ac34326ee2fad4422ddd2c07b4be6a953e968c2e54d861` | 138 |
 | `out/gate_banner_furled/gate_banner_furled_lod1.glb` | 21,820 | `ece64f14410b42b2d3373ae0afb3298d1451a695bb4fb08c658999428bd3097d` | 100 |
 | `out/gate_banner_furled/gate_banner_furled_lod2.glb` | 9,656 | `b5cb96084344736e685ee8cb9bbbdd73150cf75f7a806915f856d118d0440b9f` | 63 |
