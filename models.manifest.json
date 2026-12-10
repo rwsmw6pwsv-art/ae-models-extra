@@ -87,6 +87,1932 @@
       "file": "models/terrain/battle_props/banners/ae_battle_banner_def_lod1.glb",
       "forward": "+Z",
       "up": "+Y"
+    },
+    {
+      "file": "models/intro/A2-advisor/advisor_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A2 Advisor, LOD0; 26-joint extra-v13 King skeleton, no clips in file; frozen Dec 10 2026"
+    },
+    {
+      "file": "models/intro/A2-advisor/advisor_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A2 Advisor, LOD1; 26-joint extra-v13 King skeleton, no clips in file; frozen Dec 10 2026"
+    },
+    {
+      "file": "models/intro/A2-advisor/advisor_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A2 Advisor, LOD2; 26-joint extra-v13 King skeleton, no clips in file; frozen Dec 10 2026"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/banner_pole/banner_pole_alaska_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/banner_pole/banner_pole_alaska_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/banner_pole/banner_pole_alaska_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/banner_pole/banner_pole_asgard_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/banner_pole/banner_pole_asgard_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/banner_pole/banner_pole_asgard_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/banner_pole/banner_pole_atlantis_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/banner_pole/banner_pole_atlantis_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/banner_pole/banner_pole_atlantis_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/banner_pole/banner_pole_cape_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/banner_pole/banner_pole_cape_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/banner_pole/banner_pole_cape_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/banner_pole/banner_pole_egypt_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/banner_pole/banner_pole_egypt_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/banner_pole/banner_pole_egypt_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/banner_pole/banner_pole_eldorado_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/banner_pole/banner_pole_eldorado_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/banner_pole/banner_pole_eldorado_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/banner_pole/banner_pole_lumuria_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/banner_pole/banner_pole_lumuria_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/banner_pole/banner_pole_lumuria_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/banner_pole/banner_pole_mayan_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/banner_pole/banner_pole_mayan_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/banner_pole/banner_pole_mayan_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/banner_pole/banner_pole_neutral_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/banner_pole/banner_pole_neutral_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/banner_pole/banner_pole_neutral_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/banner_pole/banner_pole_sahul_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/banner_pole/banner_pole_sahul_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/banner_pole/banner_pole_sahul_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/banner_pole/banner_pole_siberia_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/banner_pole/banner_pole_siberia_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/banner_pole/banner_pole_siberia_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/banner_pole/banner_pole_sumer_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/banner_pole/banner_pole_sumer_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/banner_pole/banner_pole_sumer_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/banner_pole/banner_pole_tartaria_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/banner_pole/banner_pole_tartaria_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/banner_pole/banner_pole_tartaria_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/banner_pole/banner_pole_thule_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/banner_pole/banner_pole_thule_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/banner_pole/banner_pole_thule_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/banner_pole_torn/banner_pole_torn_alaska_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/banner_pole_torn/banner_pole_torn_alaska_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/banner_pole_torn/banner_pole_torn_alaska_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/banner_pole_torn/banner_pole_torn_asgard_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/banner_pole_torn/banner_pole_torn_asgard_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/banner_pole_torn/banner_pole_torn_asgard_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/banner_pole_torn/banner_pole_torn_atlantis_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/banner_pole_torn/banner_pole_torn_atlantis_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/banner_pole_torn/banner_pole_torn_atlantis_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/banner_pole_torn/banner_pole_torn_cape_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/banner_pole_torn/banner_pole_torn_cape_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/banner_pole_torn/banner_pole_torn_cape_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/banner_pole_torn/banner_pole_torn_egypt_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/banner_pole_torn/banner_pole_torn_egypt_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/banner_pole_torn/banner_pole_torn_egypt_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/banner_pole_torn/banner_pole_torn_eldorado_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/banner_pole_torn/banner_pole_torn_eldorado_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/banner_pole_torn/banner_pole_torn_eldorado_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/banner_pole_torn/banner_pole_torn_lumuria_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/banner_pole_torn/banner_pole_torn_lumuria_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/banner_pole_torn/banner_pole_torn_lumuria_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/banner_pole_torn/banner_pole_torn_mayan_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/banner_pole_torn/banner_pole_torn_mayan_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/banner_pole_torn/banner_pole_torn_mayan_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/banner_pole_torn/banner_pole_torn_neutral_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/banner_pole_torn/banner_pole_torn_neutral_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/banner_pole_torn/banner_pole_torn_neutral_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/banner_pole_torn/banner_pole_torn_sahul_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/banner_pole_torn/banner_pole_torn_sahul_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/banner_pole_torn/banner_pole_torn_sahul_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/banner_pole_torn/banner_pole_torn_siberia_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/banner_pole_torn/banner_pole_torn_siberia_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/banner_pole_torn/banner_pole_torn_siberia_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/banner_pole_torn/banner_pole_torn_sumer_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/banner_pole_torn/banner_pole_torn_sumer_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/banner_pole_torn/banner_pole_torn_sumer_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/banner_pole_torn/banner_pole_torn_tartaria_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/banner_pole_torn/banner_pole_torn_tartaria_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/banner_pole_torn/banner_pole_torn_tartaria_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/banner_pole_torn/banner_pole_torn_thule_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/banner_pole_torn/banner_pole_torn_thule_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/banner_pole_torn/banner_pole_torn_thule_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/brazier/brazier_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/brazier/brazier_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/brazier/brazier_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/emblem_post/emblem_post_alaska_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/emblem_post/emblem_post_alaska_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/emblem_post/emblem_post_alaska_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/emblem_post/emblem_post_asgard_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/emblem_post/emblem_post_asgard_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/emblem_post/emblem_post_asgard_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/emblem_post/emblem_post_atlantis_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/emblem_post/emblem_post_atlantis_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/emblem_post/emblem_post_atlantis_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/emblem_post/emblem_post_cape_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/emblem_post/emblem_post_cape_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/emblem_post/emblem_post_cape_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/emblem_post/emblem_post_egypt_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/emblem_post/emblem_post_egypt_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/emblem_post/emblem_post_egypt_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/emblem_post/emblem_post_eldorado_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/emblem_post/emblem_post_eldorado_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/emblem_post/emblem_post_eldorado_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/emblem_post/emblem_post_lumuria_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/emblem_post/emblem_post_lumuria_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/emblem_post/emblem_post_lumuria_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/emblem_post/emblem_post_mayan_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/emblem_post/emblem_post_mayan_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/emblem_post/emblem_post_mayan_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/emblem_post/emblem_post_neutral_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/emblem_post/emblem_post_neutral_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/emblem_post/emblem_post_neutral_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/emblem_post/emblem_post_sahul_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/emblem_post/emblem_post_sahul_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/emblem_post/emblem_post_sahul_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/emblem_post/emblem_post_siberia_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/emblem_post/emblem_post_siberia_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/emblem_post/emblem_post_siberia_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/emblem_post/emblem_post_sumer_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/emblem_post/emblem_post_sumer_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/emblem_post/emblem_post_sumer_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/emblem_post/emblem_post_tartaria_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/emblem_post/emblem_post_tartaria_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/emblem_post/emblem_post_tartaria_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/emblem_post/emblem_post_thule_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/emblem_post/emblem_post_thule_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/emblem_post/emblem_post_thule_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_banner/gate_banner_alaska_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_banner/gate_banner_alaska_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_banner/gate_banner_alaska_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_banner/gate_banner_asgard_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_banner/gate_banner_asgard_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_banner/gate_banner_asgard_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_banner/gate_banner_atlantis_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_banner/gate_banner_atlantis_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_banner/gate_banner_atlantis_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_banner/gate_banner_cape_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_banner/gate_banner_cape_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_banner/gate_banner_cape_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_banner/gate_banner_egypt_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_banner/gate_banner_egypt_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_banner/gate_banner_egypt_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_banner/gate_banner_eldorado_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_banner/gate_banner_eldorado_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_banner/gate_banner_eldorado_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_banner/gate_banner_lumuria_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_banner/gate_banner_lumuria_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_banner/gate_banner_lumuria_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_banner/gate_banner_mayan_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_banner/gate_banner_mayan_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_banner/gate_banner_mayan_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_banner/gate_banner_neutral_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_banner/gate_banner_neutral_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_banner/gate_banner_neutral_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_banner/gate_banner_sahul_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_banner/gate_banner_sahul_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_banner/gate_banner_sahul_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_banner/gate_banner_siberia_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_banner/gate_banner_siberia_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_banner/gate_banner_siberia_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_banner/gate_banner_sumer_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_banner/gate_banner_sumer_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_banner/gate_banner_sumer_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_banner/gate_banner_tartaria_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_banner/gate_banner_tartaria_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_banner/gate_banner_tartaria_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_banner/gate_banner_thule_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_banner/gate_banner_thule_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_banner/gate_banner_thule_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_banner_furled/gate_banner_furled_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_banner_furled/gate_banner_furled_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_banner_furled/gate_banner_furled_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_sign/gate_sign_alaska_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_sign/gate_sign_alaska_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_sign/gate_sign_alaska_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_sign/gate_sign_asgard_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_sign/gate_sign_asgard_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_sign/gate_sign_asgard_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_sign/gate_sign_atlantis_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_sign/gate_sign_atlantis_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_sign/gate_sign_atlantis_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_sign/gate_sign_cape_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_sign/gate_sign_cape_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_sign/gate_sign_cape_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_sign/gate_sign_egypt_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_sign/gate_sign_egypt_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_sign/gate_sign_egypt_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_sign/gate_sign_eldorado_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_sign/gate_sign_eldorado_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_sign/gate_sign_eldorado_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_sign/gate_sign_lumuria_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_sign/gate_sign_lumuria_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_sign/gate_sign_lumuria_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_sign/gate_sign_mayan_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_sign/gate_sign_mayan_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_sign/gate_sign_mayan_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_sign/gate_sign_neutral_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_sign/gate_sign_neutral_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_sign/gate_sign_neutral_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_sign/gate_sign_sahul_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_sign/gate_sign_sahul_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_sign/gate_sign_sahul_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_sign/gate_sign_siberia_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_sign/gate_sign_siberia_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_sign/gate_sign_siberia_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_sign/gate_sign_sumer_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_sign/gate_sign_sumer_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_sign/gate_sign_sumer_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_sign/gate_sign_tartaria_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_sign/gate_sign_tartaria_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_sign/gate_sign_tartaria_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_sign/gate_sign_thule_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_sign/gate_sign_thule_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_sign/gate_sign_thule_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_sign_broken/gate_sign_broken_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_sign_broken/gate_sign_broken_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/gate_sign_broken/gate_sign_broken_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/name_board/name_board_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/name_board/name_board_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/name_board/name_board_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/name_board_burned/name_board_burned_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/name_board_burned/name_board_burned_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/name_board_burned/name_board_burned_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/palisade_dressing/palisade_dressing_alaska_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/palisade_dressing/palisade_dressing_alaska_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/palisade_dressing/palisade_dressing_alaska_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/palisade_dressing/palisade_dressing_asgard_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/palisade_dressing/palisade_dressing_asgard_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/palisade_dressing/palisade_dressing_asgard_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/palisade_dressing/palisade_dressing_atlantis_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/palisade_dressing/palisade_dressing_atlantis_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/palisade_dressing/palisade_dressing_atlantis_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/palisade_dressing/palisade_dressing_cape_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/palisade_dressing/palisade_dressing_cape_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/palisade_dressing/palisade_dressing_cape_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/palisade_dressing/palisade_dressing_egypt_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/palisade_dressing/palisade_dressing_egypt_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/palisade_dressing/palisade_dressing_egypt_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/palisade_dressing/palisade_dressing_eldorado_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/palisade_dressing/palisade_dressing_eldorado_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/palisade_dressing/palisade_dressing_eldorado_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/palisade_dressing/palisade_dressing_lumuria_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/palisade_dressing/palisade_dressing_lumuria_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/palisade_dressing/palisade_dressing_lumuria_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/palisade_dressing/palisade_dressing_mayan_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/palisade_dressing/palisade_dressing_mayan_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/palisade_dressing/palisade_dressing_mayan_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/palisade_dressing/palisade_dressing_neutral_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/palisade_dressing/palisade_dressing_neutral_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/palisade_dressing/palisade_dressing_neutral_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/palisade_dressing/palisade_dressing_sahul_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/palisade_dressing/palisade_dressing_sahul_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/palisade_dressing/palisade_dressing_sahul_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/palisade_dressing/palisade_dressing_siberia_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/palisade_dressing/palisade_dressing_siberia_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/palisade_dressing/palisade_dressing_siberia_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/palisade_dressing/palisade_dressing_sumer_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/palisade_dressing/palisade_dressing_sumer_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/palisade_dressing/palisade_dressing_sumer_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/palisade_dressing/palisade_dressing_tartaria_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/palisade_dressing/palisade_dressing_tartaria_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/palisade_dressing/palisade_dressing_tartaria_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/palisade_dressing/palisade_dressing_thule_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/palisade_dressing/palisade_dressing_thule_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/palisade_dressing/palisade_dressing_thule_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/stake_barricade/stake_barricade_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/stake_barricade/stake_barricade_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/stake_barricade/stake_barricade_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/throne_dais/throne_dais_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/throne_dais/throne_dais_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/throne_dais/throne_dais_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/torch_post/torch_post_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/torch_post/torch_post_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/torch_post/torch_post_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/totem/totem_alaska_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/totem/totem_alaska_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/totem/totem_alaska_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/totem/totem_asgard_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/totem/totem_asgard_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/totem/totem_asgard_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/totem/totem_atlantis_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/totem/totem_atlantis_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/totem/totem_atlantis_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/totem/totem_cape_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/totem/totem_cape_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/totem/totem_cape_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/totem/totem_egypt_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/totem/totem_egypt_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/totem/totem_egypt_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/totem/totem_eldorado_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/totem/totem_eldorado_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/totem/totem_eldorado_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/totem/totem_lumuria_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/totem/totem_lumuria_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/totem/totem_lumuria_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/totem/totem_mayan_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/totem/totem_mayan_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/totem/totem_mayan_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/totem/totem_neutral_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/totem/totem_neutral_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/totem/totem_neutral_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/totem/totem_sahul_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/totem/totem_sahul_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/totem/totem_sahul_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/totem/totem_siberia_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/totem/totem_siberia_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/totem/totem_siberia_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/totem/totem_sumer_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/totem/totem_sumer_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/totem/totem_sumer_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/totem/totem_tartaria_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/totem/totem_tartaria_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/totem/totem_tartaria_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/totem/totem_thule_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/totem/totem_thule_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A3-city-dressing/totem/totem_thule_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A3 tribal city dressing rev 3"
     }
   ]
 }
