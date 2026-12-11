@@ -1,0 +1,184 @@
+{
+ "ticket": "#715",
+ "part": "A7",
+ "size": "540x810",
+ "format": "jpeg q90",
+ "note": "540x810 JPEG, same 2:3 card size as KING_SRC. No frame is baked in; the engine draws it. Keep faces inside the centre 4:5 band (rows 68-742). The Shangri-La leader (lumuria) is titled Chief. Source paths in each item are staging-only and are not in the tag.",
+ "items": [
+  {
+   "speaker": "advisor",
+   "empire": null,
+   "name": "Ysmae",
+   "title": "Keeper of Oaths",
+   "file": "advisor.jpg",
+   "source": "A2 Advisor (v15 look), rigged master with 2K textures",
+   "status": "approved (Michael, Dec 10 2026 7:26 PM CT)",
+   "sha256": "4e06c8dd84651ce4beb32b18f8d45068851ec09afa2de7afc15e5d4665a2d67d"
+  },
+  {
+   "speaker": "chief",
+   "empire": "asgard",
+   "name": "Ragna the Floe-Breaker",
+   "title": "Chief",
+   "city": "Frostholm",
+   "file": "chief_asgard.jpg",
+   "source": "A1 Chief (v16 look) + 2048 px per-empire trim texture",
+   "status": "approved (Michael, Dec 10 2026 7:26 PM CT)",
+   "sha256": "f410ac151deefe0905f28c3f422b71cfd4c8074b887fc769684b6dea8fedb5e5"
+  },
+  {
+   "speaker": "chief",
+   "empire": "eldorado",
+   "name": "Zanqua the Idol-Taker",
+   "title": "Chief",
+   "city": "Hollow Canopy",
+   "file": "chief_eldorado.jpg",
+   "source": "A1 Chief (v16 look) + 2048 px per-empire trim texture",
+   "status": "approved (Michael, Dec 10 2026 7:26 PM CT)",
+   "sha256": "68775a6184ca670f726d6d8f819f4d282cb4c997a6b02faf55cbb012aa1a063f"
+  },
+  {
+   "speaker": "chief",
+   "empire": "mayan",
+   "name": "Tzamal the Jade-Handed",
+   "title": "Chief",
+   "city": "Smokestep",
+   "file": "chief_mayan.jpg",
+   "source": "A1 Chief (v16 look) + 2048 px per-empire trim texture",
+   "status": "approved (Michael, Dec 10 2026 7:26 PM CT)",
+   "sha256": "ea785c7c0a90ac78799f3c359ee6725438df805ab8da6c2c9a45117db0aca18c"
+  },
+  {
+   "speaker": "chief",
+   "empire": "tartaria",
+   "name": "Dargun the Red-Banner",
+   "title": "Chief",
+   "city": "Windbanner Camp",
+   "file": "chief_tartaria.jpg",
+   "source": "A1 Chief (v16 look) + 2048 px per-empire trim texture",
+   "status": "approved (Michael, Dec 10 2026 7:26 PM CT)",
+   "sha256": "6748f144808c8d5e46c4205be98fb75829f21f62f5513f93d64b884ba0dfcf60"
+  },
+  {
+   "speaker": "chief",
+   "empire": "siberia",
+   "name": "Dobrun the Antler-Crowned",
+   "title": "Chief",
+   "city": "Birchring",
+   "file": "chief_siberia.jpg",
+   "source": "A1 Chief (v16 look) + 2048 px per-empire trim texture",
+   "status": "approved (Michael, Dec 10 2026 7:26 PM CT)",
+   "sha256": "e06c161b24ec6141dfa4bdb75ded317e50ff12e283683a8a11c747760378617f"
+  },
+  {
+   "speaker": "chief",
+   "empire": "lumuria",
+   "name": "Maruvai the Storm-Drummer",
+   "title": "Chief",
+   "city": "Rainstep",
+   "file": "chief_lumuria.jpg",
+   "source": "A1 Chief (v16 look) + 2048 px per-empire trim texture",
+   "status": "approved (Michael, Dec 10 2026 7:26 PM CT)",
+   "sha256": "90ba62f0a56eb555d17ce6a7b091e853327c7e437f550c7db381a270efe456a8"
+  },
+  {
+   "speaker": "chief",
+   "empire": "egypt",
+   "name": "Merenkha the Jackal-Banner",
+   "title": "Chief",
+   "city": "Sandmark",
+   "file": "chief_egypt.jpg",
+   "source": "A1 Chief (v16 look) + 2048 px per-empire trim texture",
+   "status": "approved (Michael, Dec 10 2026 7:26 PM CT)",
+   "sha256": "d103130a3d2cc9f0b77b5d512d57ef72fc680753d1ae17dcf82bbb5e78efaaf0"
+  },
+  {
+   "speaker": "chief",
+   "empire": "sumer",
+   "name": "Zabirun the Reed-Cutter",
+   "title": "Chief",
+   "city": "Reedfork",
+   "file": "chief_sumer.jpg",
+   "source": "A1 Chief (v16 look) + 2048 px per-empire trim texture",
+   "status": "approved (Michael, Dec 10 2026 7:26 PM CT)",
+   "sha256": "27bac508d185a3789ab4d44bb04b97c7e098d4102d2bea70288d959c946ff948"
+  },
+  {
+   "speaker": "chief",
+   "empire": "cape",
+   "name": "Nkuba the Thorn-Wall",
+   "title": "Chief",
+   "city": "Thornfold",
+   "file": "chief_cape.jpg",
+   "source": "A1 Chief (v16 look) + 2048 px per-empire trim texture",
+   "status": "approved (Michael, Dec 10 2026 7:26 PM CT)",
+   "sha256": "b9022b9d2a17788ef6eb92d294738717b3b1c614eefbe5829a89f3084a8e1f94"
+  },
+  {
+   "speaker": "chief",
+   "empire": "sahul",
+   "name": "Kaimara the Tide-Reader",
+   "title": "Chief",
+   "city": "Shellmouth",
+   "file": "chief_sahul.jpg",
+   "source": "A1 Chief (v16 look) + 2048 px per-empire trim texture",
+   "status": "approved (Michael, Dec 10 2026 7:26 PM CT)",
+   "sha256": "84848dc86e228d50d6de4c1da142f61489056557d59ccd34c8ba9c31b1f1aab9"
+  },
+  {
+   "speaker": "chief",
+   "empire": "thule",
+   "name": "Vandrik the Grey-Pack",
+   "title": "Jarl",
+   "city": "Greyshore",
+   "file": "chief_thule.jpg",
+   "source": "A1 Chief (v16 look) + 2048 px per-empire trim texture",
+   "status": "approved (Michael, Dec 10 2026 7:26 PM CT)",
+   "sha256": "911659e71d8197a6f97ead7b94aad6b92ca3a3cacae5dfeb2a0a3f0da8726102"
+  },
+  {
+   "speaker": "chief",
+   "empire": "alaska",
+   "name": "Orrek the Pine-Breaker",
+   "title": "Chief",
+   "city": "Pinegate",
+   "file": "chief_alaska.jpg",
+   "source": "A1 Chief (v16 look) + 2048 px per-empire trim texture",
+   "status": "approved (Michael, Dec 10 2026 7:26 PM CT)",
+   "sha256": "47f7a0e2cdb2402415e418207811f9a7989da737cfbcbd04f4ec8c6a2e12cb77"
+  },
+  {
+   "speaker": "chief",
+   "empire": "atlantis",
+   "name": "Corvane the Ford-Warden",
+   "title": "Chief",
+   "city": "Stoneford",
+   "file": "chief_atlantis.jpg",
+   "source": "A1 Chief (v16 look) + 2048 px per-empire trim texture",
+   "status": "approved (Michael, Dec 10 2026 7:26 PM CT)",
+   "sha256": "691def27b2ea1c994e06191e32dcde5487eef021c07428f140ff79970445b47a"
+  },
+  {
+   "speaker": "patrol_captain",
+   "empire": null,
+   "name": "Patrol captain",
+   "title": "Patrol captain",
+   "file": "patrol_captain.jpg",
+   "source": "Dedicated Meshy model (raw): raw/meshy_captain/glb.glb, 1500 tris, PBR 2K; static A-pose, bust render",
+   "status": "approved (Michael, Dec 10 2026 7:26 PM CT)",
+   "sha256": "060e8108dfbe8984506c9e2ede8b3a28fffb74af62151eaec7fb877a76c55de4"
+  },
+  {
+   "speaker": "messenger",
+   "empire": null,
+   "name": "Messenger",
+   "title": "Messenger",
+   "file": "messenger.jpg",
+   "source": "Dedicated Meshy model (raw): raw/meshy_messenger/glb.glb, 1492 tris, PBR 2K; static A-pose, bust render",
+   "status": "approved (Michael, Dec 10 2026 7:26 PM CT)",
+   "sha256": "0fef708e582c38f75f967e5275cc60193b748ccc5b6f7e71bb64db049a20ab58"
+  }
+ ],
+ "version": "v2",
+ "approval": "Michael, Dec 10 2026 7:26 PM CT (relayed by COO): \"Approve all 16 portraits with the dark glow backdrop\""
+}
