@@ -2085,6 +2085,114 @@
       "forward": "+Z",
       "up": "+Y",
       "note": "#715 A5 dragon oath-collar, young dragon only; frozen Dec 10 2026; Thule crest-gap variant (Thule only)"
+    },
+    {
+      "file": "models/intro/A4-raid-hamlets/hamlet_a/hamlet_a_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A4 raid hamlets, frozen Dec 10 2026; hamlet 1 (granary hamlet), raid world units (wu, man = 2), place at scale 1.0; granary slot at (12,-20) rotY -31 deg"
+    },
+    {
+      "file": "models/intro/A4-raid-hamlets/hamlet_a/hamlet_a_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A4 raid hamlets, frozen Dec 10 2026; hamlet 1 (granary hamlet), raid world units (wu, man = 2), place at scale 1.0; granary slot at (12,-20) rotY -31 deg"
+    },
+    {
+      "file": "models/intro/A4-raid-hamlets/hamlet_a/hamlet_a_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A4 raid hamlets, frozen Dec 10 2026; hamlet 1 (granary hamlet), raid world units (wu, man = 2), place at scale 1.0; granary slot at (12,-20) rotY -31 deg"
+    },
+    {
+      "file": "models/intro/A4-raid-hamlets/hamlet_b/hamlet_b_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A4 raid hamlets, frozen Dec 10 2026; hamlet 2 (patrol hamlet), raid world units (wu, man = 2), place at scale 1.0"
+    },
+    {
+      "file": "models/intro/A4-raid-hamlets/hamlet_b/hamlet_b_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A4 raid hamlets, frozen Dec 10 2026; hamlet 2 (patrol hamlet), raid world units (wu, man = 2), place at scale 1.0"
+    },
+    {
+      "file": "models/intro/A4-raid-hamlets/hamlet_b/hamlet_b_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A4 raid hamlets, frozen Dec 10 2026; hamlet 2 (patrol hamlet), raid world units (wu, man = 2), place at scale 1.0"
+    },
+    {
+      "file": "models/intro/A4-raid-hamlets/granary/granary_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A4 raid hamlets, frozen Dec 10 2026; granary intact (hamlet 1 only), 9.10 wu"
+    },
+    {
+      "file": "models/intro/A4-raid-hamlets/granary/granary_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A4 raid hamlets, frozen Dec 10 2026; granary intact (hamlet 1 only), 9.10 wu"
+    },
+    {
+      "file": "models/intro/A4-raid-hamlets/granary/granary_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A4 raid hamlets, frozen Dec 10 2026; granary intact (hamlet 1 only), 9.10 wu"
+    },
+    {
+      "file": "models/intro/A4-raid-hamlets/granary_burning/granary_burning_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A4 raid hamlets, frozen Dec 10 2026; granary burning, same pivot; no baked flames (A10 DragonBreath owns fire)"
+    },
+    {
+      "file": "models/intro/A4-raid-hamlets/granary_burning/granary_burning_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A4 raid hamlets, frozen Dec 10 2026; granary burning, same pivot; no baked flames (A10 DragonBreath owns fire)"
+    },
+    {
+      "file": "models/intro/A4-raid-hamlets/granary_burning/granary_burning_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A4 raid hamlets, frozen Dec 10 2026; granary burning, same pivot; no baked flames (A10 DragonBreath owns fire)"
+    },
+    {
+      "file": "models/intro/A4-raid-hamlets/granary_burned/granary_burned_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A4 raid hamlets, frozen Dec 10 2026; granary burned out, same pivot"
+    },
+    {
+      "file": "models/intro/A4-raid-hamlets/granary_burned/granary_burned_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A4 raid hamlets, frozen Dec 10 2026; granary burned out, same pivot"
+    },
+    {
+      "file": "models/intro/A4-raid-hamlets/granary_burned/granary_burned_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A4 raid hamlets, frozen Dec 10 2026; granary burned out, same pivot"
+    },
+    {
+      "file": "models/intro/A4-raid-hamlets/extract_banner/extract_banner_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A4 raid hamlets, frozen Dec 10 2026; extract banner 18.02 wu, pale, engine tinted"
+    },
+    {
+      "file": "models/intro/A4-raid-hamlets/extract_banner/extract_banner_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A4 raid hamlets, frozen Dec 10 2026; extract banner 18.02 wu, pale, engine tinted"
+    },
+    {
+      "file": "models/intro/A4-raid-hamlets/extract_banner/extract_banner_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A4 raid hamlets, frozen Dec 10 2026; extract banner 18.02 wu, pale, engine tinted"
     }
   ]
 }
