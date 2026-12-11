@@ -1,0 +1,557 @@
+{
+ "frame": "dragon rest-pose glTF frame, +Y up, +Z forward, model units = metres",
+ "attach": "rigid on bone Bip001 Neck1 (rest position below)",
+ "collar": {
+  "axis": "+Z",
+  "chain_dir": "-Y (throat)",
+  "inner_D_cm_at_scale_1": 20.6,
+  "outer_D_cm_at_scale_1": 27.6,
+  "band_axial_cm": 6.7
+ },
+ "builds": {
+  "alaska": {
+   "scale": 1.16,
+   "translation": [
+    0,
+    0.194,
+    0.795
+   ],
+   "inner_D_cm": 23.9,
+   "slack_side_mm": 59,
+   "slack_top_mm": 21,
+   "max_pen_mm": 0.2
+  },
+  "asgard": {
+   "scale": 1.12,
+   "translation": [
+    0,
+    0.222,
+    0.833
+   ],
+   "inner_D_cm": 23.1,
+   "slack_side_mm": 54,
+   "slack_top_mm": 20,
+   "max_pen_mm": 0.1
+  },
+  "atlantis": {
+   "scale": 1.03,
+   "translation": [
+    0,
+    0.216,
+    0.861
+   ],
+   "inner_D_cm": 21.2,
+   "slack_side_mm": 51,
+   "slack_top_mm": 19,
+   "max_pen_mm": 0.3
+  },
+  "cape": {
+   "scale": 0.97,
+   "translation": [
+    0,
+    0.228,
+    0.795
+   ],
+   "inner_D_cm": 20.0,
+   "slack_side_mm": 45,
+   "slack_top_mm": 13,
+   "max_pen_mm": 0.0
+  },
+  "egypt": {
+   "scale": 1.3,
+   "translation": [
+    0,
+    0.292,
+    0.81
+   ],
+   "inner_D_cm": 26.8,
+   "slack_side_mm": 80,
+   "slack_top_mm": 17,
+   "max_pen_mm": 0.0
+  },
+  "eldorado": {
+   "scale": 0.92,
+   "translation": [
+    0,
+    0.245,
+    0.819
+   ],
+   "inner_D_cm": 18.9,
+   "slack_side_mm": 41,
+   "slack_top_mm": 11,
+   "max_pen_mm": 0.2
+  },
+  "lumuria": {
+   "scale": 0.95,
+   "translation": [
+    0,
+    0.227,
+    0.81
+   ],
+   "inner_D_cm": 19.6,
+   "slack_side_mm": 44,
+   "slack_top_mm": 18,
+   "max_pen_mm": 0.0
+  },
+  "mayan": {
+   "scale": 0.88,
+   "translation": [
+    0,
+    0.222,
+    0.79
+   ],
+   "inner_D_cm": 18.1,
+   "slack_side_mm": 38,
+   "slack_top_mm": 10,
+   "max_pen_mm": 0.0
+  },
+  "sahul": {
+   "scale": 0.96,
+   "translation": [
+    0,
+    0.204,
+    0.845
+   ],
+   "inner_D_cm": 19.8,
+   "slack_side_mm": 40,
+   "slack_top_mm": 11,
+   "max_pen_mm": 0.2
+  },
+  "siberia": {
+   "scale": 1.6,
+   "translation": [
+    0,
+    0.19,
+    0.862
+   ],
+   "inner_D_cm": 33.0,
+   "slack_side_mm": 99,
+   "slack_top_mm": 67,
+   "max_pen_mm": 28.4,
+   "note": "tall crest at Neck1: does not fit <=1.6; fits at station Neck2 (z=0.928, centre_y 0.185) with scale 0.89"
+  },
+  "sumer": {
+   "scale": 1.01,
+   "translation": [
+    0,
+    0.196,
+    0.78
+   ],
+   "inner_D_cm": 20.8,
+   "slack_side_mm": 40,
+   "slack_top_mm": 9,
+   "max_pen_mm": 0.0
+  },
+  "tartaria": {
+   "scale": 1.27,
+   "translation": [
+    0,
+    0.238,
+    0.91
+   ],
+   "inner_D_cm": 26.2,
+   "slack_side_mm": 36,
+   "slack_top_mm": 27,
+   "max_pen_mm": 0.4
+  },
+  "thule": {
+   "scale": 1.6,
+   "translation": [
+    0,
+    0.275,
+    0.839
+   ],
+   "inner_D_cm": 33.0,
+   "slack_side_mm": 102,
+   "slack_top_mm": 18,
+   "max_pen_mm": 31.7,
+   "note": "very tall dorsal crest (neck depth 27-29 cm): only fits at scale >= 1.46 (Neck mid z=0.872 cy=0.271: 1.46; Neck2 z=0.905 cy=0.286: 1.52); needs a custom crest gap or accept the oversize ring"
+  }
+ },
+ "version": "v4 (Thule crest-gap variant)",
+ "squash": "squash_x is an in-engine non-uniform scale on the collar local x (lateral) axis, applied on top of the uniform scale. Not baked into the GLBs.",
+ "builds_v1_note": "builds = v1 values (unchanged, for reference). builds_v3 = new fit.",
+ "builds_v3": {
+  "alaska": {
+   "station": "n1",
+   "bone": "Bip001 Neck1",
+   "translation": [
+    0,
+    0.194,
+    0.795
+   ],
+   "scale": 1.16,
+   "squash_x": 0.65,
+   "slack_side_mm": 12,
+   "slack_top_mm": 9,
+   "max_pen_mm": 0.5,
+   "round_ring_same_station": {
+    "scale": 1.16,
+    "squash_x": 1.0,
+    "slack_side_mm": 53,
+    "slack_top_mm": 9
+   },
+   "neck_w_cm": 12.1,
+   "neck_d_cm": 19.6
+  },
+  "asgard": {
+   "station": "n1",
+   "bone": "Bip001 Neck1",
+   "translation": [
+    0,
+    0.222,
+    0.833
+   ],
+   "scale": 1.13,
+   "squash_x": 0.65,
+   "slack_side_mm": 9,
+   "slack_top_mm": 9,
+   "max_pen_mm": 0.28,
+   "round_ring_same_station": {
+    "scale": 1.12,
+    "squash_x": 1.0,
+    "slack_side_mm": 49,
+    "slack_top_mm": 8
+   },
+   "neck_w_cm": 12.2,
+   "neck_d_cm": 19.0
+  },
+  "atlantis": {
+   "station": "n1",
+   "bone": "Bip001 Neck1",
+   "translation": [
+    0,
+    0.216,
+    0.861
+   ],
+   "scale": 1.04,
+   "squash_x": 0.65,
+   "slack_side_mm": 9,
+   "slack_top_mm": 8,
+   "max_pen_mm": 0.42,
+   "round_ring_same_station": {
+    "scale": 1.03,
+    "squash_x": 1.0,
+    "slack_side_mm": 46,
+    "slack_top_mm": 7
+   },
+   "neck_w_cm": 11.1,
+   "neck_d_cm": 17.4
+  },
+  "cape": {
+   "station": "n1",
+   "bone": "Bip001 Neck1",
+   "translation": [
+    0,
+    0.228,
+    0.795
+   ],
+   "scale": 0.98,
+   "squash_x": 0.65,
+   "slack_side_mm": 6,
+   "slack_top_mm": 5,
+   "max_pen_mm": 0.13,
+   "round_ring_same_station": {
+    "scale": 0.97,
+    "squash_x": 1.0,
+    "slack_side_mm": 41,
+    "slack_top_mm": 4
+   },
+   "neck_w_cm": 10.9,
+   "neck_d_cm": 17.4
+  },
+  "egypt": {
+   "station": "n1",
+   "bone": "Bip001 Neck1",
+   "translation": [
+    0,
+    0.292,
+    0.81
+   ],
+   "scale": 1.31,
+   "squash_x": 0.65,
+   "slack_side_mm": 28,
+   "slack_top_mm": 10,
+   "max_pen_mm": 0.26,
+   "round_ring_same_station": {
+    "scale": 1.3,
+    "squash_x": 1.0,
+    "slack_side_mm": 74,
+    "slack_top_mm": 9
+   },
+   "neck_w_cm": 10.8,
+   "neck_d_cm": 23.3
+  },
+  "eldorado": {
+   "station": "n1",
+   "bone": "Bip001 Neck1",
+   "translation": [
+    0,
+    0.245,
+    0.819
+   ],
+   "scale": 0.93,
+   "squash_x": 0.65,
+   "slack_side_mm": 3,
+   "slack_top_mm": 6,
+   "max_pen_mm": 0.33,
+   "round_ring_same_station": {
+    "scale": 0.92,
+    "squash_x": 1.0,
+    "slack_side_mm": 36,
+    "slack_top_mm": 5
+   },
+   "neck_w_cm": 10.7,
+   "neck_d_cm": 16.7
+  },
+  "lumuria": {
+   "station": "n1",
+   "bone": "Bip001 Neck1",
+   "translation": [
+    0,
+    0.227,
+    0.81
+   ],
+   "scale": 0.96,
+   "squash_x": 0.65,
+   "slack_side_mm": 6,
+   "slack_top_mm": 7,
+   "max_pen_mm": 0.13,
+   "round_ring_same_station": {
+    "scale": 0.95,
+    "squash_x": 1.0,
+    "slack_side_mm": 40,
+    "slack_top_mm": 6
+   },
+   "neck_w_cm": 10.7,
+   "neck_d_cm": 16.0
+  },
+  "mayan": {
+   "station": "n1",
+   "bone": "Bip001 Neck1",
+   "translation": [
+    0,
+    0.222,
+    0.79
+   ],
+   "scale": 0.89,
+   "squash_x": 0.65,
+   "slack_side_mm": 2,
+   "slack_top_mm": 4,
+   "max_pen_mm": 0.0,
+   "round_ring_same_station": {
+    "scale": 0.88,
+    "squash_x": 1.0,
+    "slack_side_mm": 33,
+    "slack_top_mm": 3
+   },
+   "neck_w_cm": 10.6,
+   "neck_d_cm": 16.2
+  },
+  "sahul": {
+   "station": "n1",
+   "bone": "Bip001 Neck1",
+   "translation": [
+    0,
+    0.204,
+    0.845
+   ],
+   "scale": 0.96,
+   "squash_x": 1.0,
+   "slack_side_mm": 34,
+   "slack_top_mm": 3,
+   "max_pen_mm": 0.2,
+   "round_ring_same_station": {
+    "scale": 0.96,
+    "squash_x": 1.0,
+    "slack_side_mm": 34,
+    "slack_top_mm": 3
+   },
+   "neck_w_cm": 11.8,
+   "neck_d_cm": 17.5,
+   "note": "squash not applied: the 0.65-0.75 range needs uniform scale 1.04 (+8%) for zero penetration; kept the round ring at scale 0.96"
+  },
+  "siberia": {
+   "station": "n2",
+   "bone": "Bip001 Neck2",
+   "translation": [
+    0,
+    0.185,
+    0.928
+   ],
+   "scale": 0.9,
+   "squash_x": 0.69,
+   "slack_side_mm": 0,
+   "slack_top_mm": 6,
+   "max_pen_mm": 0.01,
+   "round_ring_same_station": {
+    "scale": 0.89,
+    "squash_x": 1.0,
+    "slack_side_mm": 27,
+    "slack_top_mm": 5
+   },
+   "neck_w_cm": 11.8,
+   "neck_d_cm": 16.6,
+   "note": "station Neck2 (v1 json listed the Neck1 result 1.6 which does not fit; Neck2 is 0.89 round)"
+  },
+  "sumer": {
+   "station": "n1",
+   "bone": "Bip001 Neck1",
+   "translation": [
+    0,
+    0.196,
+    0.78
+   ],
+   "scale": 1.02,
+   "squash_x": 0.66,
+   "slack_side_mm": 0,
+   "slack_top_mm": 6,
+   "max_pen_mm": 0.07,
+   "round_ring_same_station": {
+    "scale": 1.01,
+    "squash_x": 1.0,
+    "slack_side_mm": 34,
+    "slack_top_mm": 5
+   },
+   "neck_w_cm": 12.8,
+   "neck_d_cm": 19.0,
+   "note": "q 0.65 gives side slack -1 mm (collar bbox inside neck bbox) so q 0.66 chosen"
+  },
+  "tartaria": {
+   "station": "n1",
+   "bone": "Bip001 Neck1",
+   "translation": [
+    0,
+    0.238,
+    0.91
+   ],
+   "scale": 1.27,
+   "squash_x": 1.0,
+   "slack_side_mm": 35,
+   "slack_top_mm": 22,
+   "max_pen_mm": 0.4,
+   "round_ring_same_station": {
+    "scale": 1.27,
+    "squash_x": 1.0,
+    "slack_side_mm": 35,
+    "slack_top_mm": 22
+   },
+   "neck_w_cm": 18.9,
+   "neck_d_cm": 20.7,
+   "note": "squash not applied: the 0.65-0.75 range needs uniform scale 1.62-1.64 (+28%) because of the lateral horn bases at the neck; kept the round ring at scale 1.27"
+  },
+  "thule": {
+   "station": "n2",
+   "bone": "Bip001 Neck2",
+   "translation": [
+    0,
+    0.23,
+    0.905
+   ],
+   "scale": 1.025,
+   "squash_x": 0.7,
+   "slack_side_mm": 9,
+   "slack_top_mm": null,
+   "max_pen_mm": 0.0,
+   "round_ring_same_station": {
+    "scale": 1.51,
+    "squash_x": 1.0,
+    "slack_side_mm": 92,
+    "slack_top_mm": 4
+   },
+   "neck_w_cm": 11.6,
+   "neck_d_cm": 28.4,
+   "note": "Michael (Dec 10, 5:29 PM CT): cut a crest gap. Thule uses the separate variant files a5_collar_thule_{intact,broken}_lod{0,1,2}.glb: an open gap |x|<3.2 cm (collar local) at the top of the ring where the crest passes, cut edges capped with the broken_edge dark-steel material. Fit: Neck2, collar centre y=0.23 (0.048 below the Neck2 bone y 0.278), scale 1.025, squash 0.70, zero penetration of the real collar wall profile (1 mm dragon-surface sampling), min lining clearance 14.9 mm (collar-local radial). The standard (non-gap) collar at Thule needs scale 1.52 and is no longer used for Thule.",
+   "variant": "thule_gap",
+   "gap_half_width_local_m": 0.032,
+   "gap_total_width_world_cm": 4.6,
+   "min_lining_clearance_mm": 14.9,
+   "files": [
+    "a5_collar_thule_intact_lod0.glb",
+    "a5_collar_thule_intact_lod1.glb",
+    "a5_collar_thule_intact_lod2.glb",
+    "a5_collar_thule_broken_lod0.glb",
+    "a5_collar_thule_broken_lod1.glb",
+    "a5_collar_thule_broken_lod2.glb"
+   ]
+  }
+ },
+ "glb_sha256": {
+  "a5_collar_broken_lod0.glb": "921063be047482e0882b4ea8d39b12a10b073b7b7c83da5ae6d0f00a37ed830f",
+  "a5_collar_broken_lod1.glb": "f9f6ba457f5cd6dc9ff35f629f46002e8ad18ab9dfa494fcfe402eaf1f0a70b4",
+  "a5_collar_broken_lod2.glb": "34008b80fbe7cf4d5dbe015e56462fa42ff807031efb695d95d3594e3e9bee55",
+  "a5_collar_intact_lod0.glb": "b171a8930ad394c49046bc5815ff2db5fbf77becfb5b1cc79a25a2b67f894db7",
+  "a5_collar_intact_lod1.glb": "bd8245379bbd3a0819fb37d32356efa69ec0586f56c3044b362970b457fd269d",
+  "a5_collar_intact_lod2.glb": "08bf24fe6876635a5df0630c6da205eedf3a73f3aa68b6c40d45af617ffce362",
+  "a5_collar_thule_broken_lod0.glb": "55798267f999ecee54c7d3bbefffa1ed86473480467aab2422fcb17ed920ed7a",
+  "a5_collar_thule_broken_lod1.glb": "daa30f4594c9c0ef2553d23da640ad498fef72908ca5a73b68edcfa01d043c8e",
+  "a5_collar_thule_broken_lod2.glb": "07174fae28ab917804ddf8a30ddde6381040d60328f45166f8c55e51b462ff59",
+  "a5_collar_thule_intact_lod0.glb": "7dc86f0b006b311e82406d2d56815db3676715858ddfaf8b5cd744923598ba05",
+  "a5_collar_thule_intact_lod1.glb": "8397da7926188455f3b8668ebec88b23a022a367a9af853f789ff273891197aa",
+  "a5_collar_thule_intact_lod2.glb": "fdefd657620d44e7851c47ba1a9df40b3efbca630c4c825f4428ae6fc319099d"
+ },
+ "builds_v3_previous_thule": {
+  "station": "n2",
+  "bone": "Bip001 Neck2",
+  "translation": [
+   0,
+   0.286,
+   0.905
+  ],
+  "scale": 1.52,
+  "squash_x": 0.65,
+  "slack_side_mm": 39,
+  "slack_top_mm": 5,
+  "max_pen_mm": 0.0,
+  "round_ring_same_station": {
+   "scale": 1.51,
+   "squash_x": 1.0,
+   "slack_side_mm": 92,
+   "slack_top_mm": 4
+  },
+  "neck_w_cm": 11.6,
+  "neck_d_cm": 28.4,
+  "note": "COO: sit at Neck2 like Siberia, do not scale to 1.46. Measured at Neck2 the smallest zero-penetration scale is 1.51 (round) / 1.52 (with squash 0.65). Neck3 and Head are worse (1.75, 1.84). The tall crest runs along the whole neck, so moving up does not remove it."
+ },
+ "thule_gap_variant": {
+  "gap_half_width_local_m": 0.032,
+  "tris": {
+   "intact": [
+    2254,
+    1126,
+    562
+   ],
+   "broken": [
+    2762,
+    1378,
+    688
+   ]
+  },
+  "kib": {
+   "intact": [
+    134.8,
+    56.3,
+    23.8
+   ],
+   "broken": [
+    155.4,
+    70.3,
+    39.6
+   ]
+  },
+  "verify": {
+   "z0": 0.905,
+   "cy": 0.23,
+   "s": 1.025,
+   "q": 0.7,
+   "penetrating": 0,
+   "max_depth_mm": 0.0,
+   "min_clear_mm": 14.929229831635444
+  },
+  "search": "work/thule_search.json",
+  "builder": "tools/build_states_thule.py",
+  "verifier": "tools/thule_verify.py",
+  "unchanged_original_glb_hashes_verified": true,
+  "published": false
+ }
+}

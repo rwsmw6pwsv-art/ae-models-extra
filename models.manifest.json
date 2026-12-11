@@ -2013,6 +2013,78 @@
       "forward": "+Z",
       "up": "+Y",
       "note": "#715 A3 tribal city dressing rev 3"
+    },
+    {
+      "file": "models/intro/A5-oath-collar/a5_collar_broken_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A5 dragon oath-collar, young dragon only; frozen Dec 10 2026; broken state, clip Break 1.6 s"
+    },
+    {
+      "file": "models/intro/A5-oath-collar/a5_collar_broken_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A5 dragon oath-collar, young dragon only; frozen Dec 10 2026; broken state, clip Break 1.6 s"
+    },
+    {
+      "file": "models/intro/A5-oath-collar/a5_collar_broken_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A5 dragon oath-collar, young dragon only; frozen Dec 10 2026; broken state, clip Break 1.6 s"
+    },
+    {
+      "file": "models/intro/A5-oath-collar/a5_collar_intact_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A5 dragon oath-collar, young dragon only; frozen Dec 10 2026"
+    },
+    {
+      "file": "models/intro/A5-oath-collar/a5_collar_intact_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A5 dragon oath-collar, young dragon only; frozen Dec 10 2026"
+    },
+    {
+      "file": "models/intro/A5-oath-collar/a5_collar_intact_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A5 dragon oath-collar, young dragon only; frozen Dec 10 2026"
+    },
+    {
+      "file": "models/intro/A5-oath-collar/a5_collar_thule_broken_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A5 dragon oath-collar, young dragon only; frozen Dec 10 2026; Thule crest-gap variant (Thule only); broken state, clip Break 1.6 s"
+    },
+    {
+      "file": "models/intro/A5-oath-collar/a5_collar_thule_broken_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A5 dragon oath-collar, young dragon only; frozen Dec 10 2026; Thule crest-gap variant (Thule only); broken state, clip Break 1.6 s"
+    },
+    {
+      "file": "models/intro/A5-oath-collar/a5_collar_thule_broken_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A5 dragon oath-collar, young dragon only; frozen Dec 10 2026; Thule crest-gap variant (Thule only); broken state, clip Break 1.6 s"
+    },
+    {
+      "file": "models/intro/A5-oath-collar/a5_collar_thule_intact_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A5 dragon oath-collar, young dragon only; frozen Dec 10 2026; Thule crest-gap variant (Thule only)"
+    },
+    {
+      "file": "models/intro/A5-oath-collar/a5_collar_thule_intact_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A5 dragon oath-collar, young dragon only; frozen Dec 10 2026; Thule crest-gap variant (Thule only)"
+    },
+    {
+      "file": "models/intro/A5-oath-collar/a5_collar_thule_intact_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#715 A5 dragon oath-collar, young dragon only; frozen Dec 10 2026; Thule crest-gap variant (Thule only)"
     }
   ]
 }
