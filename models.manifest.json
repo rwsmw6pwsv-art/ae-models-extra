@@ -2193,6 +2193,966 @@
       "forward": "+Z",
       "up": "+Y",
       "note": "#715 A4 raid hamlets, frozen Dec 10 2026; extract banner 18.02 wu, pale, engine tinted"
+    },
+    {
+      "file": "models/terrain/field_dressing/desert/ae_field_desert_date_palm_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, desert; atlas embedded (EXT_texture_webp), copy in atlas/dressing_desert.webp; enlarge x1.0 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/desert/ae_field_desert_date_palm_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, desert; atlas embedded (EXT_texture_webp), copy in atlas/dressing_desert.webp; enlarge x1.0 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/desert/ae_field_desert_dead_snag_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, desert; atlas embedded (EXT_texture_webp), copy in atlas/dressing_desert.webp; enlarge x1.0 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/desert/ae_field_desert_dead_snag_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, desert; atlas embedded (EXT_texture_webp), copy in atlas/dressing_desert.webp; enlarge x1.0 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/desert/ae_field_desert_dry_reeds_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, desert; atlas embedded (EXT_texture_webp), copy in atlas/dressing_desert.webp; enlarge x1.45 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/desert/ae_field_desert_dry_reeds_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, desert; atlas embedded (EXT_texture_webp), copy in atlas/dressing_desert.webp; enlarge x1.45 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/desert/ae_field_desert_dry_scrub_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, desert; atlas embedded (EXT_texture_webp), copy in atlas/dressing_desert.webp; enlarge x1.45 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/desert/ae_field_desert_dry_scrub_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, desert; atlas embedded (EXT_texture_webp), copy in atlas/dressing_desert.webp; enlarge x1.45 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/desert/ae_field_desert_palm_clump_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, desert; atlas embedded (EXT_texture_webp), copy in atlas/dressing_desert.webp; enlarge x1.0 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/desert/ae_field_desert_palm_clump_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, desert; atlas embedded (EXT_texture_webp), copy in atlas/dressing_desert.webp; enlarge x1.0 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/desert/ae_field_desert_sandstone_rock_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, desert; atlas embedded (EXT_texture_webp), copy in atlas/dressing_desert.webp; enlarge x1.45 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/desert/ae_field_desert_sandstone_rock_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, desert; atlas embedded (EXT_texture_webp), copy in atlas/dressing_desert.webp; enlarge x1.45 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/desert/ae_field_desert_sandstone_slab_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, desert; atlas embedded (EXT_texture_webp), copy in atlas/dressing_desert.webp; enlarge x2.45 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/desert/ae_field_desert_sandstone_slab_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, desert; atlas embedded (EXT_texture_webp), copy in atlas/dressing_desert.webp; enlarge x2.45 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/desert/ae_field_desert_thorn_bush_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, desert; atlas embedded (EXT_texture_webp), copy in atlas/dressing_desert.webp; enlarge x1.45 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/desert/ae_field_desert_thorn_bush_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, desert; atlas embedded (EXT_texture_webp), copy in atlas/dressing_desert.webp; enlarge x1.45 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/savanna/ae_field_savanna_acacia_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, savanna; atlas embedded (EXT_texture_webp), copy in atlas/dressing_savanna.webp; enlarge x1.0 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/savanna/ae_field_savanna_acacia_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, savanna; atlas embedded (EXT_texture_webp), copy in atlas/dressing_savanna.webp; enlarge x1.0 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/savanna/ae_field_savanna_acacia_small_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, savanna; atlas embedded (EXT_texture_webp), copy in atlas/dressing_savanna.webp; enlarge x1.0 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/savanna/ae_field_savanna_acacia_small_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, savanna; atlas embedded (EXT_texture_webp), copy in atlas/dressing_savanna.webp; enlarge x1.0 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/savanna/ae_field_savanna_dead_snag_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, savanna; atlas embedded (EXT_texture_webp), copy in atlas/dressing_savanna.webp; enlarge x1.0 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/savanna/ae_field_savanna_dead_snag_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, savanna; atlas embedded (EXT_texture_webp), copy in atlas/dressing_savanna.webp; enlarge x1.0 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/savanna/ae_field_savanna_dry_scrub_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, savanna; atlas embedded (EXT_texture_webp), copy in atlas/dressing_savanna.webp; enlarge x1.45 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/savanna/ae_field_savanna_dry_scrub_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, savanna; atlas embedded (EXT_texture_webp), copy in atlas/dressing_savanna.webp; enlarge x1.45 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/savanna/ae_field_savanna_reeds_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, savanna; atlas embedded (EXT_texture_webp), copy in atlas/dressing_savanna.webp; enlarge x1.45 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/savanna/ae_field_savanna_reeds_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, savanna; atlas embedded (EXT_texture_webp), copy in atlas/dressing_savanna.webp; enlarge x1.45 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/savanna/ae_field_savanna_rock_flat_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, savanna; atlas embedded (EXT_texture_webp), copy in atlas/dressing_savanna.webp; enlarge x2.35 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/savanna/ae_field_savanna_rock_flat_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, savanna; atlas embedded (EXT_texture_webp), copy in atlas/dressing_savanna.webp; enlarge x2.35 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/savanna/ae_field_savanna_rock_small_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, savanna; atlas embedded (EXT_texture_webp), copy in atlas/dressing_savanna.webp; enlarge x1.45 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/savanna/ae_field_savanna_rock_small_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, savanna; atlas embedded (EXT_texture_webp), copy in atlas/dressing_savanna.webp; enlarge x1.45 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/savanna/ae_field_savanna_savanna_grass_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, savanna; atlas embedded (EXT_texture_webp), copy in atlas/dressing_savanna.webp; enlarge x1.45 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/savanna/ae_field_savanna_savanna_grass_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, savanna; atlas embedded (EXT_texture_webp), copy in atlas/dressing_savanna.webp; enlarge x1.45 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/mediterranean/ae_field_mediterranean_boulder_cluster_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, mediterranean; atlas embedded (EXT_texture_webp), copy in atlas/dressing_mediterranean.webp; enlarge x1.45 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/mediterranean/ae_field_mediterranean_boulder_cluster_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, mediterranean; atlas embedded (EXT_texture_webp), copy in atlas/dressing_mediterranean.webp; enlarge x1.45 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/mediterranean/ae_field_mediterranean_cypress_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, mediterranean; atlas embedded (EXT_texture_webp), copy in atlas/dressing_mediterranean.webp; enlarge x1.0 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/mediterranean/ae_field_mediterranean_cypress_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, mediterranean; atlas embedded (EXT_texture_webp), copy in atlas/dressing_mediterranean.webp; enlarge x1.0 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/mediterranean/ae_field_mediterranean_dry_grass_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, mediterranean; atlas embedded (EXT_texture_webp), copy in atlas/dressing_mediterranean.webp; enlarge x1.55 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/mediterranean/ae_field_mediterranean_dry_grass_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, mediterranean; atlas embedded (EXT_texture_webp), copy in atlas/dressing_mediterranean.webp; enlarge x1.55 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/mediterranean/ae_field_mediterranean_limestone_rock_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, mediterranean; atlas embedded (EXT_texture_webp), copy in atlas/dressing_mediterranean.webp; enlarge x1.45 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/mediterranean/ae_field_mediterranean_limestone_rock_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, mediterranean; atlas embedded (EXT_texture_webp), copy in atlas/dressing_mediterranean.webp; enlarge x1.45 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/mediterranean/ae_field_mediterranean_limestone_slab_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, mediterranean; atlas embedded (EXT_texture_webp), copy in atlas/dressing_mediterranean.webp; enlarge x2.0 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/mediterranean/ae_field_mediterranean_limestone_slab_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, mediterranean; atlas embedded (EXT_texture_webp), copy in atlas/dressing_mediterranean.webp; enlarge x2.0 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/mediterranean/ae_field_mediterranean_maquis_scrub_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, mediterranean; atlas embedded (EXT_texture_webp), copy in atlas/dressing_mediterranean.webp; enlarge x1.45 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/mediterranean/ae_field_mediterranean_maquis_scrub_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, mediterranean; atlas embedded (EXT_texture_webp), copy in atlas/dressing_mediterranean.webp; enlarge x1.45 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/mediterranean/ae_field_mediterranean_olive_tree_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, mediterranean; atlas embedded (EXT_texture_webp), copy in atlas/dressing_mediterranean.webp; enlarge x1.0 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/mediterranean/ae_field_mediterranean_olive_tree_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, mediterranean; atlas embedded (EXT_texture_webp), copy in atlas/dressing_mediterranean.webp; enlarge x1.0 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/mediterranean/ae_field_mediterranean_reeds_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, mediterranean; atlas embedded (EXT_texture_webp), copy in atlas/dressing_mediterranean.webp; enlarge x1.45 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/mediterranean/ae_field_mediterranean_reeds_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, mediterranean; atlas embedded (EXT_texture_webp), copy in atlas/dressing_mediterranean.webp; enlarge x1.45 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/jungle/ae_field_jungle_broadleaf_bush_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, jungle; atlas embedded (EXT_texture_webp), copy in atlas/dressing_jungle.webp; enlarge x1.45 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/jungle/ae_field_jungle_broadleaf_bush_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, jungle; atlas embedded (EXT_texture_webp), copy in atlas/dressing_jungle.webp; enlarge x1.45 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/jungle/ae_field_jungle_broadleaf_tree_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, jungle; atlas embedded (EXT_texture_webp), copy in atlas/dressing_jungle.webp; enlarge x1.0 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/jungle/ae_field_jungle_broadleaf_tree_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, jungle; atlas embedded (EXT_texture_webp), copy in atlas/dressing_jungle.webp; enlarge x1.0 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/jungle/ae_field_jungle_fallen_log_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, jungle; atlas embedded (EXT_texture_webp), copy in atlas/dressing_jungle.webp; enlarge x1.86 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/jungle/ae_field_jungle_fallen_log_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, jungle; atlas embedded (EXT_texture_webp), copy in atlas/dressing_jungle.webp; enlarge x1.86 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/jungle/ae_field_jungle_fern_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, jungle; atlas embedded (EXT_texture_webp), copy in atlas/dressing_jungle.webp; enlarge x1.45 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/jungle/ae_field_jungle_fern_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, jungle; atlas embedded (EXT_texture_webp), copy in atlas/dressing_jungle.webp; enlarge x1.45 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/jungle/ae_field_jungle_jungle_palm_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, jungle; atlas embedded (EXT_texture_webp), copy in atlas/dressing_jungle.webp; enlarge x1.0 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/jungle/ae_field_jungle_jungle_palm_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, jungle; atlas embedded (EXT_texture_webp), copy in atlas/dressing_jungle.webp; enlarge x1.0 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/jungle/ae_field_jungle_mossy_rock_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, jungle; atlas embedded (EXT_texture_webp), copy in atlas/dressing_jungle.webp; enlarge x1.45 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/jungle/ae_field_jungle_mossy_rock_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, jungle; atlas embedded (EXT_texture_webp), copy in atlas/dressing_jungle.webp; enlarge x1.45 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/jungle/ae_field_jungle_reeds_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, jungle; atlas embedded (EXT_texture_webp), copy in atlas/dressing_jungle.webp; enlarge x1.45 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/jungle/ae_field_jungle_reeds_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, jungle; atlas embedded (EXT_texture_webp), copy in atlas/dressing_jungle.webp; enlarge x1.45 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/jungle/ae_field_jungle_rock_flat_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, jungle; atlas embedded (EXT_texture_webp), copy in atlas/dressing_jungle.webp; enlarge x2.35 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/jungle/ae_field_jungle_rock_flat_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, jungle; atlas embedded (EXT_texture_webp), copy in atlas/dressing_jungle.webp; enlarge x2.35 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/forest/ae_field_forest_fallen_log_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, forest; atlas embedded (EXT_texture_webp), copy in atlas/dressing_forest.webp; enlarge x1.86 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/forest/ae_field_forest_fallen_log_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, forest; atlas embedded (EXT_texture_webp), copy in atlas/dressing_forest.webp; enlarge x1.86 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/forest/ae_field_forest_fern_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, forest; atlas embedded (EXT_texture_webp), copy in atlas/dressing_forest.webp; enlarge x1.45 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/forest/ae_field_forest_fern_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, forest; atlas embedded (EXT_texture_webp), copy in atlas/dressing_forest.webp; enlarge x1.45 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/forest/ae_field_forest_mossy_rock_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, forest; atlas embedded (EXT_texture_webp), copy in atlas/dressing_forest.webp; enlarge x1.45 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/forest/ae_field_forest_mossy_rock_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, forest; atlas embedded (EXT_texture_webp), copy in atlas/dressing_forest.webp; enlarge x1.45 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/forest/ae_field_forest_oak_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, forest; atlas embedded (EXT_texture_webp), copy in atlas/dressing_forest.webp; enlarge x1.0 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/forest/ae_field_forest_oak_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, forest; atlas embedded (EXT_texture_webp), copy in atlas/dressing_forest.webp; enlarge x1.0 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/forest/ae_field_forest_pine_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, forest; atlas embedded (EXT_texture_webp), copy in atlas/dressing_forest.webp; enlarge x1.0 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/forest/ae_field_forest_pine_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, forest; atlas embedded (EXT_texture_webp), copy in atlas/dressing_forest.webp; enlarge x1.0 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/forest/ae_field_forest_reeds_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, forest; atlas embedded (EXT_texture_webp), copy in atlas/dressing_forest.webp; enlarge x1.45 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/forest/ae_field_forest_reeds_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, forest; atlas embedded (EXT_texture_webp), copy in atlas/dressing_forest.webp; enlarge x1.45 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/forest/ae_field_forest_rock_flat_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, forest; atlas embedded (EXT_texture_webp), copy in atlas/dressing_forest.webp; enlarge x2.35 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/forest/ae_field_forest_rock_flat_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, forest; atlas embedded (EXT_texture_webp), copy in atlas/dressing_forest.webp; enlarge x2.35 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/forest/ae_field_forest_underbrush_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, forest; atlas embedded (EXT_texture_webp), copy in atlas/dressing_forest.webp; enlarge x1.45 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/forest/ae_field_forest_underbrush_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, forest; atlas embedded (EXT_texture_webp), copy in atlas/dressing_forest.webp; enlarge x1.45 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/grass/ae_field_grass_bush_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, grass; atlas embedded (EXT_texture_webp), copy in atlas/dressing_grass.webp; enlarge x1.45 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/grass/ae_field_grass_bush_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, grass; atlas embedded (EXT_texture_webp), copy in atlas/dressing_grass.webp; enlarge x1.45 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/grass/ae_field_grass_oak_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, grass; atlas embedded (EXT_texture_webp), copy in atlas/dressing_grass.webp; enlarge x1.0 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/grass/ae_field_grass_oak_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, grass; atlas embedded (EXT_texture_webp), copy in atlas/dressing_grass.webp; enlarge x1.0 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/grass/ae_field_grass_reeds_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, grass; atlas embedded (EXT_texture_webp), copy in atlas/dressing_grass.webp; enlarge x1.45 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/grass/ae_field_grass_reeds_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, grass; atlas embedded (EXT_texture_webp), copy in atlas/dressing_grass.webp; enlarge x1.45 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/grass/ae_field_grass_rock_flat_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, grass; atlas embedded (EXT_texture_webp), copy in atlas/dressing_grass.webp; enlarge x2.35 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/grass/ae_field_grass_rock_flat_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, grass; atlas embedded (EXT_texture_webp), copy in atlas/dressing_grass.webp; enlarge x2.35 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/grass/ae_field_grass_rock_small_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, grass; atlas embedded (EXT_texture_webp), copy in atlas/dressing_grass.webp; enlarge x1.45 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/grass/ae_field_grass_rock_small_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, grass; atlas embedded (EXT_texture_webp), copy in atlas/dressing_grass.webp; enlarge x1.45 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/grass/ae_field_grass_round_tree_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, grass; atlas embedded (EXT_texture_webp), copy in atlas/dressing_grass.webp; enlarge x1.0 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/grass/ae_field_grass_round_tree_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, grass; atlas embedded (EXT_texture_webp), copy in atlas/dressing_grass.webp; enlarge x1.0 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/grass/ae_field_grass_stump_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, grass; atlas embedded (EXT_texture_webp), copy in atlas/dressing_grass.webp; enlarge x2.64 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/grass/ae_field_grass_stump_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, grass; atlas embedded (EXT_texture_webp), copy in atlas/dressing_grass.webp; enlarge x2.64 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/grass/ae_field_grass_tall_grass_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, grass; atlas embedded (EXT_texture_webp), copy in atlas/dressing_grass.webp; enlarge x1.45 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/grass/ae_field_grass_tall_grass_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, grass; atlas embedded (EXT_texture_webp), copy in atlas/dressing_grass.webp; enlarge x1.45 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/steppe/ae_field_steppe_boulder_cluster_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, steppe; atlas embedded (EXT_texture_webp), copy in atlas/dressing_steppe.webp; enlarge x1.45 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/steppe/ae_field_steppe_boulder_cluster_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, steppe; atlas embedded (EXT_texture_webp), copy in atlas/dressing_steppe.webp; enlarge x1.45 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/steppe/ae_field_steppe_dead_snag_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, steppe; atlas embedded (EXT_texture_webp), copy in atlas/dressing_steppe.webp; enlarge x1.0 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/steppe/ae_field_steppe_dead_snag_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, steppe; atlas embedded (EXT_texture_webp), copy in atlas/dressing_steppe.webp; enlarge x1.0 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/steppe/ae_field_steppe_dry_grass_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, steppe; atlas embedded (EXT_texture_webp), copy in atlas/dressing_steppe.webp; enlarge x1.55 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/steppe/ae_field_steppe_dry_grass_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, steppe; atlas embedded (EXT_texture_webp), copy in atlas/dressing_steppe.webp; enlarge x1.55 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/steppe/ae_field_steppe_lone_tree_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, steppe; atlas embedded (EXT_texture_webp), copy in atlas/dressing_steppe.webp; enlarge x1.0 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/steppe/ae_field_steppe_lone_tree_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, steppe; atlas embedded (EXT_texture_webp), copy in atlas/dressing_steppe.webp; enlarge x1.0 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/steppe/ae_field_steppe_reeds_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, steppe; atlas embedded (EXT_texture_webp), copy in atlas/dressing_steppe.webp; enlarge x1.45 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/steppe/ae_field_steppe_reeds_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, steppe; atlas embedded (EXT_texture_webp), copy in atlas/dressing_steppe.webp; enlarge x1.45 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/steppe/ae_field_steppe_rock_flat_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, steppe; atlas embedded (EXT_texture_webp), copy in atlas/dressing_steppe.webp; enlarge x2.35 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/steppe/ae_field_steppe_rock_flat_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, steppe; atlas embedded (EXT_texture_webp), copy in atlas/dressing_steppe.webp; enlarge x2.35 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/steppe/ae_field_steppe_rock_small_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, steppe; atlas embedded (EXT_texture_webp), copy in atlas/dressing_steppe.webp; enlarge x1.45 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/steppe/ae_field_steppe_rock_small_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, steppe; atlas embedded (EXT_texture_webp), copy in atlas/dressing_steppe.webp; enlarge x1.45 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/steppe/ae_field_steppe_sagebrush_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, steppe; atlas embedded (EXT_texture_webp), copy in atlas/dressing_steppe.webp; enlarge x1.45 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/steppe/ae_field_steppe_sagebrush_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, steppe; atlas embedded (EXT_texture_webp), copy in atlas/dressing_steppe.webp; enlarge x1.45 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/mountain/ae_field_mountain_alpine_scrub_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, mountain; atlas embedded (EXT_texture_webp), copy in atlas/dressing_mountain.webp; enlarge x1.78 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/mountain/ae_field_mountain_alpine_scrub_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, mountain; atlas embedded (EXT_texture_webp), copy in atlas/dressing_mountain.webp; enlarge x1.78 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/mountain/ae_field_mountain_dead_snag_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, mountain; atlas embedded (EXT_texture_webp), copy in atlas/dressing_mountain.webp; enlarge x1.0 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/mountain/ae_field_mountain_dead_snag_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, mountain; atlas embedded (EXT_texture_webp), copy in atlas/dressing_mountain.webp; enlarge x1.0 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/mountain/ae_field_mountain_grass_tuft_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, mountain; atlas embedded (EXT_texture_webp), copy in atlas/dressing_mountain.webp; enlarge x1.85 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/mountain/ae_field_mountain_grass_tuft_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, mountain; atlas embedded (EXT_texture_webp), copy in atlas/dressing_mountain.webp; enlarge x1.85 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/mountain/ae_field_mountain_pine_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, mountain; atlas embedded (EXT_texture_webp), copy in atlas/dressing_mountain.webp; enlarge x1.0 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/mountain/ae_field_mountain_pine_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, mountain; atlas embedded (EXT_texture_webp), copy in atlas/dressing_mountain.webp; enlarge x1.0 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/mountain/ae_field_mountain_pine_small_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, mountain; atlas embedded (EXT_texture_webp), copy in atlas/dressing_mountain.webp; enlarge x1.0 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/mountain/ae_field_mountain_pine_small_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, mountain; atlas embedded (EXT_texture_webp), copy in atlas/dressing_mountain.webp; enlarge x1.0 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/mountain/ae_field_mountain_rock_slab_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, mountain; atlas embedded (EXT_texture_webp), copy in atlas/dressing_mountain.webp; enlarge x1.65 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/mountain/ae_field_mountain_rock_slab_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, mountain; atlas embedded (EXT_texture_webp), copy in atlas/dressing_mountain.webp; enlarge x1.65 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/mountain/ae_field_mountain_rock_small_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, mountain; atlas embedded (EXT_texture_webp), copy in atlas/dressing_mountain.webp; enlarge x1.45 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/mountain/ae_field_mountain_rock_small_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, mountain; atlas embedded (EXT_texture_webp), copy in atlas/dressing_mountain.webp; enlarge x1.45 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/mountain/ae_field_mountain_scree_cluster_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, mountain; atlas embedded (EXT_texture_webp), copy in atlas/dressing_mountain.webp; enlarge x1.45 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/mountain/ae_field_mountain_scree_cluster_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, mountain; atlas embedded (EXT_texture_webp), copy in atlas/dressing_mountain.webp; enlarge x1.45 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/ice/ae_field_ice_dead_snag_snow_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, ice; atlas embedded (EXT_texture_webp), copy in atlas/dressing_ice.webp; enlarge x1.0 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/ice/ae_field_ice_dead_snag_snow_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, ice; atlas embedded (EXT_texture_webp), copy in atlas/dressing_ice.webp; enlarge x1.0 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/ice/ae_field_ice_frozen_reeds_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, ice; atlas embedded (EXT_texture_webp), copy in atlas/dressing_ice.webp; enlarge x1.45 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/ice/ae_field_ice_frozen_reeds_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, ice; atlas embedded (EXT_texture_webp), copy in atlas/dressing_ice.webp; enlarge x1.45 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/ice/ae_field_ice_ice_cluster_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, ice; atlas embedded (EXT_texture_webp), copy in atlas/dressing_ice.webp; enlarge x1.0 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/ice/ae_field_ice_ice_cluster_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, ice; atlas embedded (EXT_texture_webp), copy in atlas/dressing_ice.webp; enlarge x1.0 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/ice/ae_field_ice_ice_shard_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, ice; atlas embedded (EXT_texture_webp), copy in atlas/dressing_ice.webp; enlarge x1.0 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/ice/ae_field_ice_ice_shard_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, ice; atlas embedded (EXT_texture_webp), copy in atlas/dressing_ice.webp; enlarge x1.0 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/ice/ae_field_ice_snow_drift_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, ice; atlas embedded (EXT_texture_webp), copy in atlas/dressing_ice.webp; enlarge x2.4 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/ice/ae_field_ice_snow_drift_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, ice; atlas embedded (EXT_texture_webp), copy in atlas/dressing_ice.webp; enlarge x2.4 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/ice/ae_field_ice_snow_rock_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, ice; atlas embedded (EXT_texture_webp), copy in atlas/dressing_ice.webp; enlarge x1.45 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/ice/ae_field_ice_snow_rock_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, ice; atlas embedded (EXT_texture_webp), copy in atlas/dressing_ice.webp; enlarge x1.45 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/ice/ae_field_ice_snow_shrub_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, ice; atlas embedded (EXT_texture_webp), copy in atlas/dressing_ice.webp; enlarge x1.82 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/ice/ae_field_ice_snow_shrub_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, ice; atlas embedded (EXT_texture_webp), copy in atlas/dressing_ice.webp; enlarge x1.82 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/ice/ae_field_ice_snow_slab_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, ice; atlas embedded (EXT_texture_webp), copy in atlas/dressing_ice.webp; enlarge x2.0 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/ice/ae_field_ice_snow_slab_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, ice; atlas embedded (EXT_texture_webp), copy in atlas/dressing_ice.webp; enlarge x2.0 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/tundra/ae_field_tundra_dead_snag_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, tundra; atlas embedded (EXT_texture_webp), copy in atlas/dressing_tundra.webp; enlarge x1.0 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/tundra/ae_field_tundra_dead_snag_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, tundra; atlas embedded (EXT_texture_webp), copy in atlas/dressing_tundra.webp; enlarge x1.0 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/tundra/ae_field_tundra_dwarf_birch_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, tundra; atlas embedded (EXT_texture_webp), copy in atlas/dressing_tundra.webp; enlarge x1.0 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/tundra/ae_field_tundra_dwarf_birch_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, tundra; atlas embedded (EXT_texture_webp), copy in atlas/dressing_tundra.webp; enlarge x1.0 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/tundra/ae_field_tundra_dwarf_shrub_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, tundra; atlas embedded (EXT_texture_webp), copy in atlas/dressing_tundra.webp; enlarge x2.54 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/tundra/ae_field_tundra_dwarf_shrub_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, tundra; atlas embedded (EXT_texture_webp), copy in atlas/dressing_tundra.webp; enlarge x2.54 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/tundra/ae_field_tundra_lichen_rock_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, tundra; atlas embedded (EXT_texture_webp), copy in atlas/dressing_tundra.webp; enlarge x1.7 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/tundra/ae_field_tundra_lichen_rock_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, tundra; atlas embedded (EXT_texture_webp), copy in atlas/dressing_tundra.webp; enlarge x1.7 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/tundra/ae_field_tundra_reeds_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, tundra; atlas embedded (EXT_texture_webp), copy in atlas/dressing_tundra.webp; enlarge x1.45 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/tundra/ae_field_tundra_reeds_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, tundra; atlas embedded (EXT_texture_webp), copy in atlas/dressing_tundra.webp; enlarge x1.45 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/tundra/ae_field_tundra_rock_flat_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, tundra; atlas embedded (EXT_texture_webp), copy in atlas/dressing_tundra.webp; enlarge x2.35 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/tundra/ae_field_tundra_rock_flat_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, tundra; atlas embedded (EXT_texture_webp), copy in atlas/dressing_tundra.webp; enlarge x2.35 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/tundra/ae_field_tundra_rock_small_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, tundra; atlas embedded (EXT_texture_webp), copy in atlas/dressing_tundra.webp; enlarge x1.45 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/tundra/ae_field_tundra_rock_small_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, tundra; atlas embedded (EXT_texture_webp), copy in atlas/dressing_tundra.webp; enlarge x1.45 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/tundra/ae_field_tundra_tussock_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, tundra; atlas embedded (EXT_texture_webp), copy in atlas/dressing_tundra.webp; enlarge x2.05 vs v1"
+    },
+    {
+      "file": "models/terrain/field_dressing/tundra/ae_field_tundra_tussock_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#339 v2 field-edge dressing, tundra; atlas embedded (EXT_texture_webp), copy in atlas/dressing_tundra.webp; enlarge x2.05 vs v1"
     }
   ]
 }
