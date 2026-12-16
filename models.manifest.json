@@ -3153,6 +3153,1206 @@
       "forward": "+Z",
       "up": "+Y",
       "note": "#339 v2 field-edge dressing, tundra; atlas embedded (EXT_texture_webp), copy in atlas/dressing_tundra.webp; enlarge x2.05 vs v1"
+    },
+    {
+      "file": "models/village_props/neutral/courtyard_small_stone_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, neutral; external atlas ../atlas/props_neutral.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/neutral/courtyard_small_stone_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, neutral; external atlas ../atlas/props_neutral.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/neutral/courtyard_small_timber_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, neutral; external atlas ../atlas/props_neutral.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/neutral/courtyard_small_timber_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, neutral; external atlas ../atlas/props_neutral.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/neutral/courtyard_stone_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, neutral; external atlas ../atlas/props_neutral.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/neutral/courtyard_stone_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, neutral; external atlas ../atlas/props_neutral.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/neutral/courtyard_timber_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, neutral; external atlas ../atlas/props_neutral.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/neutral/courtyard_timber_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, neutral; external atlas ../atlas/props_neutral.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/neutral/crates_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, neutral; external atlas ../atlas/props_neutral.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/neutral/crates_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, neutral; external atlas ../atlas/props_neutral.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/neutral/fence_stone_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, neutral; external atlas ../atlas/props_neutral.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/neutral/fence_stone_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, neutral; external atlas ../atlas/props_neutral.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/neutral/fence_timber_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, neutral; external atlas ../atlas/props_neutral.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/neutral/fence_timber_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, neutral; external atlas ../atlas/props_neutral.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/neutral/fountain_plaza_stone_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, neutral; external atlas ../atlas/props_neutral.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/neutral/fountain_plaza_stone_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, neutral; external atlas ../atlas/props_neutral.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/neutral/fountain_plaza_timber_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, neutral; external atlas ../atlas/props_neutral.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/neutral/fountain_plaza_timber_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, neutral; external atlas ../atlas/props_neutral.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/neutral/fountain_stone_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, neutral; external atlas ../atlas/props_neutral.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/neutral/fountain_stone_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, neutral; external atlas ../atlas/props_neutral.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/neutral/fountain_timber_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, neutral; external atlas ../atlas/props_neutral.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/neutral/fountain_timber_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, neutral; external atlas ../atlas/props_neutral.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/neutral/market_row_stone_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, neutral; external atlas ../atlas/props_neutral.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/neutral/market_row_stone_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, neutral; external atlas ../atlas/props_neutral.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/neutral/market_row_timber_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, neutral; external atlas ../atlas/props_neutral.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/neutral/market_row_timber_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, neutral; external atlas ../atlas/props_neutral.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/neutral/market_stone_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, neutral; external atlas ../atlas/props_neutral.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/neutral/market_stone_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, neutral; external atlas ../atlas/props_neutral.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/neutral/market_timber_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, neutral; external atlas ../atlas/props_neutral.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/neutral/market_timber_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, neutral; external atlas ../atlas/props_neutral.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/neutral/stall_stone_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, neutral; external atlas ../atlas/props_neutral.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/neutral/stall_stone_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, neutral; external atlas ../atlas/props_neutral.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/neutral/stall_timber_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, neutral; external atlas ../atlas/props_neutral.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/neutral/stall_timber_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, neutral; external atlas ../atlas/props_neutral.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/neutral/vessels_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, neutral; external atlas ../atlas/props_neutral.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/neutral/vessels_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, neutral; external atlas ../atlas/props_neutral.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/neutral/well_stone_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, neutral; external atlas ../atlas/props_neutral.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/neutral/well_stone_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, neutral; external atlas ../atlas/props_neutral.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/neutral/well_timber_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, neutral; external atlas ../atlas/props_neutral.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/neutral/well_timber_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, neutral; external atlas ../atlas/props_neutral.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/sand/courtyard_small_stone_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, sand; external atlas ../atlas/props_sand.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/sand/courtyard_small_stone_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, sand; external atlas ../atlas/props_sand.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/sand/courtyard_small_timber_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, sand; external atlas ../atlas/props_sand.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/sand/courtyard_small_timber_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, sand; external atlas ../atlas/props_sand.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/sand/courtyard_stone_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, sand; external atlas ../atlas/props_sand.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/sand/courtyard_stone_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, sand; external atlas ../atlas/props_sand.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/sand/courtyard_timber_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, sand; external atlas ../atlas/props_sand.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/sand/courtyard_timber_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, sand; external atlas ../atlas/props_sand.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/sand/crates_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, sand; external atlas ../atlas/props_sand.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/sand/crates_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, sand; external atlas ../atlas/props_sand.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/sand/fence_stone_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, sand; external atlas ../atlas/props_sand.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/sand/fence_stone_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, sand; external atlas ../atlas/props_sand.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/sand/fence_timber_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, sand; external atlas ../atlas/props_sand.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/sand/fence_timber_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, sand; external atlas ../atlas/props_sand.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/sand/fountain_plaza_stone_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, sand; external atlas ../atlas/props_sand.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/sand/fountain_plaza_stone_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, sand; external atlas ../atlas/props_sand.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/sand/fountain_plaza_timber_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, sand; external atlas ../atlas/props_sand.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/sand/fountain_plaza_timber_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, sand; external atlas ../atlas/props_sand.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/sand/fountain_stone_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, sand; external atlas ../atlas/props_sand.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/sand/fountain_stone_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, sand; external atlas ../atlas/props_sand.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/sand/fountain_timber_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, sand; external atlas ../atlas/props_sand.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/sand/fountain_timber_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, sand; external atlas ../atlas/props_sand.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/sand/market_row_stone_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, sand; external atlas ../atlas/props_sand.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/sand/market_row_stone_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, sand; external atlas ../atlas/props_sand.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/sand/market_row_timber_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, sand; external atlas ../atlas/props_sand.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/sand/market_row_timber_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, sand; external atlas ../atlas/props_sand.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/sand/market_stone_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, sand; external atlas ../atlas/props_sand.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/sand/market_stone_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, sand; external atlas ../atlas/props_sand.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/sand/market_timber_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, sand; external atlas ../atlas/props_sand.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/sand/market_timber_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, sand; external atlas ../atlas/props_sand.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/sand/stall_stone_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, sand; external atlas ../atlas/props_sand.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/sand/stall_stone_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, sand; external atlas ../atlas/props_sand.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/sand/stall_timber_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, sand; external atlas ../atlas/props_sand.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/sand/stall_timber_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, sand; external atlas ../atlas/props_sand.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/sand/vessels_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, sand; external atlas ../atlas/props_sand.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/sand/vessels_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, sand; external atlas ../atlas/props_sand.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/sand/well_stone_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, sand; external atlas ../atlas/props_sand.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/sand/well_stone_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, sand; external atlas ../atlas/props_sand.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/sand/well_timber_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, sand; external atlas ../atlas/props_sand.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/sand/well_timber_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, sand; external atlas ../atlas/props_sand.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/forest/courtyard_small_stone_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, forest; external atlas ../atlas/props_forest.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/forest/courtyard_small_stone_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, forest; external atlas ../atlas/props_forest.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/forest/courtyard_small_timber_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, forest; external atlas ../atlas/props_forest.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/forest/courtyard_small_timber_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, forest; external atlas ../atlas/props_forest.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/forest/courtyard_stone_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, forest; external atlas ../atlas/props_forest.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/forest/courtyard_stone_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, forest; external atlas ../atlas/props_forest.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/forest/courtyard_timber_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, forest; external atlas ../atlas/props_forest.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/forest/courtyard_timber_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, forest; external atlas ../atlas/props_forest.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/forest/crates_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, forest; external atlas ../atlas/props_forest.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/forest/crates_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, forest; external atlas ../atlas/props_forest.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/forest/fence_stone_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, forest; external atlas ../atlas/props_forest.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/forest/fence_stone_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, forest; external atlas ../atlas/props_forest.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/forest/fence_timber_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, forest; external atlas ../atlas/props_forest.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/forest/fence_timber_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, forest; external atlas ../atlas/props_forest.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/forest/fountain_plaza_stone_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, forest; external atlas ../atlas/props_forest.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/forest/fountain_plaza_stone_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, forest; external atlas ../atlas/props_forest.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/forest/fountain_plaza_timber_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, forest; external atlas ../atlas/props_forest.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/forest/fountain_plaza_timber_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, forest; external atlas ../atlas/props_forest.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/forest/fountain_stone_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, forest; external atlas ../atlas/props_forest.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/forest/fountain_stone_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, forest; external atlas ../atlas/props_forest.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/forest/fountain_timber_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, forest; external atlas ../atlas/props_forest.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/forest/fountain_timber_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, forest; external atlas ../atlas/props_forest.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/forest/market_row_stone_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, forest; external atlas ../atlas/props_forest.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/forest/market_row_stone_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, forest; external atlas ../atlas/props_forest.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/forest/market_row_timber_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, forest; external atlas ../atlas/props_forest.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/forest/market_row_timber_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, forest; external atlas ../atlas/props_forest.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/forest/market_stone_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, forest; external atlas ../atlas/props_forest.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/forest/market_stone_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, forest; external atlas ../atlas/props_forest.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/forest/market_timber_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, forest; external atlas ../atlas/props_forest.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/forest/market_timber_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, forest; external atlas ../atlas/props_forest.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/forest/stall_stone_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, forest; external atlas ../atlas/props_forest.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/forest/stall_stone_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, forest; external atlas ../atlas/props_forest.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/forest/stall_timber_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, forest; external atlas ../atlas/props_forest.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/forest/stall_timber_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, forest; external atlas ../atlas/props_forest.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/forest/vessels_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, forest; external atlas ../atlas/props_forest.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/forest/vessels_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, forest; external atlas ../atlas/props_forest.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/forest/well_stone_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, forest; external atlas ../atlas/props_forest.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/forest/well_stone_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, forest; external atlas ../atlas/props_forest.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/forest/well_timber_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, forest; external atlas ../atlas/props_forest.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/forest/well_timber_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, forest; external atlas ../atlas/props_forest.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/jungle/courtyard_small_stone_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, jungle; external atlas ../atlas/props_jungle.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/jungle/courtyard_small_stone_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, jungle; external atlas ../atlas/props_jungle.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/jungle/courtyard_small_timber_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, jungle; external atlas ../atlas/props_jungle.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/jungle/courtyard_small_timber_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, jungle; external atlas ../atlas/props_jungle.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/jungle/courtyard_stone_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, jungle; external atlas ../atlas/props_jungle.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/jungle/courtyard_stone_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, jungle; external atlas ../atlas/props_jungle.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/jungle/courtyard_timber_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, jungle; external atlas ../atlas/props_jungle.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/jungle/courtyard_timber_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, jungle; external atlas ../atlas/props_jungle.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/jungle/crates_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, jungle; external atlas ../atlas/props_jungle.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/jungle/crates_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, jungle; external atlas ../atlas/props_jungle.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/jungle/fence_stone_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, jungle; external atlas ../atlas/props_jungle.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/jungle/fence_stone_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, jungle; external atlas ../atlas/props_jungle.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/jungle/fence_timber_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, jungle; external atlas ../atlas/props_jungle.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/jungle/fence_timber_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, jungle; external atlas ../atlas/props_jungle.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/jungle/fountain_plaza_stone_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, jungle; external atlas ../atlas/props_jungle.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/jungle/fountain_plaza_stone_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, jungle; external atlas ../atlas/props_jungle.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/jungle/fountain_plaza_timber_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, jungle; external atlas ../atlas/props_jungle.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/jungle/fountain_plaza_timber_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, jungle; external atlas ../atlas/props_jungle.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/jungle/fountain_stone_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, jungle; external atlas ../atlas/props_jungle.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/jungle/fountain_stone_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, jungle; external atlas ../atlas/props_jungle.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/jungle/fountain_timber_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, jungle; external atlas ../atlas/props_jungle.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/jungle/fountain_timber_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, jungle; external atlas ../atlas/props_jungle.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/jungle/market_row_stone_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, jungle; external atlas ../atlas/props_jungle.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/jungle/market_row_stone_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, jungle; external atlas ../atlas/props_jungle.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/jungle/market_row_timber_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, jungle; external atlas ../atlas/props_jungle.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/jungle/market_row_timber_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, jungle; external atlas ../atlas/props_jungle.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/jungle/market_stone_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, jungle; external atlas ../atlas/props_jungle.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/jungle/market_stone_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, jungle; external atlas ../atlas/props_jungle.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/jungle/market_timber_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, jungle; external atlas ../atlas/props_jungle.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/jungle/market_timber_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, jungle; external atlas ../atlas/props_jungle.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/jungle/stall_stone_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, jungle; external atlas ../atlas/props_jungle.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/jungle/stall_stone_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, jungle; external atlas ../atlas/props_jungle.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/jungle/stall_timber_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, jungle; external atlas ../atlas/props_jungle.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/jungle/stall_timber_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, jungle; external atlas ../atlas/props_jungle.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/jungle/vessels_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, jungle; external atlas ../atlas/props_jungle.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/jungle/vessels_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, jungle; external atlas ../atlas/props_jungle.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/jungle/well_stone_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, jungle; external atlas ../atlas/props_jungle.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/jungle/well_stone_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, jungle; external atlas ../atlas/props_jungle.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/jungle/well_timber_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, jungle; external atlas ../atlas/props_jungle.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/jungle/well_timber_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, jungle; external atlas ../atlas/props_jungle.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/snow/courtyard_small_stone_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, snow; external atlas ../atlas/props_snow.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/snow/courtyard_small_stone_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, snow; external atlas ../atlas/props_snow.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/snow/courtyard_small_timber_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, snow; external atlas ../atlas/props_snow.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/snow/courtyard_small_timber_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, snow; external atlas ../atlas/props_snow.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/snow/courtyard_stone_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, snow; external atlas ../atlas/props_snow.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/snow/courtyard_stone_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, snow; external atlas ../atlas/props_snow.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/snow/courtyard_timber_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, snow; external atlas ../atlas/props_snow.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/snow/courtyard_timber_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, snow; external atlas ../atlas/props_snow.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/snow/crates_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, snow; external atlas ../atlas/props_snow.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/snow/crates_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, snow; external atlas ../atlas/props_snow.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/snow/fence_stone_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, snow; external atlas ../atlas/props_snow.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/snow/fence_stone_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, snow; external atlas ../atlas/props_snow.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/snow/fence_timber_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, snow; external atlas ../atlas/props_snow.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/snow/fence_timber_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, snow; external atlas ../atlas/props_snow.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/snow/fountain_plaza_stone_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, snow; external atlas ../atlas/props_snow.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/snow/fountain_plaza_stone_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, snow; external atlas ../atlas/props_snow.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/snow/fountain_plaza_timber_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, snow; external atlas ../atlas/props_snow.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/snow/fountain_plaza_timber_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, snow; external atlas ../atlas/props_snow.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/snow/fountain_stone_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, snow; external atlas ../atlas/props_snow.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/snow/fountain_stone_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, snow; external atlas ../atlas/props_snow.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/snow/fountain_timber_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, snow; external atlas ../atlas/props_snow.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/snow/fountain_timber_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, snow; external atlas ../atlas/props_snow.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/snow/market_row_stone_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, snow; external atlas ../atlas/props_snow.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/snow/market_row_stone_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, snow; external atlas ../atlas/props_snow.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/snow/market_row_timber_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, snow; external atlas ../atlas/props_snow.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/snow/market_row_timber_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, snow; external atlas ../atlas/props_snow.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/snow/market_stone_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, snow; external atlas ../atlas/props_snow.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/snow/market_stone_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, snow; external atlas ../atlas/props_snow.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/snow/market_timber_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, snow; external atlas ../atlas/props_snow.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/snow/market_timber_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, snow; external atlas ../atlas/props_snow.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/snow/stall_stone_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, snow; external atlas ../atlas/props_snow.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/snow/stall_stone_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, snow; external atlas ../atlas/props_snow.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/snow/stall_timber_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, snow; external atlas ../atlas/props_snow.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/snow/stall_timber_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, snow; external atlas ../atlas/props_snow.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/snow/vessels_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, snow; external atlas ../atlas/props_snow.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/snow/vessels_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, snow; external atlas ../atlas/props_snow.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/snow/well_stone_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, snow; external atlas ../atlas/props_snow.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/snow/well_stone_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, snow; external atlas ../atlas/props_snow.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/snow/well_timber_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, snow; external atlas ../atlas/props_snow.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/village_props/snow/well_timber_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "#333 village props, snow; external atlas ../atlas/props_snow.webp (EXT_texture_webp, EXT_meshopt_compression)"
     }
   ]
 }

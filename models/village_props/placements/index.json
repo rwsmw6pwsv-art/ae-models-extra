@@ -1,0 +1,284 @@
+{
+ "files": [
+  {
+   "file": "forest_city_large_full.json",
+   "theme": "forest",
+   "layout_id": "city_large",
+   "population_band": "full",
+   "n_props": 22,
+   "old_10m_pieces": []
+  },
+  {
+   "file": "forest_city_large_low.json",
+   "theme": "forest",
+   "layout_id": "city_large",
+   "population_band": "low",
+   "n_props": 22,
+   "old_10m_pieces": []
+  },
+  {
+   "file": "forest_city_small_full.json",
+   "theme": "forest",
+   "layout_id": "city_small",
+   "population_band": "full",
+   "n_props": 22,
+   "old_10m_pieces": []
+  },
+  {
+   "file": "forest_city_small_low.json",
+   "theme": "forest",
+   "layout_id": "city_small",
+   "population_band": "low",
+   "n_props": 22,
+   "old_10m_pieces": []
+  },
+  {
+   "file": "forest_village_large_full.json",
+   "theme": "forest",
+   "layout_id": "village_large",
+   "population_band": "full",
+   "n_props": 22,
+   "old_10m_pieces": []
+  },
+  {
+   "file": "forest_village_large_low.json",
+   "theme": "forest",
+   "layout_id": "village_large",
+   "population_band": "low",
+   "n_props": 24,
+   "old_10m_pieces": [
+    "courtyard_timber",
+    "market_timber"
+   ]
+  },
+  {
+   "file": "forest_village_small_full.json",
+   "theme": "forest",
+   "layout_id": "village_small",
+   "population_band": "full",
+   "n_props": 22,
+   "old_10m_pieces": []
+  },
+  {
+   "file": "forest_village_small_low.json",
+   "theme": "forest",
+   "layout_id": "village_small",
+   "population_band": "low",
+   "n_props": 24,
+   "old_10m_pieces": [
+    "courtyard_timber",
+    "market_timber"
+   ]
+  },
+  {
+   "file": "jungle_city_large_full.json",
+   "theme": "jungle",
+   "layout_id": "city_large",
+   "population_band": "full",
+   "n_props": 22,
+   "old_10m_pieces": []
+  },
+  {
+   "file": "jungle_city_large_low.json",
+   "theme": "jungle",
+   "layout_id": "city_large",
+   "population_band": "low",
+   "n_props": 22,
+   "old_10m_pieces": []
+  },
+  {
+   "file": "jungle_city_small_full.json",
+   "theme": "jungle",
+   "layout_id": "city_small",
+   "population_band": "full",
+   "n_props": 22,
+   "old_10m_pieces": []
+  },
+  {
+   "file": "jungle_city_small_low.json",
+   "theme": "jungle",
+   "layout_id": "city_small",
+   "population_band": "low",
+   "n_props": 22,
+   "old_10m_pieces": []
+  },
+  {
+   "file": "jungle_village_large_full.json",
+   "theme": "jungle",
+   "layout_id": "village_large",
+   "population_band": "full",
+   "n_props": 22,
+   "old_10m_pieces": []
+  },
+  {
+   "file": "jungle_village_large_low.json",
+   "theme": "jungle",
+   "layout_id": "village_large",
+   "population_band": "low",
+   "n_props": 24,
+   "old_10m_pieces": [
+    "courtyard_timber",
+    "market_timber"
+   ]
+  },
+  {
+   "file": "jungle_village_small_full.json",
+   "theme": "jungle",
+   "layout_id": "village_small",
+   "population_band": "full",
+   "n_props": 22,
+   "old_10m_pieces": []
+  },
+  {
+   "file": "jungle_village_small_low.json",
+   "theme": "jungle",
+   "layout_id": "village_small",
+   "population_band": "low",
+   "n_props": 24,
+   "old_10m_pieces": [
+    "courtyard_timber",
+    "market_timber"
+   ]
+  },
+  {
+   "file": "sand_city_large_full.json",
+   "theme": "sand",
+   "layout_id": "city_large",
+   "population_band": "full",
+   "n_props": 22,
+   "old_10m_pieces": []
+  },
+  {
+   "file": "sand_city_large_low.json",
+   "theme": "sand",
+   "layout_id": "city_large",
+   "population_band": "low",
+   "n_props": 22,
+   "old_10m_pieces": []
+  },
+  {
+   "file": "sand_city_small_full.json",
+   "theme": "sand",
+   "layout_id": "city_small",
+   "population_band": "full",
+   "n_props": 22,
+   "old_10m_pieces": []
+  },
+  {
+   "file": "sand_city_small_low.json",
+   "theme": "sand",
+   "layout_id": "city_small",
+   "population_band": "low",
+   "n_props": 22,
+   "old_10m_pieces": []
+  },
+  {
+   "file": "sand_village_large_full.json",
+   "theme": "sand",
+   "layout_id": "village_large",
+   "population_band": "full",
+   "n_props": 22,
+   "old_10m_pieces": []
+  },
+  {
+   "file": "sand_village_large_low.json",
+   "theme": "sand",
+   "layout_id": "village_large",
+   "population_band": "low",
+   "n_props": 24,
+   "old_10m_pieces": [
+    "courtyard_timber",
+    "market_timber"
+   ]
+  },
+  {
+   "file": "sand_village_small_full.json",
+   "theme": "sand",
+   "layout_id": "village_small",
+   "population_band": "full",
+   "n_props": 22,
+   "old_10m_pieces": []
+  },
+  {
+   "file": "sand_village_small_low.json",
+   "theme": "sand",
+   "layout_id": "village_small",
+   "population_band": "low",
+   "n_props": 24,
+   "old_10m_pieces": [
+    "courtyard_timber",
+    "market_timber"
+   ]
+  },
+  {
+   "file": "snow_city_large_full.json",
+   "theme": "snow",
+   "layout_id": "city_large",
+   "population_band": "full",
+   "n_props": 22,
+   "old_10m_pieces": []
+  },
+  {
+   "file": "snow_city_large_low.json",
+   "theme": "snow",
+   "layout_id": "city_large",
+   "population_band": "low",
+   "n_props": 22,
+   "old_10m_pieces": []
+  },
+  {
+   "file": "snow_city_small_full.json",
+   "theme": "snow",
+   "layout_id": "city_small",
+   "population_band": "full",
+   "n_props": 22,
+   "old_10m_pieces": []
+  },
+  {
+   "file": "snow_city_small_low.json",
+   "theme": "snow",
+   "layout_id": "city_small",
+   "population_band": "low",
+   "n_props": 22,
+   "old_10m_pieces": []
+  },
+  {
+   "file": "snow_village_large_full.json",
+   "theme": "snow",
+   "layout_id": "village_large",
+   "population_band": "full",
+   "n_props": 22,
+   "old_10m_pieces": []
+  },
+  {
+   "file": "snow_village_large_low.json",
+   "theme": "snow",
+   "layout_id": "village_large",
+   "population_band": "low",
+   "n_props": 24,
+   "old_10m_pieces": [
+    "courtyard_timber",
+    "market_timber"
+   ]
+  },
+  {
+   "file": "snow_village_small_full.json",
+   "theme": "snow",
+   "layout_id": "village_small",
+   "population_band": "full",
+   "n_props": 22,
+   "old_10m_pieces": []
+  },
+  {
+   "file": "snow_village_small_low.json",
+   "theme": "snow",
+   "layout_id": "village_small",
+   "population_band": "low",
+   "n_props": 24,
+   "old_10m_pieces": [
+    "courtyard_timber",
+    "market_timber"
+   ]
+  }
+ ]
+}

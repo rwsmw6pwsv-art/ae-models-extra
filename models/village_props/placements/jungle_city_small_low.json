@@ -1,0 +1,662 @@
+{
+ "schema": "ae-village-props-placement/1",
+ "layout_id": "city_small",
+ "theme": "jungle",
+ "population_band": "low",
+ "houses_drawn_N": 133,
+ "population_rule": "#332: draw temples (always) + first N houses by order; low = header.population.low_25pct, full = header.population.full",
+ "look": "stone",
+ "k_house": 0.010367479674796749,
+ "units": "position_kit_m in kit metres (Y up, +Z front); position_village_glb = kit metres * k_house, same space as #332 <layout>_placements.json",
+ "rotation": "rotationY_rad about +Y, same convention as #332 placements rotY and three.js Object3D.rotation.y",
+ "scale_note": "scale multiplies the prop GLB, which is authored in kit metres at scale 1",
+ "keep_courtyard": {
+  "clear_centre_radius_m": 26.37,
+  "garden_outer_radius_m": 25.97,
+  "platform_radius_m": 29.4,
+  "rule": "keep-courtyard props stand only on the outer paved ring, fully outside clear_centre_radius_m (= garden outer edge + 0.3 m + 0.1 m pad, so they stay outside the nominal radius even after 1 cm position rounding) and inside platform_radius_m - 0.3 m; nothing inside the clear centre",
+  "clear_centre_radius_nominal_m": 26.27,
+  "clear_centre_pad_m": 0.1
+ },
+ "old_10m_pieces": [],
+ "props": [
+  {
+   "id": "jungle_city_small_low_00",
+   "prop": "fountain_plaza_stone",
+   "lod0": "models/village_props/jungle/fountain_plaza_stone_lod0.glb",
+   "lod1": "models/village_props/jungle/fountain_plaza_stone_lod1.glb",
+   "position_kit_m": [
+    26.9,
+    0.0,
+    4.96
+   ],
+   "position_village_glb": [
+    0.278885,
+    0.0,
+    0.051423
+   ],
+   "rotationY_rad": -1.7541,
+   "scale": 1.0,
+   "zone": "keep_courtyard_edge",
+   "footprint_kit_m": {
+    "lod0": [
+     1.96,
+     1.96
+    ],
+    "lod1": [
+     1.56,
+     1.56
+    ]
+   }
+  },
+  {
+   "id": "jungle_city_small_low_01",
+   "prop": "fountain_plaza_stone",
+   "lod0": "models/village_props/jungle/fountain_plaza_stone_lod0.glb",
+   "lod1": "models/village_props/jungle/fountain_plaza_stone_lod1.glb",
+   "position_kit_m": [
+    15.52,
+    0.0,
+    22.53
+   ],
+   "position_village_glb": [
+    0.160903,
+    0.0,
+    0.233579
+   ],
+   "rotationY_rad": -2.5395,
+   "scale": 1.0,
+   "zone": "keep_courtyard_edge",
+   "footprint_kit_m": {
+    "lod0": [
+     1.96,
+     1.96
+    ],
+    "lod1": [
+     1.56,
+     1.56
+    ]
+   }
+  },
+  {
+   "id": "jungle_city_small_low_02",
+   "prop": "well_stone",
+   "lod0": "models/village_props/jungle/well_stone_lod0.glb",
+   "lod1": "models/village_props/jungle/well_stone_lod1.glb",
+   "position_kit_m": [
+    -5.01,
+    0.0,
+    27.04
+   ],
+   "position_village_glb": [
+    -0.051941,
+    0.0,
+    0.280337
+   ],
+   "rotationY_rad": -3.3249,
+   "scale": 1.0,
+   "zone": "keep_courtyard_edge",
+   "footprint_kit_m": {
+    "lod0": [
+     2.1,
+     2.1
+    ],
+    "lod1": [
+     1.9,
+     1.9
+    ]
+   }
+  },
+  {
+   "id": "jungle_city_small_low_03",
+   "prop": "well_stone",
+   "lod0": "models/village_props/jungle/well_stone_lod0.glb",
+   "lod1": "models/village_props/jungle/well_stone_lod1.glb",
+   "position_kit_m": [
+    -22.6,
+    0.0,
+    15.54
+   ],
+   "position_village_glb": [
+    -0.234305,
+    0.0,
+    0.161111
+   ],
+   "rotationY_rad": -4.1103,
+   "scale": 1.0,
+   "zone": "keep_courtyard_edge",
+   "footprint_kit_m": {
+    "lod0": [
+     2.1,
+     2.1
+    ],
+    "lod1": [
+     1.9,
+     1.9
+    ]
+   }
+  },
+  {
+   "id": "jungle_city_small_low_04",
+   "prop": "vessels",
+   "lod0": "models/village_props/jungle/vessels_lod0.glb",
+   "lod1": "models/village_props/jungle/vessels_lod1.glb",
+   "position_kit_m": [
+    -26.43,
+    0.0,
+    -4.88
+   ],
+   "position_village_glb": [
+    -0.274012,
+    0.0,
+    -0.050593
+   ],
+   "rotationY_rad": -4.8956,
+   "scale": 1.0,
+   "zone": "keep_courtyard_edge",
+   "footprint_kit_m": {
+    "lod0": [
+     1.02,
+     1.0
+    ],
+    "lod1": [
+     1.0,
+     0.797
+    ]
+   }
+  },
+  {
+   "id": "jungle_city_small_low_05",
+   "prop": "vessels",
+   "lod0": "models/village_props/jungle/vessels_lod0.glb",
+   "lod1": "models/village_props/jungle/vessels_lod1.glb",
+   "position_kit_m": [
+    -15.23,
+    0.0,
+    -22.14
+   ],
+   "position_village_glb": [
+    -0.157897,
+    0.0,
+    -0.229536
+   ],
+   "rotationY_rad": -5.681,
+   "scale": 1.0,
+   "zone": "keep_courtyard_edge",
+   "footprint_kit_m": {
+    "lod0": [
+     1.02,
+     1.0
+    ],
+    "lod1": [
+     1.0,
+     0.797
+    ]
+   }
+  },
+  {
+   "id": "jungle_city_small_low_06",
+   "prop": "crates",
+   "lod0": "models/village_props/jungle/crates_lod0.glb",
+   "lod1": "models/village_props/jungle/crates_lod1.glb",
+   "position_kit_m": [
+    4.87,
+    0.0,
+    -26.3
+   ],
+   "position_village_glb": [
+    0.05049,
+    0.0,
+    -0.272665
+   ],
+   "rotationY_rad": -6.4664,
+   "scale": 1.0,
+   "zone": "keep_courtyard_edge",
+   "footprint_kit_m": {
+    "lod0": [
+     1.275,
+     0.65
+    ],
+    "lod1": [
+     1.275,
+     0.6
+    ]
+   }
+  },
+  {
+   "id": "jungle_city_small_low_07",
+   "prop": "crates",
+   "lod0": "models/village_props/jungle/crates_lod0.glb",
+   "lod1": "models/village_props/jungle/crates_lod1.glb",
+   "position_kit_m": [
+    21.99,
+    0.0,
+    -15.14
+   ],
+   "position_village_glb": [
+    0.227981,
+    0.0,
+    -0.156964
+   ],
+   "rotationY_rad": -7.2518,
+   "scale": 1.0,
+   "zone": "keep_courtyard_edge",
+   "footprint_kit_m": {
+    "lod0": [
+     1.275,
+     0.65
+    ],
+    "lod1": [
+     1.275,
+     0.6
+    ]
+   }
+  },
+  {
+   "id": "jungle_city_small_low_08",
+   "prop": "courtyard_small_stone",
+   "lod0": "models/village_props/jungle/courtyard_small_stone_lod0.glb",
+   "lod1": "models/village_props/jungle/courtyard_small_stone_lod1.glb",
+   "position_kit_m": [
+    -80.68,
+    0.0,
+    6.92
+   ],
+   "position_village_glb": [
+    -0.836448,
+    0.0,
+    0.071743
+   ],
+   "rotationY_rad": 0.1309,
+   "scale": 1.0,
+   "zone": "house_rings",
+   "footprint_kit_m": {
+    "lod0": [
+     4.94,
+     4.94
+    ],
+    "lod1": [
+     4.9,
+     4.92
+    ]
+   }
+  },
+  {
+   "id": "jungle_city_small_low_09",
+   "prop": "courtyard_small_stone",
+   "lod0": "models/village_props/jungle/courtyard_small_stone_lod0.glb",
+   "lod1": "models/village_props/jungle/courtyard_small_stone_lod1.glb",
+   "position_kit_m": [
+    23.01,
+    0.0,
+    35.28
+   ],
+   "position_village_glb": [
+    0.238556,
+    0.0,
+    0.365765
+   ],
+   "rotationY_rad": 0.5236,
+   "scale": 1.0,
+   "zone": "house_rings",
+   "footprint_kit_m": {
+    "lod0": [
+     4.94,
+     4.94
+    ],
+    "lod1": [
+     4.9,
+     4.92
+    ]
+   }
+  },
+  {
+   "id": "jungle_city_small_low_10",
+   "prop": "courtyard_small_stone",
+   "lod0": "models/village_props/jungle/courtyard_small_stone_lod0.glb",
+   "lod1": "models/village_props/jungle/courtyard_small_stone_lod1.glb",
+   "position_kit_m": [
+    -73.08,
+    0.0,
+    6.72
+   ],
+   "position_village_glb": [
+    -0.757655,
+    0.0,
+    0.069669
+   ],
+   "rotationY_rad": 1.4399,
+   "scale": 1.0,
+   "zone": "house_rings",
+   "footprint_kit_m": {
+    "lod0": [
+     4.94,
+     4.94
+    ],
+    "lod1": [
+     4.9,
+     4.92
+    ]
+   }
+  },
+  {
+   "id": "jungle_city_small_low_11",
+   "prop": "market_row_stone",
+   "lod0": "models/village_props/jungle/market_row_stone_lod0.glb",
+   "lod1": "models/village_props/jungle/market_row_stone_lod1.glb",
+   "position_kit_m": [
+    60.12,
+    0.0,
+    -6.68
+   ],
+   "position_village_glb": [
+    0.623293,
+    0.0,
+    -0.069255
+   ],
+   "rotationY_rad": 0.0,
+   "scale": 1.0,
+   "zone": "house_rings",
+   "footprint_kit_m": {
+    "lod0": [
+     7.0,
+     1.629
+    ],
+    "lod1": [
+     7.0,
+     1.45
+    ]
+   }
+  },
+  {
+   "id": "jungle_city_small_low_12",
+   "prop": "market_row_stone",
+   "lod0": "models/village_props/jungle/market_row_stone_lod0.glb",
+   "lod1": "models/village_props/jungle/market_row_stone_lod1.glb",
+   "position_kit_m": [
+    -54.48,
+    0.0,
+    6.72
+   ],
+   "position_village_glb": [
+    -0.56482,
+    0.0,
+    0.069669
+   ],
+   "rotationY_rad": 3.0107,
+   "scale": 1.0,
+   "zone": "house_rings",
+   "footprint_kit_m": {
+    "lod0": [
+     7.0,
+     1.629
+    ],
+    "lod1": [
+     7.0,
+     1.45
+    ]
+   }
+  },
+  {
+   "id": "jungle_city_small_low_13",
+   "prop": "market_row_stone",
+   "lod0": "models/village_props/jungle/market_row_stone_lod0.glb",
+   "lod1": "models/village_props/jungle/market_row_stone_lod1.glb",
+   "position_kit_m": [
+    6.72,
+    0.0,
+    36.72
+   ],
+   "position_village_glb": [
+    0.069669,
+    0.0,
+    0.380694
+   ],
+   "rotationY_rad": 1.4399,
+   "scale": 1.0,
+   "zone": "house_rings",
+   "footprint_kit_m": {
+    "lod0": [
+     7.0,
+     1.629
+    ],
+    "lod1": [
+     7.0,
+     1.45
+    ]
+   }
+  },
+  {
+   "id": "jungle_city_small_low_14",
+   "prop": "fountain_stone",
+   "lod0": "models/village_props/jungle/fountain_stone_lod0.glb",
+   "lod1": "models/village_props/jungle/fountain_stone_lod1.glb",
+   "position_kit_m": [
+    -6.68,
+    0.0,
+    -46.28
+   ],
+   "position_village_glb": [
+    -0.069255,
+    0.0,
+    -0.479807
+   ],
+   "rotationY_rad": 0.0,
+   "scale": 1.0,
+   "zone": "house_rings",
+   "footprint_kit_m": {
+    "lod0": [
+     2.9,
+     2.9
+    ],
+    "lod1": [
+     2.2,
+     2.2
+    ]
+   }
+  },
+  {
+   "id": "jungle_city_small_low_15",
+   "prop": "stall_stone",
+   "lod0": "models/village_props/jungle/stall_stone_lod0.glb",
+   "lod1": "models/village_props/jungle/stall_stone_lod1.glb",
+   "position_kit_m": [
+    20.92,
+    0.0,
+    -31.88
+   ],
+   "position_village_glb": [
+    0.216888,
+    0.0,
+    -0.330515
+   ],
+   "rotationY_rad": 0.0,
+   "scale": 1.0,
+   "zone": "house_rings",
+   "footprint_kit_m": {
+    "lod0": [
+     2.35,
+     1.5
+    ],
+    "lod1": [
+     2.35,
+     1.5
+    ]
+   }
+  },
+  {
+   "id": "jungle_city_small_low_16",
+   "prop": "stall_stone",
+   "lod0": "models/village_props/jungle/stall_stone_lod0.glb",
+   "lod1": "models/village_props/jungle/stall_stone_lod1.glb",
+   "position_kit_m": [
+    -64.08,
+    0.0,
+    6.52
+   ],
+   "position_village_glb": [
+    -0.664348,
+    0.0,
+    0.067596
+   ],
+   "rotationY_rad": 0.0,
+   "scale": 1.0,
+   "zone": "house_rings",
+   "footprint_kit_m": {
+    "lod0": [
+     2.35,
+     1.5
+    ],
+    "lod1": [
+     2.35,
+     1.5
+    ]
+   }
+  },
+  {
+   "id": "jungle_city_small_low_17",
+   "prop": "stall_stone",
+   "lod0": "models/village_props/jungle/stall_stone_lod0.glb",
+   "lod1": "models/village_props/jungle/stall_stone_lod1.glb",
+   "position_kit_m": [
+    6.52,
+    0.0,
+    64.72
+   ],
+   "position_village_glb": [
+    0.067596,
+    0.0,
+    0.670983
+   ],
+   "rotationY_rad": 0.0,
+   "scale": 1.0,
+   "zone": "house_rings",
+   "footprint_kit_m": {
+    "lod0": [
+     2.35,
+     1.5
+    ],
+    "lod1": [
+     2.35,
+     1.5
+    ]
+   }
+  },
+  {
+   "id": "jungle_city_small_low_18",
+   "prop": "fence_stone",
+   "lod0": "models/village_props/jungle/fence_stone_lod0.glb",
+   "lod1": "models/village_props/jungle/fence_stone_lod1.glb",
+   "position_kit_m": [
+    -22.28,
+    0.0,
+    -23.48
+   ],
+   "position_village_glb": [
+    -0.230987,
+    0.0,
+    -0.243428
+   ],
+   "rotationY_rad": 0.0,
+   "scale": 1.0,
+   "zone": "house_rings",
+   "footprint_kit_m": {
+    "lod0": [
+     2.22,
+     0.36
+    ],
+    "lod1": [
+     2.2,
+     0.36
+    ]
+   }
+  },
+  {
+   "id": "jungle_city_small_low_19",
+   "prop": "fence_stone",
+   "lod0": "models/village_props/jungle/fence_stone_lod0.glb",
+   "lod1": "models/village_props/jungle/fence_stone_lod1.glb",
+   "position_kit_m": [
+    -21.08,
+    0.0,
+    31.92
+   ],
+   "position_village_glb": [
+    -0.218546,
+    0.0,
+    0.33093
+   ],
+   "rotationY_rad": 0.0,
+   "scale": 1.0,
+   "zone": "house_rings",
+   "footprint_kit_m": {
+    "lod0": [
+     2.22,
+     0.36
+    ],
+    "lod1": [
+     2.2,
+     0.36
+    ]
+   }
+  },
+  {
+   "id": "jungle_city_small_low_20",
+   "prop": "fence_stone",
+   "lod0": "models/village_props/jungle/fence_stone_lod0.glb",
+   "lod1": "models/village_props/jungle/fence_stone_lod1.glb",
+   "position_kit_m": [
+    -6.48,
+    0.0,
+    -63.88
+   ],
+   "position_village_glb": [
+    -0.067181,
+    0.0,
+    -0.662275
+   ],
+   "rotationY_rad": 0.0,
+   "scale": 1.0,
+   "zone": "house_rings",
+   "footprint_kit_m": {
+    "lod0": [
+     2.22,
+     0.36
+    ],
+    "lod1": [
+     2.2,
+     0.36
+    ]
+   }
+  },
+  {
+   "id": "jungle_city_small_low_21",
+   "prop": "well_stone",
+   "lod0": "models/village_props/jungle/well_stone_lod0.glb",
+   "lod1": "models/village_props/jungle/well_stone_lod1.glb",
+   "position_kit_m": [
+    -38.08,
+    0.0,
+    -27.28
+   ],
+   "position_village_glb": [
+    -0.394794,
+    0.0,
+    -0.282825
+   ],
+   "rotationY_rad": 0.0,
+   "scale": 1.0,
+   "zone": "house_rings",
+   "footprint_kit_m": {
+    "lod0": [
+     2.1,
+     2.1
+    ],
+    "lod1": [
+     1.9,
+     1.9
+    ]
+   }
+  }
+ ]
+}

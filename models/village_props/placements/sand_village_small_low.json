@@ -1,0 +1,723 @@
+{
+ "schema": "ae-village-props-placement/1",
+ "layout_id": "village_small",
+ "theme": "sand",
+ "population_band": "low",
+ "houses_drawn_N": 109,
+ "population_rule": "#332: draw temples (always) + first N houses by order; low = header.population.low_25pct, full = header.population.full",
+ "look": "timber",
+ "k_house": 0.010367479674796749,
+ "units": "position_kit_m in kit metres (Y up, +Z front); position_village_glb = kit metres * k_house, same space as #332 <layout>_placements.json",
+ "rotation": "rotationY_rad about +Y, same convention as #332 placements rotY and three.js Object3D.rotation.y",
+ "scale_note": "scale multiplies the prop GLB, which is authored in kit metres at scale 1",
+ "keep_courtyard": {
+  "clear_centre_radius_m": 23.92,
+  "garden_outer_radius_m": 23.52,
+  "platform_radius_m": 26.6,
+  "rule": "keep-courtyard props stand only on the outer paved ring, fully outside clear_centre_radius_m (= garden outer edge + 0.3 m + 0.1 m pad, so they stay outside the nominal radius even after 1 cm position rounding) and inside platform_radius_m - 0.3 m; nothing inside the clear centre",
+  "clear_centre_radius_nominal_m": 23.82,
+  "clear_centre_pad_m": 0.1
+ },
+ "old_10m_pieces": [
+  "courtyard_timber",
+  "market_timber"
+ ],
+ "props": [
+  {
+   "id": "sand_village_small_low_00",
+   "prop": "fountain_plaza_timber",
+   "lod0": "models/village_props/sand/fountain_plaza_timber_lod0.glb",
+   "lod1": "models/village_props/sand/fountain_plaza_timber_lod1.glb",
+   "position_kit_m": [
+    24.37,
+    0.0,
+    4.5
+   ],
+   "position_village_glb": [
+    0.252655,
+    0.0,
+    0.046654
+   ],
+   "rotationY_rad": -1.7541,
+   "scale": 1.0,
+   "zone": "keep_courtyard_edge",
+   "footprint_kit_m": {
+    "lod0": [
+     1.72,
+     1.72
+    ],
+    "lod1": [
+     1.64,
+     1.42
+    ]
+   }
+  },
+  {
+   "id": "sand_village_small_low_01",
+   "prop": "fountain_plaza_timber",
+   "lod0": "models/village_props/sand/fountain_plaza_timber_lod0.glb",
+   "lod1": "models/village_props/sand/fountain_plaza_timber_lod1.glb",
+   "position_kit_m": [
+    14.05,
+    0.0,
+    20.42
+   ],
+   "position_village_glb": [
+    0.145663,
+    0.0,
+    0.211704
+   ],
+   "rotationY_rad": -2.5395,
+   "scale": 1.0,
+   "zone": "keep_courtyard_edge",
+   "footprint_kit_m": {
+    "lod0": [
+     1.72,
+     1.72
+    ],
+    "lod1": [
+     1.64,
+     1.42
+    ]
+   }
+  },
+  {
+   "id": "sand_village_small_low_02",
+   "prop": "well_timber",
+   "lod0": "models/village_props/sand/well_timber_lod0.glb",
+   "lod1": "models/village_props/sand/well_timber_lod1.glb",
+   "position_kit_m": [
+    -4.48,
+    0.0,
+    24.21
+   ],
+   "position_village_glb": [
+    -0.046446,
+    0.0,
+    0.250997
+   ],
+   "rotationY_rad": -3.3249,
+   "scale": 1.0,
+   "zone": "keep_courtyard_edge",
+   "footprint_kit_m": {
+    "lod0": [
+     1.4,
+     1.4
+    ],
+    "lod1": [
+     1.4,
+     1.4
+    ]
+   }
+  },
+  {
+   "id": "sand_village_small_low_03",
+   "prop": "well_timber",
+   "lod0": "models/village_props/sand/well_timber_lod0.glb",
+   "lod1": "models/village_props/sand/well_timber_lod1.glb",
+   "position_kit_m": [
+    -20.29,
+    0.0,
+    13.95
+   ],
+   "position_village_glb": [
+    -0.210356,
+    0.0,
+    0.144626
+   ],
+   "rotationY_rad": -4.1103,
+   "scale": 1.0,
+   "zone": "keep_courtyard_edge",
+   "footprint_kit_m": {
+    "lod0": [
+     1.4,
+     1.4
+    ],
+    "lod1": [
+     1.4,
+     1.4
+    ]
+   }
+  },
+  {
+   "id": "sand_village_small_low_04",
+   "prop": "vessels",
+   "lod0": "models/village_props/sand/vessels_lod0.glb",
+   "lod1": "models/village_props/sand/vessels_lod1.glb",
+   "position_kit_m": [
+    -24.02,
+    0.0,
+    -4.45
+   ],
+   "position_village_glb": [
+    -0.249027,
+    0.0,
+    -0.046135
+   ],
+   "rotationY_rad": -4.8956,
+   "scale": 1.0,
+   "zone": "keep_courtyard_edge",
+   "footprint_kit_m": {
+    "lod0": [
+     1.02,
+     1.0
+    ],
+    "lod1": [
+     1.0,
+     0.797
+    ]
+   }
+  },
+  {
+   "id": "sand_village_small_low_05",
+   "prop": "vessels",
+   "lod0": "models/village_props/sand/vessels_lod0.glb",
+   "lod1": "models/village_props/sand/vessels_lod1.glb",
+   "position_kit_m": [
+    -13.84,
+    0.0,
+    -20.13
+   ],
+   "position_village_glb": [
+    -0.143486,
+    0.0,
+    -0.208697
+   ],
+   "rotationY_rad": -5.681,
+   "scale": 1.0,
+   "zone": "keep_courtyard_edge",
+   "footprint_kit_m": {
+    "lod0": [
+     1.02,
+     1.0
+    ],
+    "lod1": [
+     1.0,
+     0.797
+    ]
+   }
+  },
+  {
+   "id": "sand_village_small_low_06",
+   "prop": "crates",
+   "lod0": "models/village_props/sand/crates_lod0.glb",
+   "lod1": "models/village_props/sand/crates_lod1.glb",
+   "position_kit_m": [
+    4.41,
+    0.0,
+    -23.85
+   ],
+   "position_village_glb": [
+    0.045721,
+    0.0,
+    -0.247264
+   ],
+   "rotationY_rad": -6.4664,
+   "scale": 1.0,
+   "zone": "keep_courtyard_edge",
+   "footprint_kit_m": {
+    "lod0": [
+     1.275,
+     0.65
+    ],
+    "lod1": [
+     1.275,
+     0.6
+    ]
+   }
+  },
+  {
+   "id": "sand_village_small_low_07",
+   "prop": "crates",
+   "lod0": "models/village_props/sand/crates_lod0.glb",
+   "lod1": "models/village_props/sand/crates_lod1.glb",
+   "position_kit_m": [
+    19.97,
+    0.0,
+    -13.76
+   ],
+   "position_village_glb": [
+    0.207039,
+    0.0,
+    -0.142657
+   ],
+   "rotationY_rad": -7.2518,
+   "scale": 1.0,
+   "zone": "keep_courtyard_edge",
+   "footprint_kit_m": {
+    "lod0": [
+     1.275,
+     0.65
+    ],
+    "lod1": [
+     1.275,
+     0.6
+    ]
+   }
+  },
+  {
+   "id": "sand_village_small_low_08",
+   "prop": "courtyard_small_timber",
+   "lod0": "models/village_props/sand/courtyard_small_timber_lod0.glb",
+   "lod1": "models/village_props/sand/courtyard_small_timber_lod1.glb",
+   "position_kit_m": [
+    -38.27,
+    0.0,
+    -7.07
+   ],
+   "position_village_glb": [
+    -0.396763,
+    0.0,
+    -0.073298
+   ],
+   "rotationY_rad": 0.0,
+   "scale": 1.0,
+   "zone": "house_rings",
+   "footprint_kit_m": {
+    "lod0": [
+     4.95,
+     4.95
+    ],
+    "lod1": [
+     4.92,
+     4.92
+    ]
+   }
+  },
+  {
+   "id": "sand_village_small_low_09",
+   "prop": "courtyard_small_timber",
+   "lod0": "models/village_props/sand/courtyard_small_timber_lod0.glb",
+   "lod1": "models/village_props/sand/courtyard_small_timber_lod1.glb",
+   "position_kit_m": [
+    7.13,
+    0.0,
+    73.13
+   ],
+   "position_village_glb": [
+    0.07392,
+    0.0,
+    0.758174
+   ],
+   "rotationY_rad": 0.0,
+   "scale": 1.0,
+   "zone": "house_rings",
+   "footprint_kit_m": {
+    "lod0": [
+     4.95,
+     4.95
+    ],
+    "lod1": [
+     4.92,
+     4.92
+    ]
+   }
+  },
+  {
+   "id": "sand_village_small_low_10",
+   "prop": "courtyard_small_timber",
+   "lod0": "models/village_props/sand/courtyard_small_timber_lod0.glb",
+   "lod1": "models/village_props/sand/courtyard_small_timber_lod1.glb",
+   "position_kit_m": [
+    -32.67,
+    0.0,
+    -21.87
+   ],
+   "position_village_glb": [
+    -0.338706,
+    0.0,
+    -0.226737
+   ],
+   "rotationY_rad": 0.7854,
+   "scale": 1.0,
+   "zone": "house_rings",
+   "footprint_kit_m": {
+    "lod0": [
+     4.95,
+     4.95
+    ],
+    "lod1": [
+     4.92,
+     4.92
+    ]
+   }
+  },
+  {
+   "id": "sand_village_small_low_11",
+   "prop": "market_row_timber",
+   "lod0": "models/village_props/sand/market_row_timber_lod0.glb",
+   "lod1": "models/village_props/sand/market_row_timber_lod1.glb",
+   "position_kit_m": [
+    -6.47,
+    0.0,
+    -67.27
+   ],
+   "position_village_glb": [
+    -0.067078,
+    0.0,
+    -0.69742
+   ],
+   "rotationY_rad": 1.5708,
+   "scale": 1.0,
+   "zone": "house_rings",
+   "footprint_kit_m": {
+    "lod0": [
+     7.3,
+     1.71
+    ],
+    "lod1": [
+     7.3,
+     1.5
+    ]
+   }
+  },
+  {
+   "id": "sand_village_small_low_12",
+   "prop": "market_row_timber",
+   "lod0": "models/village_props/sand/market_row_timber_lod0.glb",
+   "lod1": "models/village_props/sand/market_row_timber_lod1.glb",
+   "position_kit_m": [
+    -72.47,
+    0.0,
+    6.53
+   ],
+   "position_village_glb": [
+    -0.751331,
+    0.0,
+    0.0677
+   ],
+   "rotationY_rad": 0.0,
+   "scale": 1.0,
+   "zone": "house_rings",
+   "footprint_kit_m": {
+    "lod0": [
+     7.3,
+     1.71
+    ],
+    "lod1": [
+     7.3,
+     1.5
+    ]
+   }
+  },
+  {
+   "id": "sand_village_small_low_13",
+   "prop": "market_row_timber",
+   "lod0": "models/village_props/sand/market_row_timber_lod0.glb",
+   "lod1": "models/village_props/sand/market_row_timber_lod1.glb",
+   "position_kit_m": [
+    6.53,
+    0.0,
+    -35.07
+   ],
+   "position_village_glb": [
+    0.0677,
+    0.0,
+    -0.363588
+   ],
+   "rotationY_rad": 1.4399,
+   "scale": 1.0,
+   "zone": "house_rings",
+   "footprint_kit_m": {
+    "lod0": [
+     7.3,
+     1.71
+    ],
+    "lod1": [
+     7.3,
+     1.5
+    ]
+   }
+  },
+  {
+   "id": "sand_village_small_low_14",
+   "prop": "fountain_timber",
+   "lod0": "models/village_props/sand/fountain_timber_lod0.glb",
+   "lod1": "models/village_props/sand/fountain_timber_lod1.glb",
+   "position_kit_m": [
+    -48.67,
+    0.0,
+    6.53
+   ],
+   "position_village_glb": [
+    -0.504585,
+    0.0,
+    0.0677
+   ],
+   "rotationY_rad": 0.0,
+   "scale": 1.0,
+   "zone": "house_rings",
+   "footprint_kit_m": {
+    "lod0": [
+     2.2,
+     1.1
+    ],
+    "lod1": [
+     2.2,
+     1.045
+    ]
+   }
+  },
+  {
+   "id": "sand_village_small_low_15",
+   "prop": "stall_timber",
+   "lod0": "models/village_props/sand/stall_timber_lod0.glb",
+   "lod1": "models/village_props/sand/stall_timber_lod1.glb",
+   "position_kit_m": [
+    -6.47,
+    0.0,
+    -57.87
+   ],
+   "position_village_glb": [
+    -0.067078,
+    0.0,
+    -0.599966
+   ],
+   "rotationY_rad": 0.0,
+   "scale": 1.0,
+   "zone": "house_rings",
+   "footprint_kit_m": {
+    "lod0": [
+     2.45,
+     1.555
+    ],
+    "lod1": [
+     2.45,
+     1.55
+    ]
+   }
+  },
+  {
+   "id": "sand_village_small_low_16",
+   "prop": "stall_timber",
+   "lod0": "models/village_props/sand/stall_timber_lod0.glb",
+   "lod1": "models/village_props/sand/stall_timber_lod1.glb",
+   "position_kit_m": [
+    -18.87,
+    0.0,
+    -29.67
+   ],
+   "position_village_glb": [
+    -0.195634,
+    0.0,
+    -0.307603
+   ],
+   "rotationY_rad": 0.0,
+   "scale": 1.0,
+   "zone": "house_rings",
+   "footprint_kit_m": {
+    "lod0": [
+     2.45,
+     1.555
+    ],
+    "lod1": [
+     2.45,
+     1.55
+    ]
+   }
+  },
+  {
+   "id": "sand_village_small_low_17",
+   "prop": "stall_timber",
+   "lod0": "models/village_props/sand/stall_timber_lod0.glb",
+   "lod1": "models/village_props/sand/stall_timber_lod1.glb",
+   "position_kit_m": [
+    -53.07,
+    0.0,
+    6.33
+   ],
+   "position_village_glb": [
+    -0.550202,
+    0.0,
+    0.065626
+   ],
+   "rotationY_rad": 0.0,
+   "scale": 1.0,
+   "zone": "house_rings",
+   "footprint_kit_m": {
+    "lod0": [
+     2.45,
+     1.555
+    ],
+    "lod1": [
+     2.45,
+     1.55
+    ]
+   }
+  },
+  {
+   "id": "sand_village_small_low_18",
+   "prop": "fence_timber",
+   "lod0": "models/village_props/sand/fence_timber_lod0.glb",
+   "lod1": "models/village_props/sand/fence_timber_lod1.glb",
+   "position_kit_m": [
+    39.53,
+    0.0,
+    6.33
+   ],
+   "position_village_glb": [
+    0.409826,
+    0.0,
+    0.065626
+   ],
+   "rotationY_rad": 0.0,
+   "scale": 1.0,
+   "zone": "house_rings",
+   "footprint_kit_m": {
+    "lod0": [
+     2.12,
+     0.22
+    ],
+    "lod1": [
+     2.12,
+     0.22
+    ]
+   }
+  },
+  {
+   "id": "sand_village_small_low_19",
+   "prop": "fence_timber",
+   "lod0": "models/village_props/sand/fence_timber_lod0.glb",
+   "lod1": "models/village_props/sand/fence_timber_lod1.glb",
+   "position_kit_m": [
+    52.93,
+    0.0,
+    -6.27
+   ],
+   "position_village_glb": [
+    0.548751,
+    0.0,
+    -0.065004
+   ],
+   "rotationY_rad": 0.0,
+   "scale": 1.0,
+   "zone": "house_rings",
+   "footprint_kit_m": {
+    "lod0": [
+     2.12,
+     0.22
+    ],
+    "lod1": [
+     2.12,
+     0.22
+    ]
+   }
+  },
+  {
+   "id": "sand_village_small_low_20",
+   "prop": "fence_timber",
+   "lod0": "models/village_props/sand/fence_timber_lod0.glb",
+   "lod1": "models/village_props/sand/fence_timber_lod1.glb",
+   "position_kit_m": [
+    -6.27,
+    0.0,
+    39.33
+   ],
+   "position_village_glb": [
+    -0.065004,
+    0.0,
+    0.407753
+   ],
+   "rotationY_rad": 0.0,
+   "scale": 1.0,
+   "zone": "house_rings",
+   "footprint_kit_m": {
+    "lod0": [
+     2.12,
+     0.22
+    ],
+    "lod1": [
+     2.12,
+     0.22
+    ]
+   }
+  },
+  {
+   "id": "sand_village_small_low_21",
+   "prop": "well_timber",
+   "lod0": "models/village_props/sand/well_timber_lod0.glb",
+   "lod1": "models/village_props/sand/well_timber_lod1.glb",
+   "position_kit_m": [
+    -48.67,
+    0.0,
+    -6.07
+   ],
+   "position_village_glb": [
+    -0.504585,
+    0.0,
+    -0.062931
+   ],
+   "rotationY_rad": 0.0,
+   "scale": 1.0,
+   "zone": "house_rings",
+   "footprint_kit_m": {
+    "lod0": [
+     1.4,
+     1.4
+    ],
+    "lod1": [
+     1.4,
+     1.4
+    ]
+   }
+  },
+  {
+   "id": "sand_village_small_low_22",
+   "prop": "courtyard_timber",
+   "lod0": "models/village_props/sand/courtyard_timber_lod0.glb",
+   "lod1": "models/village_props/sand/courtyard_timber_lod1.glb",
+   "position_kit_m": [
+    44.13,
+    0.0,
+    -21.27
+   ],
+   "position_village_glb": [
+    0.457517,
+    0.0,
+    -0.220516
+   ],
+   "rotationY_rad": 0.0,
+   "scale": 1.0,
+   "zone": "low_population_outer_rings",
+   "footprint_kit_m": {
+    "lod0": [
+     10.05,
+     10.15
+    ],
+    "lod1": [
+     10.04,
+     10.145
+    ]
+   }
+  },
+  {
+   "id": "sand_village_small_low_23",
+   "prop": "market_timber",
+   "lod0": "models/village_props/sand/market_timber_lod0.glb",
+   "lod1": "models/village_props/sand/market_timber_lod1.glb",
+   "position_kit_m": [
+    -46.47,
+    0.0,
+    15.73
+   ],
+   "position_village_glb": [
+    -0.481777,
+    0.0,
+    0.16308
+   ],
+   "rotationY_rad": 0.0,
+   "scale": 1.0,
+   "zone": "low_population_outer_rings",
+   "footprint_kit_m": {
+    "lod0": [
+     10.2,
+     10.2
+    ],
+    "lod1": [
+     10.2,
+     10.2
+    ]
+   }
+  }
+ ]
+}
