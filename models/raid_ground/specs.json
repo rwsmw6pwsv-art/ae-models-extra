@@ -1,0 +1,644 @@
+{
+ "pack": "raid-art pack1 (raid ground tiles + sky)",
+ "approved": "Michael, Dec 16 2026 7:55 PM CT via COO: 'Start Raid packs 1-3 first, then 4 & 5 after review (recommended)'",
+ "method": "numpy FFT-periodic noise + wrap-stamped features; no downloaded textures; no Meshy",
+ "chroma_rule": "mean |rgb - luma| (0-255) of each tile (burnt exempt) is capped at max(1.25 x battle on-screen chroma, 14) so raid colours are no more saturated than battles.",
+ "luminance_rule": "tile mean Rec.709 luma (sRGB 0-255) = battle raw albedo luma x albedoGain x LUM_FACTOR; check +/-15% for grass/road/riverbank/crops and the theme mean of those 4; burnt is exempt (intentionally dark). In the raid, use albedoGain 1.0 on these tiles.",
+ "themes": {
+  "neutral": {
+   "battle_reference": {
+    "onscreen_chroma": 23.9,
+    "terrain": "grass",
+    "raw_mean_hex": "#606c30",
+    "raw_lum": 101.8,
+    "gain": 1.08,
+    "haze": "#c2cba8",
+    "props_atlas_mean": "#7b6c50"
+   },
+   "battle_onscreen_luma": 109.9,
+   "tiles": {
+    "grass": {
+     "file": "ground/neutral/grass.webp",
+     "low_file": "ground/neutral/grass_512.webp",
+     "size_px": 1024,
+     "low_px": 512,
+     "scale_m": 40,
+     "px_per_m": 25.6,
+     "palette": {
+      "base": "#5f6e2f",
+      "light": "#7d8a3e",
+      "dark": "#45542a",
+      "accent": "#8f8a4c"
+     },
+     "target_luma": 109.9,
+     "normal_512": true
+    },
+    "road": {
+     "file": "ground/neutral/road.webp",
+     "low_file": "ground/neutral/road_512.webp",
+     "size_px": 1024,
+     "low_px": 512,
+     "scale_m": 16,
+     "px_per_m": 64.0,
+     "palette": {
+      "base": "#8a7552",
+      "light": "#a38f68",
+      "dark": "#6a573c",
+      "accent": "#9c958a"
+     },
+     "target_luma": 116.5,
+     "normal_512": true
+    },
+    "riverbank": {
+     "file": "ground/neutral/riverbank.webp",
+     "low_file": "ground/neutral/riverbank_512.webp",
+     "size_px": 1024,
+     "low_px": 512,
+     "scale_m": 24,
+     "px_per_m": 42.7,
+     "palette": {
+      "base": "#5a4a36",
+      "light": "#8c7b5c",
+      "dark": "#3e3428",
+      "accent": "#878279"
+     },
+     "target_luma": 94.5,
+     "normal_512": false
+    },
+    "crops": {
+     "file": "ground/neutral/crops.webp",
+     "low_file": "ground/neutral/crops_512.webp",
+     "size_px": 1024,
+     "low_px": 512,
+     "scale_m": 32,
+     "px_per_m": 32.0,
+     "palette": {
+      "base": "#6b5638",
+      "light": "#a8955a",
+      "dark": "#4e3f2a",
+      "accent": "#8a8446"
+     },
+     "target_luma": 109.9,
+     "normal_512": false
+    },
+    "burnt": {
+     "file": "ground/neutral/burnt.webp",
+     "low_file": "ground/neutral/burnt_512.webp",
+     "size_px": 1024,
+     "low_px": 512,
+     "scale_m": 28,
+     "px_per_m": 36.6,
+     "palette": {
+      "base": "#2c2723",
+      "light": "#6b665f",
+      "dark": "#1c1916",
+      "accent": "#4a3a2c"
+     },
+     "target_luma": 65.9,
+     "normal_512": false
+    }
+   },
+   "fog_color": "#c2cba8"
+  },
+  "sand": {
+   "battle_reference": {
+    "onscreen_chroma": 25.8,
+    "terrain": "desert",
+    "raw_mean_hex": "#a5956e",
+    "raw_lum": 150.1,
+    "gain": 1.45,
+    "haze": "#d9c29f",
+    "props_atlas_mean": "#7c684c"
+   },
+   "battle_onscreen_luma": 217.6,
+   "tiles": {
+    "grass": {
+     "file": "ground/sand/grass.webp",
+     "low_file": "ground/sand/grass_512.webp",
+     "size_px": 1024,
+     "low_px": 512,
+     "scale_m": 40,
+     "px_per_m": 25.6,
+     "palette": {
+      "base": "#a89a6e",
+      "light": "#bcae84",
+      "dark": "#8a7e56",
+      "accent": "#7f8550"
+     },
+     "target_luma": 191.5,
+     "normal_512": true
+    },
+    "road": {
+     "file": "ground/sand/road.webp",
+     "low_file": "ground/sand/road_512.webp",
+     "size_px": 1024,
+     "low_px": 512,
+     "scale_m": 16,
+     "px_per_m": 64.0,
+     "palette": {
+      "base": "#a38e6c",
+      "light": "#b8a482",
+      "dark": "#857258",
+      "accent": "#a8a090"
+     },
+     "target_luma": 206.7,
+     "normal_512": true
+    },
+    "riverbank": {
+     "file": "ground/sand/riverbank.webp",
+     "low_file": "ground/sand/riverbank_512.webp",
+     "size_px": 1024,
+     "low_px": 512,
+     "scale_m": 24,
+     "px_per_m": 42.7,
+     "palette": {
+      "base": "#7a5a3c",
+      "light": "#9c7a54",
+      "dark": "#4e3826",
+      "accent": "#8a7a66"
+     },
+     "target_luma": 162.1,
+     "normal_512": false
+    },
+    "crops": {
+     "file": "ground/sand/crops.webp",
+     "low_file": "ground/sand/crops_512.webp",
+     "size_px": 1024,
+     "low_px": 512,
+     "scale_m": 32,
+     "px_per_m": 32.0,
+     "palette": {
+      "base": "#a38c68",
+      "light": "#8a945a",
+      "dark": "#80694c",
+      "accent": "#6e7a46"
+     },
+     "target_luma": 217.6,
+     "normal_512": false
+    },
+    "burnt": {
+     "file": "ground/sand/burnt.webp",
+     "low_file": "ground/sand/burnt_512.webp",
+     "size_px": 1024,
+     "low_px": 512,
+     "scale_m": 28,
+     "px_per_m": 36.6,
+     "palette": {
+      "base": "#3a322a",
+      "light": "#8a8072",
+      "dark": "#231e19",
+      "accent": "#5e4c38"
+     },
+     "target_luma": 130.6,
+     "normal_512": false
+    }
+   },
+   "fog_color": "#d9c29f"
+  },
+  "forest": {
+   "battle_reference": {
+    "onscreen_chroma": 20.3,
+    "terrain": "forest",
+    "raw_mean_hex": "#6a5a43",
+    "raw_lum": 91.9,
+    "gain": 1.5,
+    "haze": "#a4ad99",
+    "props_atlas_mean": "#5c5741"
+   },
+   "battle_onscreen_luma": 137.9,
+   "tiles": {
+    "grass": {
+     "file": "ground/forest/grass.webp",
+     "low_file": "ground/forest/grass_512.webp",
+     "size_px": 1024,
+     "low_px": 512,
+     "scale_m": 40,
+     "px_per_m": 25.6,
+     "palette": {
+      "base": "#4b5a2e",
+      "light": "#66733a",
+      "dark": "#343f22",
+      "accent": "#5e4a30"
+     },
+     "target_luma": 137.9,
+     "normal_512": true
+    },
+    "road": {
+     "file": "ground/forest/road.webp",
+     "low_file": "ground/forest/road_512.webp",
+     "size_px": 1024,
+     "low_px": 512,
+     "scale_m": 16,
+     "px_per_m": 64.0,
+     "palette": {
+      "base": "#6a5638",
+      "light": "#83704c",
+      "dark": "#4c3d28",
+      "accent": "#7f7a70"
+     },
+     "target_luma": 146.2,
+     "normal_512": true
+    },
+    "riverbank": {
+     "file": "ground/forest/riverbank.webp",
+     "low_file": "ground/forest/riverbank_512.webp",
+     "size_px": 1024,
+     "low_px": 512,
+     "scale_m": 24,
+     "px_per_m": 42.7,
+     "palette": {
+      "base": "#4a3e2e",
+      "light": "#6e6448",
+      "dark": "#30281e",
+      "accent": "#56603a"
+     },
+     "target_luma": 118.6,
+     "normal_512": false
+    },
+    "crops": {
+     "file": "ground/forest/crops.webp",
+     "low_file": "ground/forest/crops_512.webp",
+     "size_px": 1024,
+     "low_px": 512,
+     "scale_m": 32,
+     "px_per_m": 32.0,
+     "palette": {
+      "base": "#5a4630",
+      "light": "#948a56",
+      "dark": "#3e3022",
+      "accent": "#717842"
+     },
+     "target_luma": 137.9,
+     "normal_512": false
+    },
+    "burnt": {
+     "file": "ground/forest/burnt.webp",
+     "low_file": "ground/forest/burnt_512.webp",
+     "size_px": 1024,
+     "low_px": 512,
+     "scale_m": 28,
+     "px_per_m": 36.6,
+     "palette": {
+      "base": "#28231f",
+      "light": "#615c55",
+      "dark": "#181513",
+      "accent": "#43352a"
+     },
+     "target_luma": 82.7,
+     "normal_512": false
+    }
+   },
+   "fog_color": "#a4ad99"
+  },
+  "jungle": {
+   "battle_reference": {
+    "onscreen_chroma": 32.9,
+    "terrain": "jungle",
+    "raw_mean_hex": "#777032",
+    "raw_lum": 109.2,
+    "gain": 1.36,
+    "haze": "#9eb18d",
+    "props_atlas_mean": "#58543a"
+   },
+   "battle_onscreen_luma": 148.5,
+   "tiles": {
+    "grass": {
+     "file": "ground/jungle/grass.webp",
+     "low_file": "ground/jungle/grass_512.webp",
+     "size_px": 1024,
+     "low_px": 512,
+     "scale_m": 40,
+     "px_per_m": 25.6,
+     "palette": {
+      "base": "#6e7a2c",
+      "light": "#8f9a3a",
+      "dark": "#4c5a22",
+      "accent": "#a0963e"
+     },
+     "target_luma": 148.5,
+     "normal_512": true
+    },
+    "road": {
+     "file": "ground/jungle/road.webp",
+     "low_file": "ground/jungle/road_512.webp",
+     "size_px": 1024,
+     "low_px": 512,
+     "scale_m": 16,
+     "px_per_m": 64.0,
+     "palette": {
+      "base": "#866e4c",
+      "light": "#9c8460",
+      "dark": "#664f36",
+      "accent": "#857a6e"
+     },
+     "target_luma": 157.4,
+     "normal_512": true
+    },
+    "riverbank": {
+     "file": "ground/jungle/riverbank.webp",
+     "low_file": "ground/jungle/riverbank_512.webp",
+     "size_px": 1024,
+     "low_px": 512,
+     "scale_m": 24,
+     "px_per_m": 42.7,
+     "palette": {
+      "base": "#4e3e2c",
+      "light": "#7a6444",
+      "dark": "#33281c",
+      "accent": "#4f6030"
+     },
+     "target_luma": 127.7,
+     "normal_512": false
+    },
+    "crops": {
+     "file": "ground/jungle/crops.webp",
+     "low_file": "ground/jungle/crops_512.webp",
+     "size_px": 1024,
+     "low_px": 512,
+     "scale_m": 32,
+     "px_per_m": 32.0,
+     "palette": {
+      "base": "#765a42",
+      "light": "#6e7e36",
+      "dark": "#584230",
+      "accent": "#5f7030"
+     },
+     "target_luma": 148.5,
+     "normal_512": false
+    },
+    "burnt": {
+     "file": "ground/jungle/burnt.webp",
+     "low_file": "ground/jungle/burnt_512.webp",
+     "size_px": 1024,
+     "low_px": 512,
+     "scale_m": 28,
+     "px_per_m": 36.6,
+     "palette": {
+      "base": "#2e2620",
+      "light": "#6a625a",
+      "dark": "#1d1814",
+      "accent": "#5a3a28"
+     },
+     "target_luma": 89.1,
+     "normal_512": false
+    }
+   },
+   "fog_color": "#9eb18d"
+  },
+  "snow": {
+   "battle_reference": {
+    "onscreen_chroma": 7.9,
+    "terrain": "tundra",
+    "raw_mean_hex": "#9aa3ad",
+    "raw_lum": 162.2,
+    "gain": 1.18,
+    "haze": "#c9c9c2",
+    "props_atlas_mean": "#62615e"
+   },
+   "battle_onscreen_luma": 191.4,
+   "tiles": {
+    "grass": {
+     "file": "ground/snow/grass.webp",
+     "low_file": "ground/snow/grass_512.webp",
+     "size_px": 1024,
+     "low_px": 512,
+     "scale_m": 40,
+     "px_per_m": 25.6,
+     "palette": {
+      "base": "#dfe4e8",
+      "light": "#f2f5f7",
+      "dark": "#b9c2ca",
+      "accent": "#7f8870"
+     },
+     "target_luma": 191.4,
+     "normal_512": true
+    },
+    "road": {
+     "file": "ground/snow/road.webp",
+     "low_file": "ground/snow/road_512.webp",
+     "size_px": 1024,
+     "low_px": 512,
+     "scale_m": 16,
+     "px_per_m": 64.0,
+     "palette": {
+      "base": "#8e8474",
+      "light": "#b0a898",
+      "dark": "#5a5044",
+      "accent": "#756c60"
+     },
+     "target_luma": 202.9,
+     "normal_512": true
+    },
+    "riverbank": {
+     "file": "ground/snow/riverbank.webp",
+     "low_file": "ground/snow/riverbank_512.webp",
+     "size_px": 1024,
+     "low_px": 512,
+     "scale_m": 24,
+     "px_per_m": 42.7,
+     "palette": {
+      "base": "#5e5244",
+      "light": "#88867e",
+      "dark": "#342e28",
+      "accent": "#aeaea8"
+     },
+     "target_luma": 164.6,
+     "normal_512": false
+    },
+    "crops": {
+     "file": "ground/snow/crops.webp",
+     "low_file": "ground/snow/crops_512.webp",
+     "size_px": 1024,
+     "low_px": 512,
+     "scale_m": 32,
+     "px_per_m": 32.0,
+     "palette": {
+      "base": "#a89a7c",
+      "light": "#dadcd6",
+      "dark": "#564c3c",
+      "accent": "#82703f"
+     },
+     "target_luma": 191.4,
+     "normal_512": false
+    },
+    "burnt": {
+     "file": "ground/snow/burnt.webp",
+     "low_file": "ground/snow/burnt_512.webp",
+     "size_px": 1024,
+     "low_px": 512,
+     "scale_m": 28,
+     "px_per_m": 36.6,
+     "palette": {
+      "base": "#3a3632",
+      "light": "#9a968e",
+      "dark": "#22201d",
+      "accent": "#d6dadc"
+     },
+     "target_luma": 114.8,
+     "normal_512": false
+    }
+   },
+   "fog_color": "#c9c9c2"
+  }
+ },
+ "sky": {
+  "neutral": {
+   "file": "sky/neutral_sky.webp",
+   "size_px": [
+    2048,
+    1024
+   ],
+   "projection": "equirectangular, horizon v=0.5",
+   "colors": {
+    "top": "#6f9cc8",
+    "mid": "#9fbcd4",
+    "haze": "#c2cba8",
+    "cloud": "#f4f1e8",
+    "land": "#7d8f6a",
+    "hills": "rolling"
+   },
+   "horizon_haze": "#c2cba8"
+  },
+  "sand": {
+   "file": "sky/sand_sky.webp",
+   "size_px": [
+    2048,
+    1024
+   ],
+   "projection": "equirectangular, horizon v=0.5",
+   "colors": {
+    "top": "#6fa0cf",
+    "mid": "#a9c4d6",
+    "haze": "#d9c29f",
+    "cloud": "#fbf3e4",
+    "land": "#c9a978",
+    "hills": "dunes"
+   },
+   "horizon_haze": "#d9c29f"
+  },
+  "forest": {
+   "file": "sky/forest_sky.webp",
+   "size_px": [
+    2048,
+    1024
+   ],
+   "projection": "equirectangular, horizon v=0.5",
+   "colors": {
+    "top": "#7d97b0",
+    "mid": "#a6b6c2",
+    "haze": "#a4ad99",
+    "cloud": "#eceee9",
+    "land": "#4f5a45",
+    "hills": "treeline"
+   },
+   "horizon_haze": "#a4ad99"
+  },
+  "jungle": {
+   "file": "sky/jungle_sky.webp",
+   "size_px": [
+    2048,
+    1024
+   ],
+   "projection": "equirectangular, horizon v=0.5",
+   "colors": {
+    "top": "#6f93a8",
+    "mid": "#9fb6b8",
+    "haze": "#9eb18d",
+    "cloud": "#f0f2ea",
+    "land": "#3f5a36",
+    "hills": "canopy"
+   },
+   "horizon_haze": "#9eb18d"
+  },
+  "snow": {
+   "file": "sky/snow_sky.webp",
+   "size_px": [
+    2048,
+    1024
+   ],
+   "projection": "equirectangular, horizon v=0.5",
+   "colors": {
+    "top": "#8ea6c0",
+    "mid": "#b4c2cf",
+    "haze": "#c9c9c2",
+    "cloud": "#f6f7f8",
+    "land": "#b8c0c8",
+    "hills": "peaks"
+   },
+   "horizon_haze": "#c9c9c2"
+  }
+ },
+ "engineer_notes": {
+  "uv": "world-space UV: uv = worldXZ / scale_m (planar), so tiles do not stretch on the 120x80 grid.",
+  "macro_variation": "Hide the repeat over 2400x1600 m: (1) sample each albedo twice, at scale_m and at scale_m*2.7 rotated 33 deg, mix 50/50 by a non-periodic macro noise (game already ships models/terrain/ground/shared/macro_noise) sampled at 1/1300 m and 1/470 m; (2) multiply by (0.93 + 0.14*macro) for brightness drift.",
+  "blend_masks": "road = smoothstep(roadHalf+4, roadHalf-2, distToRoad) with roadHalf 16 (villageRaid.ts onRoad); riverbank = |x-riverX(z)| in [riverHalf, riverHalf+18] and lake rim (terrainHeight bank band); crops = farm footprints (40 m); burnt = burnt-hamlet radius. Height-weighted blend: w_i * (1 + 0.6*(albedo luma_i - 0.5)) to break up straight mask edges.",
+  "normals": "optional 512 px tangent-space normals for grass and road (OpenGL +Y), normalScale 0.6.",
+  "fog": "set the raid fog colour per theme to sky.horizon_haze (near 240, far 1500 as today in sceneLight.ts VILLAGE_LIGHT) so the sky and ground meet in one haze.",
+  "sky": "2048x1024 equirectangular, horizon at v=0.5; use as scene.background with EquirectangularReflectionMapping, or on a 1800 m back-side sphere like battle/skyfog.tsx BattleBackdrop."
+ },
+ "jungle_grass_chroma_scale": 0.86,
+ "budget_bytes": 2600000,
+ "theme_mapping": {
+  "source": "terrainOfEmpire(hostHouse) in src/lib/game/landscape.ts; battle/ground.tsx FieldRing uses that terrain (cityTerrain jungle -> jungle)",
+  "empire_battle_terrain": {
+   "asgard": "tundra",
+   "eldorado": "jungle",
+   "mayan": "jungle",
+   "tartaria": "forest",
+   "siberia": "steppe",
+   "lumuria": "mountain",
+   "egypt": "savanna",
+   "sumer": "grass",
+   "cape": "mountain",
+   "sahul": "mountain",
+   "thule": "forest",
+   "alaska": "ice",
+   "atlantis": "mountain"
+  },
+  "battle_terrain_to_theme": {
+   "grass": "neutral",
+   "mediterranean": "neutral",
+   "desert": "sand",
+   "savanna": "sand",
+   "steppe": "sand",
+   "forest": "forest",
+   "jungle": "jungle",
+   "tundra": "snow",
+   "ice": "snow",
+   "mountain": "snow"
+  },
+  "empire_to_theme": {
+   "asgard": "snow",
+   "eldorado": "jungle",
+   "mayan": "jungle",
+   "tartaria": "forest",
+   "siberia": "sand",
+   "lumuria": "snow",
+   "egypt": "sand",
+   "sumer": "neutral",
+   "cape": "snow",
+   "sahul": "snow",
+   "thule": "forest",
+   "alaska": "snow",
+   "atlantis": "snow"
+  },
+  "notes": "Direct: grass->neutral, desert->sand, forest->forest, jungle->jungle, tundra->snow. Grouped by closest colour: savanna, steppe -> sand; ice -> snow; mountain (grey-brown, closest to tundra) -> snow; mediterranean -> neutral. mountain -> snow is the least certain grouping."
+ },
+ "raid_fog": {
+  "rule": "raid fog colour per theme = that theme's sky horizon haze (= battle TERRAIN_HAZE of the theme's reference terrain); near 240 m, far 1500 m unchanged",
+  "by_theme": {
+   "neutral": "#c2cba8",
+   "sand": "#d9c29f",
+   "forest": "#a4ad99",
+   "jungle": "#9eb18d",
+   "snow": "#c9c9c2"
+  },
+  "replaces": "#c9d0b4 for every theme (sceneLight.ts VILLAGE_LIGHT)"
+ },
+ "encoding": {
+  "ground_albedo_webp_quality": 68,
+  "normals_webp_quality": 40,
+  "sky_webp_quality": 70,
+  "encoder": "Pillow/libwebp lossy method 6"
+ }
+}
