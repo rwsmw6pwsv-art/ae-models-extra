@@ -4353,6 +4353,90 @@
       "forward": "+Z",
       "up": "+Y",
       "note": "#333 village props, snow; external atlas ../atlas/props_snow.webp (EXT_texture_webp, EXT_meshopt_compression)"
+    },
+    {
+      "file": "models/battle_ruins/ruin_fallen_obelisk_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "Pack 4 battlefield cyclopean ruins, Dec 21 2026; WebP PBR, occlusionTexture wired; QA R2 PASS"
+    },
+    {
+      "file": "models/battle_ruins/ruin_fallen_obelisk_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "Pack 4 battlefield cyclopean ruins, Dec 21 2026; WebP PBR, occlusionTexture wired; QA R2 PASS"
+    },
+    {
+      "file": "models/battle_ruins/ruin_monolith_arch_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "Pack 4 battlefield cyclopean ruins, Dec 21 2026; WebP PBR, occlusionTexture wired; QA R2 PASS"
+    },
+    {
+      "file": "models/battle_ruins/ruin_monolith_arch_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "Pack 4 battlefield cyclopean ruins, Dec 21 2026; WebP PBR, occlusionTexture wired; QA R2 PASS"
+    },
+    {
+      "file": "models/battle_ruins/ruin_shrine_cluster_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "Pack 4 battlefield cyclopean ruins, Dec 21 2026; WebP PBR, occlusionTexture wired; QA R2 PASS"
+    },
+    {
+      "file": "models/battle_ruins/ruin_shrine_cluster_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "Pack 4 battlefield cyclopean ruins, Dec 21 2026; WebP PBR, occlusionTexture wired; QA R2 PASS"
+    },
+    {
+      "file": "models/siege_engines/battering_ram_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "Pack 5 siege engines #54/#1098, Dec 21 2026; WebP PBR, occlusionTexture wired; towers 8.0 m; open tower has garrison_floor 5.2 m + drawbridge; QA R2 PASS"
+    },
+    {
+      "file": "models/siege_engines/battering_ram_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "Pack 5 siege engines #54/#1098, Dec 21 2026; WebP PBR, occlusionTexture wired; towers 8.0 m; open tower has garrison_floor 5.2 m + drawbridge; QA R2 PASS"
+    },
+    {
+      "file": "models/siege_engines/catapult_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "Pack 5 siege engines #54/#1098, Dec 21 2026; WebP PBR, occlusionTexture wired; towers 8.0 m; open tower has garrison_floor 5.2 m + drawbridge; QA R2 PASS"
+    },
+    {
+      "file": "models/siege_engines/catapult_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "Pack 5 siege engines #54/#1098, Dec 21 2026; WebP PBR, occlusionTexture wired; towers 8.0 m; open tower has garrison_floor 5.2 m + drawbridge; QA R2 PASS"
+    },
+    {
+      "file": "models/siege_engines/siege_tower_closed_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "Pack 5 siege engines #54/#1098, Dec 21 2026; WebP PBR, occlusionTexture wired; towers 8.0 m; open tower has garrison_floor 5.2 m + drawbridge; QA R2 PASS"
+    },
+    {
+      "file": "models/siege_engines/siege_tower_closed_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "Pack 5 siege engines #54/#1098, Dec 21 2026; WebP PBR, occlusionTexture wired; towers 8.0 m; open tower has garrison_floor 5.2 m + drawbridge; QA R2 PASS"
+    },
+    {
+      "file": "models/siege_engines/siege_tower_open_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "Pack 5 siege engines #54/#1098, Dec 21 2026; WebP PBR, occlusionTexture wired; towers 8.0 m; open tower has garrison_floor 5.2 m + drawbridge; QA R2 PASS"
+    },
+    {
+      "file": "models/siege_engines/siege_tower_open_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "Pack 5 siege engines #54/#1098, Dec 21 2026; WebP PBR, occlusionTexture wired; towers 8.0 m; open tower has garrison_floor 5.2 m + drawbridge; QA R2 PASS"
     }
   ]
 }
