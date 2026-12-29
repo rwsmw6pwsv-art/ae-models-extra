@@ -1,0 +1,543 @@
+{
+ "image": "fx141_hit_atlas_1024.webp",
+ "imageLow": "fx141_hit_atlas_512.webp",
+ "size": [
+  1024,
+  1024
+ ],
+ "sizeLow": [
+  512,
+  512
+ ],
+ "cell": 128,
+ "cellLow": 64,
+ "alpha": "premultiplied (RGB already multiplied by A; sparks deliberately carry RGB > A so they glow additively under the premultiplied blend)",
+ "blend": {
+  "premultiplied": "THREE.CustomBlending, blendSrc OneFactor, blendDst OneMinusSrcAlphaFactor (or NormalBlending with material.premultipliedAlpha = true); texture.premultiplyAlpha = false; colorSpace SRGBColorSpace; depthWrite false; toneMapped false for sparks",
+  "alt_additive_for_sparks": "AdditiveBlending also works for spark_* (alpha ignored)"
+ },
+ "sampling": "LinearFilter, generateMipmaps false (or max 3 mip levels: frames are padded 5px inside each 128px cell); clamp UVs to the frame rect",
+ "uv_note": "rects are in pixels, origin top-left of the image. three.js UV: u = x/1024, v = 1 - (y+h)/1024 (flipY true). Low atlas: divide pixel rects by 2.",
+ "anims": {
+  "spark_metal_a": {
+   "frames": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 128,
+     "h": 128
+    },
+    {
+     "x": 128,
+     "y": 0,
+     "w": 128,
+     "h": 128
+    },
+    {
+     "x": 256,
+     "y": 0,
+     "w": 128,
+     "h": 128
+    },
+    {
+     "x": 384,
+     "y": 0,
+     "w": 128,
+     "h": 128
+    },
+    {
+     "x": 512,
+     "y": 0,
+     "w": 128,
+     "h": 128
+    },
+    {
+     "x": 640,
+     "y": 0,
+     "w": 128,
+     "h": 128
+    },
+    {
+     "x": 768,
+     "y": 0,
+     "w": 128,
+     "h": 128
+    },
+    {
+     "x": 896,
+     "y": 0,
+     "w": 128,
+     "h": 128
+    }
+   ],
+   "fps": 24,
+   "durationS": 0.333,
+   "loop": false,
+   "blend": "premultiplied",
+   "anchor": [
+    0.5,
+    0.5
+   ],
+   "worldSize": 1.6,
+   "use": "metal-on-metal / weapon-on-armour hit (sword, spear, knight)",
+   "frameCount": 8,
+   "minScreenPx": 40
+  },
+  "spark_metal_b": {
+   "frames": [
+    {
+     "x": 0,
+     "y": 128,
+     "w": 128,
+     "h": 128
+    },
+    {
+     "x": 128,
+     "y": 128,
+     "w": 128,
+     "h": 128
+    },
+    {
+     "x": 256,
+     "y": 128,
+     "w": 128,
+     "h": 128
+    },
+    {
+     "x": 384,
+     "y": 128,
+     "w": 128,
+     "h": 128
+    },
+    {
+     "x": 512,
+     "y": 128,
+     "w": 128,
+     "h": 128
+    },
+    {
+     "x": 640,
+     "y": 128,
+     "w": 128,
+     "h": 128
+    },
+    {
+     "x": 768,
+     "y": 128,
+     "w": 128,
+     "h": 128
+    },
+    {
+     "x": 896,
+     "y": 128,
+     "w": 128,
+     "h": 128
+    }
+   ],
+   "fps": 24,
+   "durationS": 0.333,
+   "loop": false,
+   "blend": "premultiplied",
+   "anchor": [
+    0.5,
+    0.5
+   ],
+   "worldSize": 1.6,
+   "use": "variant of a, pick at random",
+   "frameCount": 8,
+   "minScreenPx": 40
+  },
+  "spark_light": {
+   "frames": [
+    {
+     "x": 0,
+     "y": 256,
+     "w": 128,
+     "h": 128
+    },
+    {
+     "x": 128,
+     "y": 256,
+     "w": 128,
+     "h": 128
+    },
+    {
+     "x": 256,
+     "y": 256,
+     "w": 128,
+     "h": 128
+    },
+    {
+     "x": 384,
+     "y": 256,
+     "w": 128,
+     "h": 128
+    },
+    {
+     "x": 512,
+     "y": 256,
+     "w": 128,
+     "h": 128
+    },
+    {
+     "x": 640,
+     "y": 256,
+     "w": 128,
+     "h": 128
+    },
+    {
+     "x": 768,
+     "y": 256,
+     "w": 128,
+     "h": 128
+    },
+    {
+     "x": 896,
+     "y": 256,
+     "w": 128,
+     "h": 128
+    }
+   ],
+   "fps": 30,
+   "durationS": 0.267,
+   "loop": false,
+   "blend": "premultiplied",
+   "anchor": [
+    0.5,
+    0.5
+   ],
+   "worldSize": 1.0,
+   "use": "light hit (arrow on armour, flesh hit glint), low-cost",
+   "frameCount": 8,
+   "minScreenPx": 28
+  },
+  "dust_puff_a": {
+   "frames": [
+    {
+     "x": 0,
+     "y": 384,
+     "w": 128,
+     "h": 128
+    },
+    {
+     "x": 128,
+     "y": 384,
+     "w": 128,
+     "h": 128
+    },
+    {
+     "x": 256,
+     "y": 384,
+     "w": 128,
+     "h": 128
+    },
+    {
+     "x": 384,
+     "y": 384,
+     "w": 128,
+     "h": 128
+    },
+    {
+     "x": 512,
+     "y": 384,
+     "w": 128,
+     "h": 128
+    },
+    {
+     "x": 640,
+     "y": 384,
+     "w": 128,
+     "h": 128
+    },
+    {
+     "x": 768,
+     "y": 384,
+     "w": 128,
+     "h": 128
+    },
+    {
+     "x": 896,
+     "y": 384,
+     "w": 128,
+     "h": 128
+    }
+   ],
+   "fps": 20,
+   "durationS": 0.4,
+   "loop": false,
+   "blend": "premultiplied",
+   "anchor": [
+    0.5,
+    0.72
+   ],
+   "worldSize": 2.2,
+   "use": "ground / beast hit puff, anchor at feet",
+   "frameCount": 8,
+   "minScreenPx": 40
+  },
+  "dust_puff_b": {
+   "frames": [
+    {
+     "x": 0,
+     "y": 512,
+     "w": 128,
+     "h": 128
+    },
+    {
+     "x": 128,
+     "y": 512,
+     "w": 128,
+     "h": 128
+    },
+    {
+     "x": 256,
+     "y": 512,
+     "w": 128,
+     "h": 128
+    },
+    {
+     "x": 384,
+     "y": 512,
+     "w": 128,
+     "h": 128
+    },
+    {
+     "x": 512,
+     "y": 512,
+     "w": 128,
+     "h": 128
+    },
+    {
+     "x": 640,
+     "y": 512,
+     "w": 128,
+     "h": 128
+    },
+    {
+     "x": 768,
+     "y": 512,
+     "w": 128,
+     "h": 128
+    },
+    {
+     "x": 896,
+     "y": 512,
+     "w": 128,
+     "h": 128
+    }
+   ],
+   "fps": 20,
+   "durationS": 0.4,
+   "loop": false,
+   "blend": "premultiplied",
+   "anchor": [
+    0.5,
+    0.72
+   ],
+   "worldSize": 2.2,
+   "use": "variant of a",
+   "frameCount": 8,
+   "minScreenPx": 40
+  },
+  "dust_heavy": {
+   "frames": [
+    {
+     "x": 0,
+     "y": 640,
+     "w": 128,
+     "h": 128
+    },
+    {
+     "x": 128,
+     "y": 640,
+     "w": 128,
+     "h": 128
+    },
+    {
+     "x": 256,
+     "y": 640,
+     "w": 128,
+     "h": 128
+    },
+    {
+     "x": 384,
+     "y": 640,
+     "w": 128,
+     "h": 128
+    },
+    {
+     "x": 512,
+     "y": 640,
+     "w": 128,
+     "h": 128
+    },
+    {
+     "x": 640,
+     "y": 640,
+     "w": 128,
+     "h": 128
+    },
+    {
+     "x": 768,
+     "y": 640,
+     "w": 128,
+     "h": 128
+    },
+    {
+     "x": 896,
+     "y": 640,
+     "w": 128,
+     "h": 128
+    },
+    {
+     "x": 0,
+     "y": 768,
+     "w": 128,
+     "h": 128
+    },
+    {
+     "x": 128,
+     "y": 768,
+     "w": 128,
+     "h": 128
+    },
+    {
+     "x": 256,
+     "y": 768,
+     "w": 128,
+     "h": 128
+    },
+    {
+     "x": 384,
+     "y": 768,
+     "w": 128,
+     "h": 128
+    },
+    {
+     "x": 512,
+     "y": 768,
+     "w": 128,
+     "h": 128
+    },
+    {
+     "x": 640,
+     "y": 768,
+     "w": 128,
+     "h": 128
+    },
+    {
+     "x": 768,
+     "y": 768,
+     "w": 128,
+     "h": 128
+    },
+    {
+     "x": 896,
+     "y": 768,
+     "w": 128,
+     "h": 128
+    }
+   ],
+   "fps": 20,
+   "durationS": 0.8,
+   "loop": false,
+   "blend": "premultiplied",
+   "anchor": [
+    0.5,
+    0.72
+   ],
+   "worldSize": 4.0,
+   "use": "beast stomp / charge impact / knight collision, high tier",
+   "frameCount": 16,
+   "minScreenPx": 64
+  },
+  "dust_small": {
+   "frames": [
+    {
+     "x": 0,
+     "y": 896,
+     "w": 128,
+     "h": 128
+    },
+    {
+     "x": 128,
+     "y": 896,
+     "w": 128,
+     "h": 128
+    },
+    {
+     "x": 256,
+     "y": 896,
+     "w": 128,
+     "h": 128
+    },
+    {
+     "x": 384,
+     "y": 896,
+     "w": 128,
+     "h": 128
+    },
+    {
+     "x": 512,
+     "y": 896,
+     "w": 128,
+     "h": 128
+    },
+    {
+     "x": 640,
+     "y": 896,
+     "w": 128,
+     "h": 128
+    },
+    {
+     "x": 768,
+     "y": 896,
+     "w": 128,
+     "h": 128
+    },
+    {
+     "x": 896,
+     "y": 896,
+     "w": 128,
+     "h": 128
+    }
+   ],
+   "fps": 24,
+   "durationS": 0.333,
+   "loop": false,
+   "blend": "premultiplied",
+   "anchor": [
+    0.5,
+    0.72
+   ],
+   "worldSize": 1.4,
+   "use": "small puff for medium tier / distant hits",
+   "frameCount": 8,
+   "minScreenPx": 28
+  }
+ },
+ "hitKindMap": {
+  "warriors": "spark_metal_a|spark_metal_b",
+  "knights": "spark_metal_a|spark_metal_b + dust_puff_a (high)",
+  "king": "spark_metal_a|spark_metal_b",
+  "archers (melee)": "spark_light",
+  "arrow hit (ranged)": "spark_light",
+  "bears / beasts (attacker or target)": "dust_puff_a|dust_puff_b; dust_heavy on high tier",
+  "charge impact / tower or wall landing": "dust_heavy (high tier only)"
+ },
+ "tiers": {
+  "high": "1024 atlas, all anims, up to 24 live sprites",
+  "medium": "512 atlas, spark_metal_a/b, spark_light, dust_small, up to 12 live sprites",
+  "low": "no atlas: keep today's cost (no new draw calls or textures), i.e. the existing FightMode Sparks spheres in duels and nothing new in field battles"
+ },
+ "size_note": "worldSize = sprite quad edge in game units (a man is 2u tall). minScreenPx = suggested floor on the on-screen quad size so hits stay readable at the default battle camera (~20-25 px per unit at 1080p).",
+ "tint": "Optional per-biome multiply tint for dust_* (material.color): e.g. #ffffff on red/brown sand, #c9b08a on pale sand or snow-free desert, #9aa08a on grass. Sparks: never tint.",
+ "budget": {
+  "fx141_hit_atlas_1024.webp": 176850,
+  "fx141_hit_atlas_512.webp": 64594,
+  "fx141_hit_atlas.json": "~9 KB",
+  "total_bytes": 241444,
+  "issue_budget": "about +0.3 MB (#141)",
+  "gpu_memory": "1024 RGBA = 4 MiB (no mips) when decoded; 512 = 1 MiB. KTX2/UASTC not produced (toktx/basisu not on the box)."
+ }
+}
