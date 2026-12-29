@@ -4437,6 +4437,654 @@
       "forward": "+Z",
       "up": "+Y",
       "note": "Pack 5 siege engines #54/#1098, Dec 21 2026; WebP PBR, occlusionTexture wired; towers 8.0 m; open tower has garrison_floor 5.2 m + drawbridge; QA R2 PASS"
+    },
+    {
+      "file": "models/dragons/replacement/base/ae_dragon_base.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 17901 tris, 2048x2048 WebP + meshopt, 57-joint rig, 11 clips (100% mega_dragon parity), jaw_close_fix morph"
+    },
+    {
+      "file": "models/dragons/replacement/base/ae_dragon_base_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 1507 tris, 512x512 WebP + meshopt, 57-joint shared skeleton (0 anims, bind via shareUnitLodSkeleton)"
+    },
+    {
+      "file": "models/dragons/replacement/base/ae_dragon_base_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 695 tris, 256x256 WebP + meshopt, 57-joint shared skeleton (0 anims, bind via shareUnitLodSkeleton)"
+    },
+    {
+      "file": "models/dragons/replacement/base/ae_dragon_base_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 345 tris, 128x128 WebP + meshopt, 57-joint shared skeleton (0 anims, bind via shareUnitLodSkeleton)"
+    },
+    {
+      "file": "models/dragons/replacement/rare/alaska/ae_dragon_alaska_rare.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 18177 tris, 2048x2048 WebP + meshopt, 57-joint rig, 11 clips (100% mega_dragon parity), jaw_close_fix morph"
+    },
+    {
+      "file": "models/dragons/replacement/rare/alaska/ae_dragon_alaska_rare_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 1497 tris, 512x512 WebP + meshopt, 57-joint shared skeleton (0 anims, bind via shareUnitLodSkeleton)"
+    },
+    {
+      "file": "models/dragons/replacement/rare/alaska/ae_dragon_alaska_rare_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 698 tris, 256x256 WebP + meshopt, 57-joint shared skeleton (0 anims, bind via shareUnitLodSkeleton)"
+    },
+    {
+      "file": "models/dragons/replacement/rare/alaska/ae_dragon_alaska_rare_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 349 tris, 128x128 WebP + meshopt, 57-joint shared skeleton (0 anims, bind via shareUnitLodSkeleton)"
+    },
+    {
+      "file": "models/dragons/replacement/rare/asgard/ae_dragon_asgard_rare.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 18305 tris, 2048x2048 WebP + meshopt, 57-joint rig, 11 clips (100% mega_dragon parity), jaw_close_fix morph"
+    },
+    {
+      "file": "models/dragons/replacement/rare/asgard/ae_dragon_asgard_rare_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 1498 tris, 512x512 WebP + meshopt, 57-joint shared skeleton (0 anims, bind via shareUnitLodSkeleton)"
+    },
+    {
+      "file": "models/dragons/replacement/rare/asgard/ae_dragon_asgard_rare_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 698 tris, 256x256 WebP + meshopt, 57-joint shared skeleton (0 anims, bind via shareUnitLodSkeleton)"
+    },
+    {
+      "file": "models/dragons/replacement/rare/asgard/ae_dragon_asgard_rare_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 349 tris, 128x128 WebP + meshopt, 57-joint shared skeleton (0 anims, bind via shareUnitLodSkeleton)"
+    },
+    {
+      "file": "models/dragons/replacement/rare/atlantis/ae_dragon_atlantis_rare.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 17923 tris, 2048x2048 WebP + meshopt, 57-joint rig, 11 clips (100% mega_dragon parity), jaw_close_fix morph"
+    },
+    {
+      "file": "models/dragons/replacement/rare/atlantis/ae_dragon_atlantis_rare_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 1499 tris, 512x512 WebP + meshopt, 57-joint shared skeleton (0 anims, bind via shareUnitLodSkeleton)"
+    },
+    {
+      "file": "models/dragons/replacement/rare/atlantis/ae_dragon_atlantis_rare_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 697 tris, 256x256 WebP + meshopt, 57-joint shared skeleton (0 anims, bind via shareUnitLodSkeleton)"
+    },
+    {
+      "file": "models/dragons/replacement/rare/atlantis/ae_dragon_atlantis_rare_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 349 tris, 128x128 WebP + meshopt, 57-joint shared skeleton (0 anims, bind via shareUnitLodSkeleton)"
+    },
+    {
+      "file": "models/dragons/replacement/rare/cape/ae_dragon_cape_rare.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 18129 tris, 2048x2048 WebP + meshopt, 57-joint rig, 11 clips (100% mega_dragon parity), jaw_close_fix morph"
+    },
+    {
+      "file": "models/dragons/replacement/rare/cape/ae_dragon_cape_rare_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 1492 tris, 512x512 WebP + meshopt, 57-joint shared skeleton (0 anims, bind via shareUnitLodSkeleton)"
+    },
+    {
+      "file": "models/dragons/replacement/rare/cape/ae_dragon_cape_rare_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 699 tris, 256x256 WebP + meshopt, 57-joint shared skeleton (0 anims, bind via shareUnitLodSkeleton)"
+    },
+    {
+      "file": "models/dragons/replacement/rare/cape/ae_dragon_cape_rare_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 349 tris, 128x128 WebP + meshopt, 57-joint shared skeleton (0 anims, bind via shareUnitLodSkeleton)"
+    },
+    {
+      "file": "models/dragons/replacement/rare/egypt/ae_dragon_egypt_rare.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 18447 tris, 2048x2048 WebP + meshopt, 57-joint rig, 11 clips (100% mega_dragon parity), jaw_close_fix morph"
+    },
+    {
+      "file": "models/dragons/replacement/rare/egypt/ae_dragon_egypt_rare_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 1496 tris, 512x512 WebP + meshopt, 57-joint shared skeleton (0 anims, bind via shareUnitLodSkeleton)"
+    },
+    {
+      "file": "models/dragons/replacement/rare/egypt/ae_dragon_egypt_rare_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 697 tris, 256x256 WebP + meshopt, 57-joint shared skeleton (0 anims, bind via shareUnitLodSkeleton)"
+    },
+    {
+      "file": "models/dragons/replacement/rare/egypt/ae_dragon_egypt_rare_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 349 tris, 128x128 WebP + meshopt, 57-joint shared skeleton (0 anims, bind via shareUnitLodSkeleton)"
+    },
+    {
+      "file": "models/dragons/replacement/rare/eldorado/ae_dragon_eldorado_rare.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 18076 tris, 2048x2048 WebP + meshopt, 57-joint rig, 11 clips (100% mega_dragon parity), jaw_close_fix morph"
+    },
+    {
+      "file": "models/dragons/replacement/rare/eldorado/ae_dragon_eldorado_rare_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 1496 tris, 512x512 WebP + meshopt, 57-joint shared skeleton (0 anims, bind via shareUnitLodSkeleton)"
+    },
+    {
+      "file": "models/dragons/replacement/rare/eldorado/ae_dragon_eldorado_rare_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 700 tris, 256x256 WebP + meshopt, 57-joint shared skeleton (0 anims, bind via shareUnitLodSkeleton)"
+    },
+    {
+      "file": "models/dragons/replacement/rare/eldorado/ae_dragon_eldorado_rare_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 349 tris, 128x128 WebP + meshopt, 57-joint shared skeleton (0 anims, bind via shareUnitLodSkeleton)"
+    },
+    {
+      "file": "models/dragons/replacement/rare/lumuria/ae_dragon_lumuria_rare.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 18373 tris, 2048x2048 WebP + meshopt, 57-joint rig, 11 clips (100% mega_dragon parity), jaw_close_fix morph"
+    },
+    {
+      "file": "models/dragons/replacement/rare/lumuria/ae_dragon_lumuria_rare_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 1498 tris, 512x512 WebP + meshopt, 57-joint shared skeleton (0 anims, bind via shareUnitLodSkeleton)"
+    },
+    {
+      "file": "models/dragons/replacement/rare/lumuria/ae_dragon_lumuria_rare_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 699 tris, 256x256 WebP + meshopt, 57-joint shared skeleton (0 anims, bind via shareUnitLodSkeleton)"
+    },
+    {
+      "file": "models/dragons/replacement/rare/lumuria/ae_dragon_lumuria_rare_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 349 tris, 128x128 WebP + meshopt, 57-joint shared skeleton (0 anims, bind via shareUnitLodSkeleton)"
+    },
+    {
+      "file": "models/dragons/replacement/rare/mayan/ae_dragon_mayan_rare.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 18561 tris, 2048x2048 WebP + meshopt, 57-joint rig, 11 clips (100% mega_dragon parity), jaw_close_fix morph"
+    },
+    {
+      "file": "models/dragons/replacement/rare/mayan/ae_dragon_mayan_rare_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 1499 tris, 512x512 WebP + meshopt, 57-joint shared skeleton (0 anims, bind via shareUnitLodSkeleton)"
+    },
+    {
+      "file": "models/dragons/replacement/rare/mayan/ae_dragon_mayan_rare_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 698 tris, 256x256 WebP + meshopt, 57-joint shared skeleton (0 anims, bind via shareUnitLodSkeleton)"
+    },
+    {
+      "file": "models/dragons/replacement/rare/mayan/ae_dragon_mayan_rare_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 350 tris, 128x128 WebP + meshopt, 57-joint shared skeleton (0 anims, bind via shareUnitLodSkeleton)"
+    },
+    {
+      "file": "models/dragons/replacement/rare/sahul/ae_dragon_sahul_rare.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 18069 tris, 2048x2048 WebP + meshopt, 57-joint rig, 11 clips (100% mega_dragon parity), jaw_close_fix morph"
+    },
+    {
+      "file": "models/dragons/replacement/rare/sahul/ae_dragon_sahul_rare_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 1499 tris, 512x512 WebP + meshopt, 57-joint shared skeleton (0 anims, bind via shareUnitLodSkeleton)"
+    },
+    {
+      "file": "models/dragons/replacement/rare/sahul/ae_dragon_sahul_rare_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 694 tris, 256x256 WebP + meshopt, 57-joint shared skeleton (0 anims, bind via shareUnitLodSkeleton)"
+    },
+    {
+      "file": "models/dragons/replacement/rare/sahul/ae_dragon_sahul_rare_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 349 tris, 128x128 WebP + meshopt, 57-joint shared skeleton (0 anims, bind via shareUnitLodSkeleton)"
+    },
+    {
+      "file": "models/dragons/replacement/rare/siberia/ae_dragon_siberia_rare.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 18581 tris, 2048x2048 WebP + meshopt, 57-joint rig, 11 clips (100% mega_dragon parity), jaw_close_fix morph"
+    },
+    {
+      "file": "models/dragons/replacement/rare/siberia/ae_dragon_siberia_rare_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 1499 tris, 512x512 WebP + meshopt, 57-joint shared skeleton (0 anims, bind via shareUnitLodSkeleton)"
+    },
+    {
+      "file": "models/dragons/replacement/rare/siberia/ae_dragon_siberia_rare_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 698 tris, 256x256 WebP + meshopt, 57-joint shared skeleton (0 anims, bind via shareUnitLodSkeleton)"
+    },
+    {
+      "file": "models/dragons/replacement/rare/siberia/ae_dragon_siberia_rare_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 350 tris, 128x128 WebP + meshopt, 57-joint shared skeleton (0 anims, bind via shareUnitLodSkeleton)"
+    },
+    {
+      "file": "models/dragons/replacement/rare/sumer/ae_dragon_sumer_rare.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 18247 tris, 2048x2048 WebP + meshopt, 57-joint rig, 11 clips (100% mega_dragon parity), jaw_close_fix morph"
+    },
+    {
+      "file": "models/dragons/replacement/rare/sumer/ae_dragon_sumer_rare_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 1498 tris, 512x512 WebP + meshopt, 57-joint shared skeleton (0 anims, bind via shareUnitLodSkeleton)"
+    },
+    {
+      "file": "models/dragons/replacement/rare/sumer/ae_dragon_sumer_rare_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 698 tris, 256x256 WebP + meshopt, 57-joint shared skeleton (0 anims, bind via shareUnitLodSkeleton)"
+    },
+    {
+      "file": "models/dragons/replacement/rare/sumer/ae_dragon_sumer_rare_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 349 tris, 128x128 WebP + meshopt, 57-joint shared skeleton (0 anims, bind via shareUnitLodSkeleton)"
+    },
+    {
+      "file": "models/dragons/replacement/rare/tartaria/ae_dragon_tartaria_rare.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 19572 tris, 2048x2048 WebP + meshopt, 57-joint rig, 11 clips (100% mega_dragon parity), jaw_close_fix morph"
+    },
+    {
+      "file": "models/dragons/replacement/rare/tartaria/ae_dragon_tartaria_rare_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 1498 tris, 512x512 WebP + meshopt, 57-joint shared skeleton (0 anims, bind via shareUnitLodSkeleton)"
+    },
+    {
+      "file": "models/dragons/replacement/rare/tartaria/ae_dragon_tartaria_rare_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 697 tris, 256x256 WebP + meshopt, 57-joint shared skeleton (0 anims, bind via shareUnitLodSkeleton)"
+    },
+    {
+      "file": "models/dragons/replacement/rare/tartaria/ae_dragon_tartaria_rare_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 349 tris, 128x128 WebP + meshopt, 57-joint shared skeleton (0 anims, bind via shareUnitLodSkeleton)"
+    },
+    {
+      "file": "models/dragons/replacement/rare/thule/ae_dragon_thule_rare.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 18301 tris, 2048x2048 WebP + meshopt, 57-joint rig, 11 clips (100% mega_dragon parity), jaw_close_fix morph"
+    },
+    {
+      "file": "models/dragons/replacement/rare/thule/ae_dragon_thule_rare_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 1496 tris, 512x512 WebP + meshopt, 57-joint shared skeleton (0 anims, bind via shareUnitLodSkeleton)"
+    },
+    {
+      "file": "models/dragons/replacement/rare/thule/ae_dragon_thule_rare_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 699 tris, 256x256 WebP + meshopt, 57-joint shared skeleton (0 anims, bind via shareUnitLodSkeleton)"
+    },
+    {
+      "file": "models/dragons/replacement/rare/thule/ae_dragon_thule_rare_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 349 tris, 128x128 WebP + meshopt, 57-joint shared skeleton (0 anims, bind via shareUnitLodSkeleton)"
+    },
+    {
+      "file": "models/dragons/replacement/special/alaska/ae_dragon_alaska_special.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 18177 tris, 2048x2048 WebP + meshopt, 57-joint rig, 11 clips (100% mega_dragon parity), jaw_close_fix morph"
+    },
+    {
+      "file": "models/dragons/replacement/special/alaska/ae_dragon_alaska_special_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 1497 tris, 512x512 WebP + meshopt, 57-joint shared skeleton (0 anims, bind via shareUnitLodSkeleton)"
+    },
+    {
+      "file": "models/dragons/replacement/special/alaska/ae_dragon_alaska_special_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 698 tris, 256x256 WebP + meshopt, 57-joint shared skeleton (0 anims, bind via shareUnitLodSkeleton)"
+    },
+    {
+      "file": "models/dragons/replacement/special/alaska/ae_dragon_alaska_special_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 349 tris, 128x128 WebP + meshopt, 57-joint shared skeleton (0 anims, bind via shareUnitLodSkeleton)"
+    },
+    {
+      "file": "models/dragons/replacement/special/asgard/ae_dragon_asgard_special.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 18305 tris, 2048x2048 WebP + meshopt, 57-joint rig, 11 clips (100% mega_dragon parity), jaw_close_fix morph"
+    },
+    {
+      "file": "models/dragons/replacement/special/asgard/ae_dragon_asgard_special_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 1498 tris, 512x512 WebP + meshopt, 57-joint shared skeleton (0 anims, bind via shareUnitLodSkeleton)"
+    },
+    {
+      "file": "models/dragons/replacement/special/asgard/ae_dragon_asgard_special_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 698 tris, 256x256 WebP + meshopt, 57-joint shared skeleton (0 anims, bind via shareUnitLodSkeleton)"
+    },
+    {
+      "file": "models/dragons/replacement/special/asgard/ae_dragon_asgard_special_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 349 tris, 128x128 WebP + meshopt, 57-joint shared skeleton (0 anims, bind via shareUnitLodSkeleton)"
+    },
+    {
+      "file": "models/dragons/replacement/special/atlantis/ae_dragon_atlantis_special.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 17923 tris, 2048x2048 WebP + meshopt, 57-joint rig, 11 clips (100% mega_dragon parity), jaw_close_fix morph"
+    },
+    {
+      "file": "models/dragons/replacement/special/atlantis/ae_dragon_atlantis_special_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 1499 tris, 512x512 WebP + meshopt, 57-joint shared skeleton (0 anims, bind via shareUnitLodSkeleton)"
+    },
+    {
+      "file": "models/dragons/replacement/special/atlantis/ae_dragon_atlantis_special_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 697 tris, 256x256 WebP + meshopt, 57-joint shared skeleton (0 anims, bind via shareUnitLodSkeleton)"
+    },
+    {
+      "file": "models/dragons/replacement/special/atlantis/ae_dragon_atlantis_special_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 349 tris, 128x128 WebP + meshopt, 57-joint shared skeleton (0 anims, bind via shareUnitLodSkeleton)"
+    },
+    {
+      "file": "models/dragons/replacement/special/cape/ae_dragon_cape_special.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 18129 tris, 2048x2048 WebP + meshopt, 57-joint rig, 11 clips (100% mega_dragon parity), jaw_close_fix morph"
+    },
+    {
+      "file": "models/dragons/replacement/special/cape/ae_dragon_cape_special_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 1492 tris, 512x512 WebP + meshopt, 57-joint shared skeleton (0 anims, bind via shareUnitLodSkeleton)"
+    },
+    {
+      "file": "models/dragons/replacement/special/cape/ae_dragon_cape_special_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 699 tris, 256x256 WebP + meshopt, 57-joint shared skeleton (0 anims, bind via shareUnitLodSkeleton)"
+    },
+    {
+      "file": "models/dragons/replacement/special/cape/ae_dragon_cape_special_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 349 tris, 128x128 WebP + meshopt, 57-joint shared skeleton (0 anims, bind via shareUnitLodSkeleton)"
+    },
+    {
+      "file": "models/dragons/replacement/special/egypt/ae_dragon_egypt_special.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 18447 tris, 2048x2048 WebP + meshopt, 57-joint rig, 11 clips (100% mega_dragon parity), jaw_close_fix morph"
+    },
+    {
+      "file": "models/dragons/replacement/special/egypt/ae_dragon_egypt_special_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 1496 tris, 512x512 WebP + meshopt, 57-joint shared skeleton (0 anims, bind via shareUnitLodSkeleton)"
+    },
+    {
+      "file": "models/dragons/replacement/special/egypt/ae_dragon_egypt_special_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 697 tris, 256x256 WebP + meshopt, 57-joint shared skeleton (0 anims, bind via shareUnitLodSkeleton)"
+    },
+    {
+      "file": "models/dragons/replacement/special/egypt/ae_dragon_egypt_special_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 349 tris, 128x128 WebP + meshopt, 57-joint shared skeleton (0 anims, bind via shareUnitLodSkeleton)"
+    },
+    {
+      "file": "models/dragons/replacement/special/eldorado/ae_dragon_eldorado_special.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 18076 tris, 2048x2048 WebP + meshopt, 57-joint rig, 11 clips (100% mega_dragon parity), jaw_close_fix morph"
+    },
+    {
+      "file": "models/dragons/replacement/special/eldorado/ae_dragon_eldorado_special_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 1496 tris, 512x512 WebP + meshopt, 57-joint shared skeleton (0 anims, bind via shareUnitLodSkeleton)"
+    },
+    {
+      "file": "models/dragons/replacement/special/eldorado/ae_dragon_eldorado_special_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 700 tris, 256x256 WebP + meshopt, 57-joint shared skeleton (0 anims, bind via shareUnitLodSkeleton)"
+    },
+    {
+      "file": "models/dragons/replacement/special/eldorado/ae_dragon_eldorado_special_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 349 tris, 128x128 WebP + meshopt, 57-joint shared skeleton (0 anims, bind via shareUnitLodSkeleton)"
+    },
+    {
+      "file": "models/dragons/replacement/special/lumuria/ae_dragon_lumuria_special.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 18373 tris, 2048x2048 WebP + meshopt, 57-joint rig, 11 clips (100% mega_dragon parity), jaw_close_fix morph"
+    },
+    {
+      "file": "models/dragons/replacement/special/lumuria/ae_dragon_lumuria_special_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 1498 tris, 512x512 WebP + meshopt, 57-joint shared skeleton (0 anims, bind via shareUnitLodSkeleton)"
+    },
+    {
+      "file": "models/dragons/replacement/special/lumuria/ae_dragon_lumuria_special_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 699 tris, 256x256 WebP + meshopt, 57-joint shared skeleton (0 anims, bind via shareUnitLodSkeleton)"
+    },
+    {
+      "file": "models/dragons/replacement/special/lumuria/ae_dragon_lumuria_special_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 349 tris, 128x128 WebP + meshopt, 57-joint shared skeleton (0 anims, bind via shareUnitLodSkeleton)"
+    },
+    {
+      "file": "models/dragons/replacement/special/mayan/ae_dragon_mayan_special.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 18561 tris, 2048x2048 WebP + meshopt, 57-joint rig, 11 clips (100% mega_dragon parity), jaw_close_fix morph"
+    },
+    {
+      "file": "models/dragons/replacement/special/mayan/ae_dragon_mayan_special_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 1499 tris, 512x512 WebP + meshopt, 57-joint shared skeleton (0 anims, bind via shareUnitLodSkeleton)"
+    },
+    {
+      "file": "models/dragons/replacement/special/mayan/ae_dragon_mayan_special_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 698 tris, 256x256 WebP + meshopt, 57-joint shared skeleton (0 anims, bind via shareUnitLodSkeleton)"
+    },
+    {
+      "file": "models/dragons/replacement/special/mayan/ae_dragon_mayan_special_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 350 tris, 128x128 WebP + meshopt, 57-joint shared skeleton (0 anims, bind via shareUnitLodSkeleton)"
+    },
+    {
+      "file": "models/dragons/replacement/special/sahul/ae_dragon_sahul_special.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 18069 tris, 2048x2048 WebP + meshopt, 57-joint rig, 11 clips (100% mega_dragon parity), jaw_close_fix morph"
+    },
+    {
+      "file": "models/dragons/replacement/special/sahul/ae_dragon_sahul_special_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 1499 tris, 512x512 WebP + meshopt, 57-joint shared skeleton (0 anims, bind via shareUnitLodSkeleton)"
+    },
+    {
+      "file": "models/dragons/replacement/special/sahul/ae_dragon_sahul_special_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 694 tris, 256x256 WebP + meshopt, 57-joint shared skeleton (0 anims, bind via shareUnitLodSkeleton)"
+    },
+    {
+      "file": "models/dragons/replacement/special/sahul/ae_dragon_sahul_special_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 349 tris, 128x128 WebP + meshopt, 57-joint shared skeleton (0 anims, bind via shareUnitLodSkeleton)"
+    },
+    {
+      "file": "models/dragons/replacement/special/siberia/ae_dragon_siberia_special.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 18581 tris, 2048x2048 WebP + meshopt, 57-joint rig, 11 clips (100% mega_dragon parity), jaw_close_fix morph"
+    },
+    {
+      "file": "models/dragons/replacement/special/siberia/ae_dragon_siberia_special_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 1499 tris, 512x512 WebP + meshopt, 57-joint shared skeleton (0 anims, bind via shareUnitLodSkeleton)"
+    },
+    {
+      "file": "models/dragons/replacement/special/siberia/ae_dragon_siberia_special_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 698 tris, 256x256 WebP + meshopt, 57-joint shared skeleton (0 anims, bind via shareUnitLodSkeleton)"
+    },
+    {
+      "file": "models/dragons/replacement/special/siberia/ae_dragon_siberia_special_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 350 tris, 128x128 WebP + meshopt, 57-joint shared skeleton (0 anims, bind via shareUnitLodSkeleton)"
+    },
+    {
+      "file": "models/dragons/replacement/special/sumer/ae_dragon_sumer_special.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 18247 tris, 2048x2048 WebP + meshopt, 57-joint rig, 11 clips (100% mega_dragon parity), jaw_close_fix morph"
+    },
+    {
+      "file": "models/dragons/replacement/special/sumer/ae_dragon_sumer_special_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 1498 tris, 512x512 WebP + meshopt, 57-joint shared skeleton (0 anims, bind via shareUnitLodSkeleton)"
+    },
+    {
+      "file": "models/dragons/replacement/special/sumer/ae_dragon_sumer_special_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 698 tris, 256x256 WebP + meshopt, 57-joint shared skeleton (0 anims, bind via shareUnitLodSkeleton)"
+    },
+    {
+      "file": "models/dragons/replacement/special/sumer/ae_dragon_sumer_special_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 349 tris, 128x128 WebP + meshopt, 57-joint shared skeleton (0 anims, bind via shareUnitLodSkeleton)"
+    },
+    {
+      "file": "models/dragons/replacement/special/tartaria/ae_dragon_tartaria_special.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 19572 tris, 2048x2048 WebP + meshopt, 57-joint rig, 11 clips (100% mega_dragon parity), jaw_close_fix morph"
+    },
+    {
+      "file": "models/dragons/replacement/special/tartaria/ae_dragon_tartaria_special_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 1498 tris, 512x512 WebP + meshopt, 57-joint shared skeleton (0 anims, bind via shareUnitLodSkeleton)"
+    },
+    {
+      "file": "models/dragons/replacement/special/tartaria/ae_dragon_tartaria_special_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 697 tris, 256x256 WebP + meshopt, 57-joint shared skeleton (0 anims, bind via shareUnitLodSkeleton)"
+    },
+    {
+      "file": "models/dragons/replacement/special/tartaria/ae_dragon_tartaria_special_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 349 tris, 128x128 WebP + meshopt, 57-joint shared skeleton (0 anims, bind via shareUnitLodSkeleton)"
+    },
+    {
+      "file": "models/dragons/replacement/special/thule/ae_dragon_thule_special.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 18301 tris, 2048x2048 WebP + meshopt, 57-joint rig, 11 clips (100% mega_dragon parity), jaw_close_fix morph"
+    },
+    {
+      "file": "models/dragons/replacement/special/thule/ae_dragon_thule_special_lod0.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 1496 tris, 512x512 WebP + meshopt, 57-joint shared skeleton (0 anims, bind via shareUnitLodSkeleton)"
+    },
+    {
+      "file": "models/dragons/replacement/special/thule/ae_dragon_thule_special_lod1.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 699 tris, 256x256 WebP + meshopt, 57-joint shared skeleton (0 anims, bind via shareUnitLodSkeleton)"
+    },
+    {
+      "file": "models/dragons/replacement/special/thule/ae_dragon_thule_special_lod2.glb",
+      "forward": "+Z",
+      "up": "+Y",
+      "note": "From-scratch replacement dragon (#591-#594), Dec 29 2026; 349 tris, 128x128 WebP + meshopt, 57-joint shared skeleton (0 anims, bind via shareUnitLodSkeleton)"
     }
   ]
 }
